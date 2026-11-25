@@ -39,8 +39,15 @@ for name, t in EV:
     if name not in cache: cache[name] = norm(GEN[name](), LV[name])
     x = cache[name]; a = int(t * SR); b = min(N, a + len(x)); sfx[a:b] += x[:b - a]
 # ---- music bed: 100 BPM, minor pads + kick + hats + bass (own synthesis) ----
-bpm = 100; beat = 60 / bpm; NM = N; N = N + 4 * SR; mus = np.zeros(N)
-chords = [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)]   # Am F C G
+# music recipe rotates per video: render.py may write /tmp/v3/style.json {"music": <kit.style_kit.MUSIC key>}
+bpm, chords = 100, [(57, 60, 64), (53, 57, 60), (48, 52, 55), (55, 59, 62)]   # default Am F C G
+try:
+    import os, sys; sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    from kit.style_kit import MUSIC
+    _m = MUSIC[json.load(open('/tmp/v3/style.json'))['music']]; bpm, chords = _m['bpm'], [tuple(c) for c in _m['chords']]
+except Exception:
+    pass
+beat = 60 / bpm; NM = N; N = N + 4 * SR; mus = np.zeros(N)
 mf = lambda m: 440 * 2 ** ((m - 69) / 12)
 bar = 4 * beat; nb = int(TOTAL / bar) + 2
 for b in range(nb):
