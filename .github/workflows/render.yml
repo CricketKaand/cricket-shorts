@@ -1,0 +1,47 @@
+name: Render Shorts
+
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'Job JSON, e.g. {"source":"https://youtu.be/...","player":"Suryakumar Yadav","match":"IND v NZ"}'
+        required: true
+
+concurrency:
+  group: render-${{ github.run_id }}
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    env:
+      JOB: ${{ inputs.job }}
+      WORKER_URL: ${{ secrets.WORKER_URL }}
+      ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      OUT_DIR: out
+      U2NET_HOME: ${{ github.workspace }}/.u2net
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Cache models
+        uses: actions/cache@v4
+        with:
+          path: |
+            .u2net
+            ~/.cache/huggingface
+          key: models-v2-u2net-whisper-base-en
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fontconfig > /dev/null
+          mkdir -p ~/.fonts && cp fonts/*.ttf ~/.fonts/ && fc-cache -f
+          pip install -q -r requirements.txt
+          pip install -q -U yt-dlp
+      - name: Render
+        run: python -m pipeline.run_job

@@ -1,0 +1,9 @@
+numpy
+scipy
+pillow
+rembg
+onnxruntime
+yt-dlp
+faster-whisper
+pyrofork
+tgcrypto-pyrofork

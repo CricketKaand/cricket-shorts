@@ -1,0 +1,50 @@
+name: YT Download Probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "space separated video urls"
+        required: true
+      routes:
+        description: "comma list of route_* functions"
+        required: false
+        default: "route_ytdlp,route_tor,route_cobalt,route_invidious,route_inproxy"
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    services:
+      bgutil:
+        image: brainicism/bgutil-ytdlp-pot-provider
+        ports:
+          - 4416:4416
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg tor > /dev/null
+          pip install -q -U --pre "yt-dlp[default]" bgutil-ytdlp-pot-provider
+          yt-dlp --version
+          printf 'SocksPort 9050\nControlPort 9051\nCookieAuthentication 0\nExitNodes {in},{bd},{pk},{lk},{np}\nStrictNodes 1\n' | sudo tee /etc/tor/torrc
+          sudo systemctl restart tor || sudo service tor restart
+          for i in $(seq 1 40); do curl -s --socks5-hostname 127.0.0.1:9050 -m 10 https://ipinfo.io/country && break; sleep 3; done; echo " tor"
+          curl -s -m 10 http://127.0.0.1:4416/ping; echo " bgutil"
+          curl -s https://ipinfo.io/json | head -c 300; echo
+      - name: Probe
+        env:
+          PROBE_ROUTES: ${{ inputs.routes }}
+          PROBE_OUT: probe.json
+        run: python -m pipeline.ytdl --probe ${{ inputs.urls }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: probe
+          path: probe.json

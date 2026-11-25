@@ -1,0 +1,1 @@
+{"main_module": "worker.js", "compatibility_date": "2026-11-01", "bindings": [{"type": "kv_namespace", "name": "STATE", "namespace_id": "86e3166ad62c440bac41cf099a7c1e53"}, {"type": "plain_text", "name": "CHAT_ID", "text": "8820031174"}, {"type": "plain_text", "name": "REPO", "text": "deepakyadavg69/cricket-shorts"}], "keep_bindings": ["secret_text"]}

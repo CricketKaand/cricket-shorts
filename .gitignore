@@ -1,0 +1,8 @@
+src/*.mp4
+src/*.srt
+out/
+v2/
+*.wav
+__pycache__/
+.u2net/
+.private/

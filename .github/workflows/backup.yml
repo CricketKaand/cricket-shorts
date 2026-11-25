@@ -1,0 +1,64 @@
+name: health-and-backup
+# Second line of defence, independent of the Cloudflare Worker:
+#  - daily: checks the Worker is alive; if not, opens a GitHub issue (GitHub emails the owner)
+#  - daily: snapshots the Worker's KV state (settings, queue, history) into the `state-backup` branch
+on:
+  schedule:
+    - cron: "40 3,9,15,21 * * *"   # every 6h: 09:10, 15:10, 21:10, 03:10 IST
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency: { group: backup, cancel-in-progress: false }
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      W: ${{ secrets.WORKER_URL }}
+      K: ${{ secrets.ADMIN_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Worker alive?
+        id: alive
+        run: |
+          for i in 1 2 3; do
+            if curl -sf -m 20 -H "x-admin-key: $K" "$W/api/selftest" -o self.json; then cat self.json; echo "ok=1" >> $GITHUB_OUTPUT; exit 0; fi
+            sleep 20
+          done
+          echo "ok=0" >> $GITHUB_OUTPUT
+      - name: Alert by GitHub issue (emails the owner)
+        if: steps.alive.outputs.ok == '0'
+        run: |
+          open=$(gh issue list -R "$GITHUB_REPOSITORY" --label worker-down --state open --json number -q length 2>/dev/null || echo 0)
+          gh label create worker-down -R "$GITHUB_REPOSITORY" --color B60205 2>/dev/null || true
+          [ "$open" != "0" ] || gh issue create -R "$GITHUB_REPOSITORY" --label worker-down \
+            --title "Cricket Shorts Worker is not responding" \
+            --body "Daily check could not reach the Cloudflare Worker 3 times. Telegram bot and autopilot are paused until it is back. Redeploy worker/worker.js."
+      - name: Close alert when healthy again
+        if: steps.alive.outputs.ok == '1'
+        run: |
+          for n in $(gh issue list -R "$GITHUB_REPOSITORY" --label worker-down --state open --json number -q '.[].number' 2>/dev/null); do
+            gh issue close "$n" -R "$GITHUB_REPOSITORY" -c "Worker healthy again."; done
+      - name: Snapshot state to state-backup branch
+        if: steps.alive.outputs.ok == '1'
+        run: |
+          curl -sf -m 60 -H "x-admin-key: $K" "$W/api/export" -o state.json
+          n=$(python3 -c "import json;d=json.load(open('state.json'));print(len(d['kv']))"); echo "$n keys"
+          git init -q b && cd b
+          git config user.name "shorts-backup"; git config user.email "backup@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git fetch -q --depth 30 origin state-backup && git checkout -q state-backup || git checkout -q --orphan state-backup
+          if [ "$n" -lt 8 ] && [ -f state.json ]; then
+            # KV looks wiped: restore the last good snapshot instead of overwriting it
+            curl -sf -m 60 -X POST -H "x-admin-key: $K" -H "content-type: application/json" --data @state.json "$W/api/import"
+            exit 0
+          fi
+          cp ../state.json state.json
+          mkdir -p daily && cp ../state.json "daily/$(date -u +%u).json"   # 7 rolling daily copies
+          git add state.json daily
+          git diff --cached --quiet || git commit -qm "state $(date -u +%F)"
+          git push -q origin state-backup

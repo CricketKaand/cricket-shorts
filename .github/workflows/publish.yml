@@ -1,0 +1,41 @@
+name: Publish Short
+
+on:
+  workflow_dispatch:
+    inputs:
+      job_id:
+        required: true
+      index:
+        required: true
+        default: "0"
+      platforms:
+        required: false
+        default: "yt,ig,fb"
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      JOB_ID: ${{ inputs.job_id }}
+      INDEX: ${{ inputs.index }}
+      PLATFORMS: ${{ inputs.platforms }}
+      WORKER_URL: ${{ secrets.WORKER_URL }}
+      ADMIN_KEY: ${{ secrets.ADMIN_KEY }}
+      GH_TOKEN: ${{ github.token }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Publish
+        run: python -m pipeline.publish
