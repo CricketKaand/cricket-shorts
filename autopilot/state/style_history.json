@@ -1,0 +1,16 @@
+[
+ {
+  "date": "2026-11-26",
+  "video": "t_kapil",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "luckiest_mont",
+   "background": "pitch_stripes",
+   "transition": "zoom_punch",
+   "caption": "underline_sweep",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  }
+ }
+]
