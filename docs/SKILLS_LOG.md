@@ -1,6 +1,11 @@
 # Cricket Kaand: daily editing skills log
 Format: date | technique | file | result. Techniques listed here are DONE; each day adds a new one.
 
+## 2026-11-26
+- Technique (NEW): Neon glow caption style: stacked Gaussian bloom (wide+tight halo) in NumPy-free Pillow, short flicker-on, white core with accent halo. Pools grown: caption style neon_glow, caption position top_band.
+  File: kit/style_kit.py (draw_caption neon_glow branch, CAPTION_STYLES, CAPTION_POS, POS_Y)
+  Result: 8 s test clip rendered, 3 caption frames checked, no overflow, readable on pitch_green. OK.
+
 ## 2026-11-25
 - Technique: Variety engine (style kit) with 7-day no-repeat picker. Pools: 6 themes, 6 font sets (+4 new OFL fonts: Bungee, Poppins ExtraBold, Righteous, Staatliches), 6 NumPy backgrounds (radial_streaks, grid_scan, halftone_dots, bokeh_drift, diagonal_bands, pitch_stripes), 5 transitions, 4 caption animations x 3 positions, 3 layouts, 5 music recipes. Next video differs from previous in every dimension; full combo + (theme,bg) pair blocked for 7 days.
   File: kit/style_kit.py, kit/style_history.json, tools/audio_mix.py (music pool hook)
@@ -25,4 +30,4 @@ Format: date | technique | file | result. Techniques listed here are DONE; each 
 - Light-leak / lens-flare overlay (procedural)
 - Split-screen player vs player comparison layout
 - Odometer-roll number counter
-- Glow/neon caption style (Gaussian bloom)
+- Light-leak sweep between beats using additive gradient + blur

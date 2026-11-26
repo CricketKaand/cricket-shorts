@@ -52,8 +52,8 @@ FONT_SETS = {
 BACKGROUNDS = ["radial_streaks", "grid_scan", "halftone_dots", "bokeh_drift", "diagonal_bands", "pitch_stripes"]
 TRANSITIONS = ["flash_cut", "whip_pan", "zoom_punch", "slide_wipe", "rgb_glitch"]
 # caption style = animation; position rotates separately
-CAPTION_STYLES = ["pop_bounce", "slide_mask", "typewriter", "underline_sweep"]
-CAPTION_POS = ["upper_third", "center_low", "lower_third"]
+CAPTION_STYLES = ["pop_bounce", "slide_mask", "typewriter", "underline_sweep", "neon_glow"]
+CAPTION_POS = ["upper_third", "center_low", "lower_third", "top_band"]
 LAYOUTS = ["card_stack", "split_left", "centered_big"]
 # Music bed recipes for tools/audio_mix.py (own numpy synthesis, no licensed music)
 MUSIC = {
@@ -238,7 +238,7 @@ class Look:
 
 # Captions only on these beats (task rule: not on every line)
 CAPTION_KINDS = {"hook", "stat", "punchline", "name"}
-POS_Y = {"upper_third": 520, "center_low": 1180, "lower_third": 1420}
+POS_Y = {"upper_third": 520, "center_low": 1180, "lower_third": 1420, "top_band": 330}
 
 
 # --------------------------------------------------------------------------
@@ -320,5 +320,16 @@ def draw_caption(img, text, t, dur, style, pos, look, kind):
             if hl:
                 s = out_cubic((t - .35) / .3)
                 d.rectangle((x, cy + size * .5, x + ww * s, cy + size * .5 + 12), fill=c["acc2"] + (int(255 * out_a),))
+        elif style == "neon_glow":                 # NEW 2026-11-26: Gaussian bloom neon text
+            k = out_cubic(lt / .25)
+            if lt <= 0: x += ww + space; continue
+            flick = 1.0 if t > .35 else (0.6 + 0.4 * ((int(t * 60) % 3) != 0))  # short neon flicker-on
+            glow = Image.new("RGBA", (W, H)); gd = ImageDraw.Draw(glow)
+            gd.text((x, cy), w, font=f, fill=(fill if hl else c["acc2"]) + (255,), anchor="lm", stroke_width=10)
+            for rad, amt in ((26, .9), (10, .8)):  # wide + tight halo, stacked
+                g = glow.filter(ImageFilter.GaussianBlur(rad))
+                g.putalpha(g.getchannel("A").point(lambda v, a=amt * k * flick * out_a: int(min(255, v * a * 1.6))))
+                L.alpha_composite(g)
+            d.text((x, cy), w, font=f, fill=(255, 255, 255, int(255 * k * out_a)) if not hl else fill + (int(255 * k * out_a),), anchor="lm", stroke_width=2, stroke_fill=fill + (int(200 * k),))
         x += ww + space
     img.alpha_composite(L)
