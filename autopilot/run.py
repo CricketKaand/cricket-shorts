@@ -36,8 +36,22 @@ def fixtures_fresh(max_h=12):
     M.refresh_fixtures()
 
 
+def _patch_render():
+    """Runtime guard (render.py itself stays unchanged): pop-in animations can ask for a
+    0 px font on their first frame; clamp every fitted font to >= 12 px."""
+    from . import render
+    if getattr(render.Renderer.fit, "_ap_safe", False):
+        return
+    orig = render.Renderer.fit
+    def fit(self, role, txt, size, maxw=render.MAXW):
+        return orig(self, role, txt, max(12, int(size)), max(40, int(maxw)))
+    fit._ap_safe = True
+    render.Renderer.fit = fit
+
+
 def build(spec):
     from . import make, photo_sources
+    _patch_render()
     photo_sources.install_credit_override()
     if not spec.get("photos"):
         spec["photos"] = photo_sources.gather(spec)
