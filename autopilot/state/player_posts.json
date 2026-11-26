@@ -1,0 +1,12 @@
+{
+ "instagram": {
+  "parked_until": 1795958260.903824,
+  "why": "HTTPError: HTTP Error 429: Too Many Requests",
+  "at": "2026-11-26T18:47+05:30"
+ },
+ "x": {
+  "parked_until": 1795958265.1453485,
+  "why": "HTTPError: HTTP Error 429: Too Many Requests",
+  "at": "2026-11-26T18:47+05:30"
+ }
+}

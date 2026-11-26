@@ -12,5 +12,19 @@
    "layout": "centered_big",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-11-26",
+  "video": "gabba2021",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "anton_mont",
+   "background": "halftone_dots",
+   "transition": "rgb_glitch",
+   "caption": "slide_mask",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]

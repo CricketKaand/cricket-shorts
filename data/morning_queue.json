@@ -1,1 +1,14 @@
-{"mode": "scheduled", "slots": {}}
+{
+ "mode": "scheduled",
+ "slots": {
+  "2026-11-27": {
+   "video_id": "vjO7I2Qee-w",
+   "fact_id": "gabba2021",
+   "topic": "Gabba 2021 win",
+   "title": "1988 ke baad Gabba par pehli haar: Pant ke 89*",
+   "publish_at": "2026-11-27T04:30:00Z",
+   "uploaded_at": "2026-11-26T18:52+05:30",
+   "anniversary": false
+  }
+ }
+}

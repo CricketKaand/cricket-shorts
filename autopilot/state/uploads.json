@@ -1,0 +1,32 @@
+[
+ {
+  "video_id": "vjO7I2Qee-w",
+  "id": "gabba2021",
+  "slot": "morning",
+  "title": "1988 ke baad Gabba par pehli haar: Pant ke 89*",
+  "uploaded_at": "2026-11-26T18:52+05:30",
+  "publish_at": "2026-11-27T04:30:00Z",
+  "privacy": "private",
+  "thumb": "HTTP 403 The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+  "duration": 35.5,
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "anton_mont",
+   "background": "halftone_dots",
+   "transition": "rgb_glitch",
+   "caption": "slide_mask",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "split_screen",
+  "photos": [
+   "File:Rishabh Pant (29693622367) (cropped).jpg",
+   "File:Shubman Gill 2023.jpg"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rishabh_Pant",
+   "https://www.bbc.com/sport/cricket/55716268"
+  ]
+ }
+]
