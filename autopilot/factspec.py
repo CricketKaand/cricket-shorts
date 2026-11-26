@@ -1,0 +1,123 @@
+"""data/facts.json -> render specs, plus topic picking for the facts and morning slots.
+
+A fact entry (all text written by hand, every number checked in 2 sources):
+  id, topic, date (YYYY-MM-DD of the moment), players[], format, title (<=60, Roman Hinglish),
+  summary (2-3 lines, Roman Hinglish), sources[2+], tags[], hashtags[], badge, thumb{top,big,bottom},
+  scenes[{type, say (Devanagari, digits allowed), cap?, caption?, ...render fields}], commons[] (optional
+  exact Commons file titles), verify{url: [strings that must appear on that page]}
+Numbers in `say` are spelled out by hindi.speak() before TTS.
+"""
+import datetime as dt
+import os, random, re
+from . import config as C
+from . import hindi
+from .util import log, jload, http_get
+
+PHOTO_TYPES = ("stat", "text", "versus", "hook")
+MORNING_Q = os.path.join(C.ROOT, "data", "morning_queue.json")
+
+
+def facts():
+    return jload(C.FACTS, {"facts": []}).get("facts", [])
+
+
+def used_ids():
+    used = set(jload(C.USED, {}).keys())
+    q = jload(MORNING_Q, {}).get("slots", {})
+    used |= {v.get("fact_id") for v in q.values() if v.get("fact_id")}
+    return used
+
+
+def to_spec(f, anniversary=False):
+    spec = {k: v for k, v in f.items() if k not in ("verify",)}
+    spec["kind"] = "fact"; spec["fact_id"] = f["id"]
+    spec["scenes"] = [dict(s) for s in f["scenes"]]
+    for s in spec["scenes"]:
+        s["say"] = hindi.speak(s["say"])
+    # captions only at hook / key stat / punchline
+    kinds = [s.get("caption") for s in spec["scenes"]]
+    if "hook" not in kinds and spec["scenes"][0].get("cap"):
+        spec["scenes"][0]["caption"] = "hook"
+    # photos on up to 3 non-hook scenes (hook keeps the payoff readable on frame 0)
+    if not any("photo" in s for s in spec["scenes"]):
+        idx = [i for i, s in enumerate(spec["scenes"]) if s.get("type") in PHOTO_TYPES[:3] and i > 0][:C.MAX_PHOTOS]
+        for j, i in enumerate(idx):
+            spec["scenes"][i]["photo"] = j
+    if anniversary:
+        y = f["date"][:4]
+        spec["badge"] = f"AAJ KE DIN • {y}"
+        t = f"Aaj ke din: {f['title']}"
+        if len(t) <= C.TITLE_MAX:
+            spec["title"] = t
+        spec["summary"] = f"Aaj ke din, {y}: " + spec["summary"]
+        spec["hashtags"] = list(dict.fromkeys(spec.get("hashtags", []) + ["#AajKeDin"]))
+    spec["photos"] = []
+    return spec
+
+
+# ------------------------------------------------------------------ trending signals
+NEWS_FEEDS = ["https://news.google.com/rss/search?q=India+cricket+team&hl=en-IN&gl=IN&ceid=IN:en",
+              "https://news.google.com/rss/search?q=Team+India+record&hl=en-IN&gl=IN&ceid=IN:en",
+              "https://www.espncricinfo.com/rss/content/story/feeds/6.xml"]
+
+
+def news_text():
+    blob = []
+    for u in NEWS_FEEDS:
+        try:
+            x = http_get(u, timeout=20, tries=2)
+            blob += re.findall(r"<title>(.*?)</title>", x)[:60]
+        except Exception as e:
+            log("news feed failed", u[:50], type(e).__name__)
+    return " ".join(blob).lower()
+
+
+def current_squad():
+    """Names that appeared in the latest India scorecard we know of (current-series relevance)."""
+    from . import match as M
+    names = set()
+    past = [m for m in M.fixtures() if m["start"] < dt.datetime.now(dt.timezone.utc).timestamp() * 1000]
+    for m in past[-1:]:
+        try:
+            card = M.scorecard(m["id"])
+            for inn in card["innings"]:
+                bt = inn.get("batTeamDetails", {})
+                if bt.get("batTeamId") == C.INDIA_TEAM_ID:
+                    names |= {b["batName"] for b in (bt.get("batsmenData") or {}).values()}
+                bw = inn.get("bowlTeamDetails", {})
+                if bw.get("bowlTeamId") == C.INDIA_TEAM_ID:
+                    names |= {b["bowlName"] for b in (bw.get("bowlersData") or {}).values()}
+        except Exception as e:
+            log("squad read failed", type(e).__name__)
+    return names
+
+
+def rank(for_date, exclude=(), news=None, squad=None, seed=None):
+    """Facts ordered best-first for a publish date: anniversary > in the news > current squad > rest."""
+    news = news if news is not None else ""
+    squad = squad or set()
+    md = for_date.strftime("%m-%d")
+    rng = random.Random(seed or for_date.isoformat())
+    groups_used = {f.get("group") for f in facts() if f["id"] in exclude and f.get("group")}
+    scored = []
+    for f in facts():
+        if f["id"] in exclude:
+            continue
+        s = rng.random()
+        if f.get("group") and f["group"] in groups_used:
+            s -= 50                       # same match/event as a fact already used
+        ann = f.get("date", "")[5:10] == md
+        if ann:
+            s += 100
+        for p in f.get("players", []):
+            last = p.split()[-1].lower()
+            if p.lower() in news or (len(last) > 4 and last in news):
+                s += 30
+            if p in squad:
+                s += 15
+        for kw in f.get("keywords", []):
+            if kw.lower() in news:
+                s += 10
+        scored.append((s, ann, f))
+    scored.sort(key=lambda x: -x[0])
+    return [(f, ann) for s, ann, f in scored]

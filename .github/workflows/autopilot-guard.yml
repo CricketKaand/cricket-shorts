@@ -1,0 +1,44 @@
+name: autopilot-guard
+# Daily copyright guard: rejected / region-blocked / removed autopilot videos -> autoupload off + Commons-only photos + Telegram.
+on:
+  schedule:
+    - cron: "0 3 * * *"   # 08:30 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "render only, no upload / telegram / state commit"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot-guard
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      AP_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+      AUTOUPLOAD: ${{ vars.AUTOUPLOAD }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run guard
+        run: python -m autopilot.run guard
+      - name: Selftest (manual runs only)
+        if: github.event_name == 'workflow_dispatch'
+        run: python -m autopilot.run selftest
+      - name: Save state
+        if: always() && env.AP_DRY_RUN != '1'
+        run: bash .github/actions/ap-setup/commit_state.sh guard

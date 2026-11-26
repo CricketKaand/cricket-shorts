@@ -1,0 +1,59 @@
+name: autopilot-nomiss
+# 20:00 IST safety net: uploads a fact only if nothing went public today (IST); also catches a missed recap.
+on:
+  schedule:
+    - cron: "30 14 * * *"   # 20:00 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "render only, no upload / telegram / state commit"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot-nomiss
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      AP_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+      AUTOUPLOAD: ${{ vars.AUTOUPLOAD }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Plan (stdlib only, seconds)
+        id: plan
+        run: python -m autopilot.run plan nomiss
+      - name: Install render stack
+        if: steps.plan.outputs.need == '1'
+        uses: ./.github/actions/ap-setup
+      - name: Run nomiss
+        if: steps.plan.outputs.need == '1'
+        run: python -m autopilot.run nomiss
+      - name: Keep dry-run output
+        if: always() && env.AP_DRY_RUN == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: dry-run-nomiss
+          path: |
+            /tmp/ck_out/**/*.mp4
+            /tmp/ck_out/**/*.png
+            /tmp/ck_out/**/meta.json
+          retention-days: 3
+          if-no-files-found: ignore
+      - name: Save state
+        if: always() && env.AP_DRY_RUN != '1'
+        run: bash .github/actions/ap-setup/commit_state.sh nomiss

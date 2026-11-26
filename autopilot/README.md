@@ -1,0 +1,57 @@
+# Cricket Kaand autopilot (GitHub Actions, Hark ke bina chalta hai)
+
+Channel: **Cricket Kaand** (@CricKaand, `UCyRNiP_aQwCi_6WPwYZ4Ouw`). Code har upload se pehle token ka
+channel check karta hai, CrikYug par kabhi upload nahi hoga. Content: sirf India senior men (Test/ODI/T20I).
+
+## Kya chalta hai, kab (IST)
+
+| Workflow | Time (IST) | Kaam |
+|---|---|---|
+| `autopilot-morning` | 08:00 roz | Agle 7 din ka 10:00 IST slot bharta hai: classic record Short, **private + publishAt 10:00 IST**. Har run me max 3 naye, steady state 1/din. 09:55 wala run sirf tab kaam karta hai jab publishAt fail hua ho (direct mode). |
+| `autopilot-facts` | 17:00 roz | Ek classic record Short turant public. Pehle koi chhoota hua match recap ho to wo. |
+| `autopilot-nomiss` | 20:00 roz | Agar aaj (IST) ek bhi video public nahi hua, to ek fact Short. Chhoota recap bhi pakadta hai. |
+| `autopilot-match` | match windows (generated) | India match khatam → result recap. Test me har din stumps recap (day 1-4). ODI/T20I end window har 10 min, Test day 3-5 har 30 min, day 1-2 stumps par. |
+| `autopilot-guard` | 08:30 roz | Copyright guard: humare uploads me rejected / region-blocked / removed mile to autoupload OFF + photos Commons-only + Telegram alert. |
+
+Match crons `data/fixtures.json` se banti hain: `python -m autopilot.gen_cron --days 120` (Hark session se chalao,
+ya `GH_PAT` secret do). Fixtures 08:00/17:00/20:00 runs me Cricbuzz se apne aap refresh hote hain; nayi series ki cron ke
+liye gen_cron dobara chalana hoga, warna recap 17:00/20:00/08:00 catch-up me aayega (36 h tak).
+
+## Safety rules (code me)
+- Max 5 uploads/din (channel + apna log, IST). Morning job 17:00 slot aur match din par 1 recap ke liye jagah chhodta hai.
+- Har video me 2+ source URL. Facts `data/facts.json` me (har number dono pages par check kiya), recap = Cricbuzz scorecard + Google News/Cricinfo headline jo same result bole. Doosra source na mile to upload nahi.
+- Koi match footage, broadcast clip, screenshot, agency photo (Getty/AFP/PTI/Reuters), AI image ya cloned voice nahi.
+- Photos: BCCI official gallery → player ka apna verified Instagram/X post (credit line nahi) → Wikimedia Commons (credit line). 2-3 photos, hamesha cut-out/grade/motion ke saath. Guard trip hone par sirf Commons.
+- Voice: Kokoro-82M `hm_omega` (Apache-2.0). Kisi real insaan ki voice clone nahi.
+- Telegram: har upload/schedule ka ek message + sirf failures.
+
+## Band kaise karein (turn OFF)
+1. `config/autoupload` file me `off` likh do (commit), **ya**
+2. Repo → Settings → Secrets and variables → Actions → Variables → `AUTOUPLOAD` = `off`.
+Dono me se koi bhi ho to upload nahi hoga (render bhi skip). Wapas chalu: `on` / variable hata do.
+Pura band: Actions tab → har `autopilot-*` workflow → "Disable workflow".
+
+## Secrets (repo Actions secrets)
+`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (Cricket Kaand channel ka token), `TG_BOT_TOKEN`, `TG_CHAT_ID`.
+Optional: `GH_PAT` (workflow scope) agar match cron apne aap regenerate karni ho.
+
+## Test / dry-run
+Actions → workflow → Run workflow → `dry_run` = true (default). Video render hota hai, artifact me milta hai
+(mp4 + thumbnail + meta.json, 3 din), upload/Telegram/state commit nahi.
+Local: `python -m autopilot.run selftest`, `python -m autopilot.run facts --dry-run`.
+
+## Files
+- `autopilot/run.py` modes: plan, morning, morning-direct, facts, match, nomiss, guard, selftest, fixtures
+- `autopilot/match.py` Cricbuzz fixtures + scorecard + 2nd source + recap script
+- `autopilot/morning.py` 7-day scheduled queue (`data/morning_queue.json`)
+- `autopilot/factspec.py` facts → video spec, topic ranking (aaj ke din > news me player > current squad)
+- `autopilot/publish.py` gates + upload (publishAt) + thumbnail + Telegram
+- `autopilot/guard.py` copyright guard; `autopilot/photo_sources.py`, `player_posts.py` photo chain
+- `autopilot/gen_cron.py` match cron generator; `tools/autopilot_build_facts.py` facts bank builder
+- State (commit back `[skip ci]`): `autopilot/state/*.json`, `data/fixtures.json`, `data/morning_queue.json`
+
+## English summary
+Fully automatic Shorts for Cricket Kaand on GitHub Actions: a rolling 7-day queue of pre-scheduled 10:00 IST
+classic-record Shorts, a 17:00 IST fact Short, a 20:00 IST no-miss safety net, match-window recaps (results + Test
+stumps) confirmed by two sources, and a daily copyright guard. Kill switch: `config/autoupload=off` or repo variable
+`AUTOUPLOAD=off`.

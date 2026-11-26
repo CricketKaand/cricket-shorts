@@ -1,0 +1,8 @@
+# Render stack for the autopilot (torch CPU is installed first from the PyTorch CPU index)
+kokoro>=0.9.4
+soundfile
+numpy
+scipy
+pillow
+rembg
+onnxruntime

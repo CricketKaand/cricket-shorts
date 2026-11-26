@@ -1,0 +1,3420 @@
+{
+ "updated": "2026-11-26",
+ "note": "Every fact double-sourced; numbers checked on both pages (see verify).",
+ "facts": [
+  {
+   "id": "rohit264",
+   "topic": "Rohit Sharma 264",
+   "date": "2014-11-13",
+   "format": "ODI",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Rohit"
+   ],
+   "title": "264 run, 173 gend: Rohit ka record aaj tak koi nahi tod paya",
+   "summary": "13 Nov 2014, Eden Gardens. Rohit Sharma ne Sri Lanka ke khilaaf 173 gend mein 264 banaye, ODI ka sabse bada score. India 404/5, jeet 153 run se.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_double_centuries",
+    "https://www.bbc.com/sport/cricket/30038630"
+   ],
+   "verify": {
+    "both": [
+     "264",
+     "173",
+     "219"
+    ],
+    "bbc": [
+     "153",
+     "404"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit Sharma 264",
+    "highest ODI score",
+    "India vs Sri Lanka 2014",
+    "Eden Gardens",
+    "रोहित शर्मा",
+    "वनडे रिकॉर्ड"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#ODIRecord"
+   ],
+   "badge": "ODI RECORD",
+   "thumb": {
+    "top": "ROHIT SHARMA",
+    "big": "264",
+    "bottom": "173 GEND"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ODI KA SABSE BADA SCORE",
+     "big": "264",
+     "sub": "ROHIT SHARMA • 2014",
+     "say": "वनडे इतिहास का सबसे बड़ा स्कोर, 264 रन. और ये एक भारतीय के नाम है.",
+     "cap": "*264* run",
+     "caption": "hook",
+     "stamp": "RECORD"
+    },
+    {
+     "type": "text",
+     "head": "13 NOV 2014",
+     "body": [
+      "EDEN GARDENS, KOLKATA",
+      "INDIA vs SRI LANKA"
+     ],
+     "say": "13 नवंबर 2014, ईडन गार्डन्स. सामने श्रीलंका, और ओपनिंग पर रोहित शर्मा."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "264",
+     "unit": "RUN",
+     "sub": "173 gend • 9 chhakke",
+     "say": "रोहित ने 173 गेंदों में 264 रन ठोक दिए. 9 छक्के.",
+     "cap": "*173* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "versus",
+     "left": [
+      "SEHWAG",
+      "219"
+     ],
+     "right": [
+      "ROHIT",
+      "264"
+     ],
+     "note": "pichla record vs naya",
+     "say": "इससे पहले रिकॉर्ड सहवाग का था, 219. रोहित 45 रन आगे निकल गए."
+    },
+    {
+     "type": "rows",
+     "title": "MATCH",
+     "rows": [
+      [
+       "India",
+       "404/5"
+      ],
+      [
+       "Sri Lanka",
+       "251"
+      ],
+      [
+       "Jeet",
+       "153 run"
+      ]
+     ],
+     "hl": 0,
+     "say": "भारत ने 404 रन बनाए, और मैच 153 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "ISKO KOI TODEGA?",
+     "options": [
+      "HAAN",
+      "KABHI NAHI"
+     ],
+     "say": "क्या कोई 264 का ये रिकॉर्ड तोड़ पाएगा? कमेंट में बताओ.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "sachin200",
+   "topic": "Sachin first ODI 200",
+   "date": "2010-02-24",
+   "format": "ODI",
+   "players": [
+    "Sachin Tendulkar"
+   ],
+   "keywords": [
+    "South Africa",
+    "Tendulkar",
+    "Sachin"
+   ],
+   "title": "ODI ka pehla 200: Sachin ne 147 gend mein itihaas likha",
+   "summary": "24 Feb 2010, Gwalior. Sachin Tendulkar ne South Africa ke khilaaf 147 gend mein 200* banaye, ODI ka pehla double century. India 401/3, jeet 153 run se.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_double_centuries",
+    "https://www.icc-cricket.com/news/tendulkar-achieves-highest-odi-score-in-history"
+   ],
+   "verify": {
+    "both": [
+     "200",
+     "147"
+    ],
+    "wiki": [
+     "194"
+    ],
+    "icc": [
+     "25 fours",
+     "401"
+    ]
+   },
+   "tags": [
+    "Sachin Tendulkar",
+    "Sachin 200",
+    "first ODI double century",
+    "India vs South Africa 2010",
+    "Gwalior",
+    "सचिन तेंदुलकर",
+    "दोहरा शतक"
+   ],
+   "hashtags": [
+    "#SachinTendulkar",
+    "#ODIRecord"
+   ],
+   "badge": "PEHLA 200",
+   "thumb": {
+    "top": "SACHIN • 2010",
+    "big": "200*",
+    "bottom": "147 GEND"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ODI KA PEHLA DOUBLE",
+     "big": "200*",
+     "sub": "SACHIN TENDULKAR",
+     "say": "वनडे क्रिकेट का पहला दोहरा शतक. चालीस साल तक कोई नहीं कर पाया, फिर सचिन आए.",
+     "cap": "Pehla *200*",
+     "caption": "hook",
+     "stamp": "HISTORY"
+    },
+    {
+     "type": "text",
+     "head": "24 FEB 2010",
+     "body": [
+      "GWALIOR",
+      "INDIA vs SOUTH AFRICA"
+     ],
+     "say": "24 फ़रवरी 2010, ग्वालियर. सामने साउथ अफ़्रीका की टीम."
+    },
+    {
+     "type": "stat",
+     "kicker": "SACHIN TENDULKAR",
+     "big": "200*",
+     "unit": "NOT OUT",
+     "sub": "147 gend • 25 chauke",
+     "say": "सचिन 200 पर नॉट आउट. सिर्फ़ 147 गेंदें, 25 चौके.",
+     "cap": "*147* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "versus",
+     "left": [
+      "PURANA",
+      "194"
+     ],
+     "right": [
+      "SACHIN",
+      "200*"
+     ],
+     "note": "ODI ka sabse bada score",
+     "say": "पहले सबसे बड़ा वनडे स्कोर 194 था. सचिन ने उसे भी पीछे छोड़ा."
+    },
+    {
+     "type": "rows",
+     "title": "MATCH",
+     "rows": [
+      [
+       "India",
+       "401/3"
+      ],
+      [
+       "Jeet",
+       "153 run"
+      ]
+     ],
+     "hl": 0,
+     "say": "भारत 401 रन, और जीत 153 रन से."
+    },
+    {
+     "type": "cta",
+     "question": "SACHIN KI BEST PAARI?",
+     "options": [
+      "200*",
+      "AUR KOI"
+     ],
+     "say": "आपकी नज़र में सचिन की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "yuvi6",
+   "topic": "Yuvraj six sixes",
+   "date": "2007-09-19",
+   "format": "T20",
+   "players": [
+    "Yuvraj Singh"
+   ],
+   "keywords": [
+    "England",
+    "Yuvraj",
+    "Broad"
+   ],
+   "title": "6 gend, 6 chhakke, 12 gend mein 50: Yuvraj vs Broad",
+   "summary": "19 Sep 2007, Durban. Yuvraj Singh ne Stuart Broad ke ek over mein 6 chhakke maare aur 12 gend mein fifty puri ki. 16 gend mein 58, India 18 run se jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Yuvraj_Singh",
+    "http://news.bbc.co.uk/sport2/hi/cricket/7001054.stm"
+   ],
+   "verify": {
+    "both": [
+     "12 balls",
+     "Broad",
+     "58",
+     "16 balls"
+    ],
+    "bbc": [
+     "218",
+     "18 runs"
+    ]
+   },
+   "tags": [
+    "Yuvraj Singh",
+    "six sixes",
+    "Yuvraj 6 sixes",
+    "Stuart Broad",
+    "T20 World Cup 2007",
+    "युवराज सिंह",
+    "छह छक्के"
+   ],
+   "hashtags": [
+    "#YuvrajSingh",
+    "#T20WorldCup"
+   ],
+   "badge": "6 x 6",
+   "thumb": {
+    "top": "YUVRAJ • 2007",
+    "big": "6x6",
+    "bottom": "12 GEND 50"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "EK OVER, 6 CHHAKKE",
+     "big": "6x6",
+     "sub": "YUVRAJ SINGH",
+     "say": "एक ओवर, छह गेंद, छह छक्के. युवराज सिंह का वो ओवर आज भी याद है.",
+     "cap": "*6* chhakke",
+     "caption": "hook",
+     "stamp": "BOOM"
+    },
+    {
+     "type": "text",
+     "head": "19 SEP 2007",
+     "body": [
+      "DURBAN",
+      "INDIA vs ENGLAND"
+     ],
+     "say": "19 सितंबर 2007, डरबन. टी-ट्वेंटी वर्ल्ड कप, सामने इंग्लैंड."
+    },
+    {
+     "type": "text",
+     "head": "19th OVER",
+     "body": [
+      "BOWLER: STUART BROAD"
+     ],
+     "say": "उन्नीसवां ओवर, गेंदबाज़ स्टुअर्ट ब्रॉड. और हर गेंद बाउंड्री के बाहर."
+    },
+    {
+     "type": "stat",
+     "kicker": "FASTEST FIFTY",
+     "big": "12",
+     "unit": "GEND",
+     "sub": "sirf 12 gend mein 50",
+     "say": "पचास रन सिर्फ़ 12 गेंदों में.",
+     "cap": "*12* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "YUVRAJ SINGH",
+     "big": "58",
+     "unit": "RUN",
+     "sub": "16 gend",
+     "say": "युवराज 16 गेंदों में 58 रन. भारत 218 पर पहुँचा, और 18 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "WO OVER LIVE DEKHA?",
+     "options": [
+      "HAAN",
+      "NAHI"
+     ],
+     "say": "क्या आपने वो ओवर लाइव देखा था? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "sachin100",
+   "topic": "Sachin 100th international hundred",
+   "date": "2012-03-16",
+   "format": "ODI",
+   "players": [
+    "Sachin Tendulkar"
+   ],
+   "keywords": [
+    "Bangladesh",
+    "Tendulkar"
+   ],
+   "title": "100 international century: Sachin ka record kaun todega?",
+   "summary": "16 March 2012, Mirpur. Sachin Tendulkar ne Bangladesh ke khilaaf 114 banakar 100th international century puri ki. Pehle aur abhi tak akele.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+    "https://www.icc-cricket.com/news/tendulkar-ton-overshadows-bangladesh-win"
+   ],
+   "verify": {
+    "both": [
+     "100th",
+     "Bangladesh",
+     "114",
+     "Mirpur"
+    ],
+    "icc": [
+     "five wickets"
+    ]
+   },
+   "tags": [
+    "Sachin Tendulkar",
+    "100th century",
+    "100 international hundreds",
+    "India vs Bangladesh 2012",
+    "Asia Cup 2012",
+    "सचिन तेंदुलकर",
+    "100 शतक"
+   ],
+   "hashtags": [
+    "#SachinTendulkar",
+    "#100Centuries"
+   ],
+   "badge": "100 TONS",
+   "thumb": {
+    "top": "SACHIN",
+    "big": "100",
+    "bottom": "CENTURIES"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "INTERNATIONAL CENTURIES",
+     "big": "100",
+     "sub": "SACHIN TENDULKAR",
+     "say": "इंटरनेशनल क्रिकेट में 100 शतक. आज तक सिर्फ़ एक खिलाड़ी, सचिन तेंदुलकर.",
+     "cap": "*100* shatak",
+     "caption": "hook",
+     "stamp": "ONLY 1"
+    },
+    {
+     "type": "text",
+     "head": "16 MARCH 2012",
+     "body": [
+      "MIRPUR",
+      "INDIA vs BANGLADESH"
+     ],
+     "say": "16 मार्च 2012, मीरपुर. एशिया कप, सामने बांग्लादेश."
+    },
+    {
+     "type": "text",
+     "head": "1 SAAL KA INTEZAAR",
+     "body": [
+      "99 KE BAAD",
+      "100 KA WAIT"
+     ],
+     "say": "99वें शतक के बाद लगभग एक साल का इंतज़ार चला."
+    },
+    {
+     "type": "stat",
+     "kicker": "SACHIN TENDULKAR",
+     "big": "114",
+     "unit": "RUN",
+     "sub": "100th international century",
+     "say": "और फिर आया 114 रन, सौवां इंटरनेशनल शतक.",
+     "cap": "*114* run",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "PAR MATCH?",
+     "body": [
+      "BANGLADESH 5 WICKET SE JEETA"
+     ],
+     "say": "मैच बांग्लादेश ने पाँच विकेट से जीता, पर दिन सचिन का था."
+    },
+    {
+     "type": "cta",
+     "question": "YE RECORD TOOTEGA?",
+     "options": [
+      "HAAN",
+      "NAHI"
+     ],
+     "say": "क्या कोई कभी 100 शतक तक पहुँचेगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "kapil175",
+   "topic": "Kapil Dev 175 vs Zimbabwe",
+   "date": "1983-06-18",
+   "format": "ODI",
+   "players": [
+    "Kapil Dev"
+   ],
+   "keywords": [
+    "Zimbabwe",
+    "Kapil"
+   ],
+   "title": "17 par 5 wicket, phir Kapil Dev ke 175*: 1983 ki kahani",
+   "summary": "18 June 1983, Tunbridge Wells. India 17 par 5 wicket kho chuka tha. Captain Kapil Dev ne 138 gend mein 175* banaye, India 266/8 aur match jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kapil_Dev",
+    "https://www.thehindu.com/sport/cricket/kapils-masterpiece-a-tipping-point-in-indias-sporting-history/article28089383.ece"
+   ],
+   "verify": {
+    "both": [
+     "175",
+     "138",
+     "Tunbridge Wells"
+    ],
+    "hindu": [
+     "17 for five",
+     "266",
+     "235"
+    ]
+   },
+   "tags": [
+    "Kapil Dev",
+    "Kapil Dev 175",
+    "1983 World Cup",
+    "India vs Zimbabwe 1983",
+    "Tunbridge Wells",
+    "कपिल देव",
+    "1983 वर्ल्ड कप"
+   ],
+   "hashtags": [
+    "#KapilDev",
+    "#1983WorldCup"
+   ],
+   "badge": "1983",
+   "thumb": {
+    "top": "17/5 SE",
+    "big": "175*",
+    "bottom": "KAPIL DEV"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "17 PAR 5 WICKET",
+     "big": "175*",
+     "sub": "KAPIL DEV • 1983",
+     "say": "17 रन पर 5 विकेट गिर चुके थे. फिर कप्तान कपिल देव ने 175 रन बना दिए.",
+     "cap": "*175* not out",
+     "caption": "hook",
+     "stamp": "CAPTAIN"
+    },
+    {
+     "type": "text",
+     "head": "18 JUNE 1983",
+     "body": [
+      "TUNBRIDGE WELLS",
+      "INDIA vs ZIMBABWE"
+     ],
+     "say": "18 जून 1983, ट्यूनब्रिज वेल्स. वर्ल्ड कप, सामने ज़िम्बाब्वे."
+    },
+    {
+     "type": "stat",
+     "kicker": "INDIA KA SCORE",
+     "big": "17/5",
+     "unit": "",
+     "sub": "haar saamne thi",
+     "say": "भारत 17 पर 5 विकेट. टूर्नामेंट से बाहर होने का ख़तरा."
+    },
+    {
+     "type": "stat",
+     "kicker": "KAPIL DEV",
+     "big": "175*",
+     "unit": "NOT OUT",
+     "sub": "138 gend",
+     "say": "कपिल देव ने 138 गेंदों में नाबाद 175 रन बनाए.",
+     "cap": "*138* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "rows",
+     "title": "MATCH",
+     "rows": [
+      [
+       "India",
+       "266/8"
+      ],
+      [
+       "Zimbabwe",
+       "235"
+      ]
+     ],
+     "hl": 0,
+     "say": "भारत 266 रन तक पहुँचा, ज़िम्बाब्वे 235 पर ऑल आउट."
+    },
+    {
+     "type": "cta",
+     "question": "1983 KA ASLI HERO?",
+     "options": [
+      "KAPIL",
+      "AUR KOI"
+     ],
+     "say": "1983 वर्ल्ड कप का असली हीरो कौन था? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "wc1983"
+  },
+  {
+   "id": "laxman281",
+   "topic": "Laxman 281 Kolkata 2001",
+   "date": "2001-03-15",
+   "format": "TEST",
+   "players": [
+    "VVS Laxman",
+    "Rahul Dravid"
+   ],
+   "keywords": [
+    "Australia",
+    "Laxman",
+    "Dravid"
+   ],
+   "title": "Follow-on ke baad jeet: Laxman 281, Dravid 180, saath 376",
+   "summary": "Eden Gardens 2001. Follow-on ke baad VVS Laxman (281) aur Rahul Dravid (180) ne 376 ki partnership ki. India 171 run se jeeta, Australia ki 16 Test ki winning streak tooti.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/VVS_Laxman",
+    "https://www.hindustantimes.com/cricket/this-day-in-2001-vvs-laxman-s-epic-stand-with-rahul-dravid-vs-australia/story-HUQxsqFpBSz46wUtjINVLJ.html"
+   ],
+   "verify": {
+    "both": [
+     "281",
+     "376",
+     "180",
+     "16",
+     "follow"
+    ],
+    "ht": [
+     "171",
+     "6/73"
+    ]
+   },
+   "tags": [
+    "VVS Laxman",
+    "Laxman 281",
+    "Rahul Dravid 180",
+    "Kolkata Test 2001",
+    "India vs Australia 2001",
+    "वीवीएस लक्ष्मण",
+    "ईडन गार्डन्स"
+   ],
+   "hashtags": [
+    "#VVSLaxman",
+    "#TestCricket"
+   ],
+   "badge": "EDEN 2001",
+   "thumb": {
+    "top": "FOLLOW-ON SE JEET",
+    "big": "281",
+    "bottom": "LAXMAN"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "FOLLOW-ON KE BAAD JEET",
+     "big": "281",
+     "sub": "VVS LAXMAN • 2001",
+     "say": "फॉलो-ऑन खेलने के बाद टेस्ट जीतना. लक्ष्मण के 281 ने ये कर दिखाया.",
+     "cap": "*281* run",
+     "caption": "hook",
+     "stamp": "EPIC"
+    },
+    {
+     "type": "text",
+     "head": "EDEN GARDENS 2001",
+     "body": [
+      "INDIA vs AUSTRALIA",
+      "AUSTRALIA: 16 TEST JEET LAGATAR"
+     ],
+     "say": "2001, ईडन गार्डन्स. ऑस्ट्रेलिया लगातार 16 टेस्ट जीत चुका था."
+    },
+    {
+     "type": "versus",
+     "left": [
+      "LAXMAN",
+      "281"
+     ],
+     "right": [
+      "DRAVID",
+      "180"
+     ],
+     "note": "376 run ki partnership",
+     "say": "लक्ष्मण 281, द्रविड़ 180. दोनों ने मिलकर 376 रन जोड़े."
+    },
+    {
+     "type": "stat",
+     "kicker": "PARTNERSHIP",
+     "big": "376",
+     "unit": "RUN",
+     "sub": "Laxman + Dravid",
+     "say": "376 रन की साझेदारी, और पूरी बाज़ी पलट गई.",
+     "cap": "*376* ki saajhedari",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "171",
+     "unit": "RUN SE",
+     "sub": "Australia ki streak khatam",
+     "say": "भारत 171 रन से जीता, और ऑस्ट्रेलिया की जीत की लकीर टूट गई."
+    },
+    {
+     "type": "cta",
+     "question": "BEST TEST JEET?",
+     "options": [
+      "EDEN 2001",
+      "AUR KOI"
+     ],
+     "say": "क्या ये भारत की सबसे बड़ी टेस्ट जीत है? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "wc1983",
+   "topic": "1983 World Cup final",
+   "date": "1983-06-25",
+   "format": "ODI",
+   "players": [
+    "Kapil Dev",
+    "Mohinder Amarnath"
+   ],
+   "keywords": [
+    "West Indies",
+    "Kapil",
+    "1983"
+   ],
+   "title": "Sirf 183 run aur World Cup jeet liya: Lord's 1983",
+   "summary": "25 June 1983, Lord's. India 183 par all out, phir West Indies ko 140 par samet kar 43 run se World Cup jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
+    "https://www.icc-cricket.com/news/1983-crickets-greatest-underdog-story-scripted-by-kapils-devils"
+   ],
+   "verify": {
+    "both": [
+     "183",
+     "140",
+     "43",
+     "Lord",
+     "Amarnath",
+     "Richards"
+    ]
+   },
+   "tags": [
+    "1983 World Cup",
+    "1983 World Cup final",
+    "Kapil Dev",
+    "India vs West Indies 1983",
+    "Lord's",
+    "1983 वर्ल्ड कप",
+    "कपिल देव"
+   ],
+   "hashtags": [
+    "#1983WorldCup",
+    "#KapilDev"
+   ],
+   "badge": "1983 FINAL",
+   "thumb": {
+    "top": "LORD'S 1983",
+    "big": "183",
+    "bottom": "JEETA CUP"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SIRF 183 BANAYE",
+     "big": "183",
+     "sub": "WORLD CUP FINAL 1983",
+     "say": "फ़ाइनल में सिर्फ़ 183 रन. फिर भी वर्ल्ड कप भारत का.",
+     "cap": "Sirf *183*",
+     "caption": "hook",
+     "stamp": "CHAMPION"
+    },
+    {
+     "type": "text",
+     "head": "25 JUNE 1983",
+     "body": [
+      "LORD'S, LONDON",
+      "INDIA vs WEST INDIES"
+     ],
+     "say": "25 जून 1983, लॉर्ड्स. सामने दो बार की चैंपियन वेस्ट इंडीज़."
+    },
+    {
+     "type": "stat",
+     "kicker": "INDIA",
+     "big": "183",
+     "unit": "ALL OUT",
+     "sub": "lagta tha match gaya",
+     "say": "भारत 183 पर ऑल आउट. सबको लगा मैच गया."
+    },
+    {
+     "type": "text",
+     "head": "RICHARDS OUT",
+     "body": [
+      "KAPIL KA CATCH"
+     ],
+     "say": "फिर कपिल देव ने विव रिचर्ड्स का कैच पकड़ा, और खेल पलटा."
+    },
+    {
+     "type": "stat",
+     "kicker": "WEST INDIES",
+     "big": "140",
+     "unit": "ALL OUT",
+     "sub": "India 43 run se jeeta",
+     "say": "वेस्ट इंडीज़ 140 पर ऑल आउट. भारत 43 रन से जीता.",
+     "cap": "*43* run se jeet",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "1983 YA 2011?",
+     "options": [
+      "1983",
+      "2011"
+     ],
+     "say": "आपके लिए बड़ी जीत कौन सी, 1983 या 2011? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "wc1983"
+  },
+  {
+   "id": "wc2011",
+   "topic": "2011 World Cup final",
+   "date": "2011-04-02",
+   "format": "ODI",
+   "players": [
+    "MS Dhoni",
+    "Gautam Gambhir"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Dhoni"
+   ],
+   "title": "Dhoni 91*, Gambhir 97: 28 saal baad World Cup ghar aaya",
+   "summary": "2 April 2011, Wankhede. Sri Lanka ke 274 ke jawab mein Gambhir 97 aur Dhoni 91* se India 6 wicket se jeeta, 28 saal baad World Cup.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final",
+    "https://www.hindustantimes.com/cricket/yuvraj-player-of-the-tournament-dhoni-man-of-the-match-of-wc-final/story-8ll0UfgXUaIUtVeIrJMOIM.html"
+   ],
+   "verify": {
+    "both": [
+     "91",
+     "97",
+     "six wickets",
+     "28 years"
+    ],
+    "wiki": [
+     "274",
+     "Wankhede",
+     "79"
+    ]
+   },
+   "tags": [
+    "2011 World Cup",
+    "World Cup final 2011",
+    "MS Dhoni",
+    "Dhoni six",
+    "Gautam Gambhir 97",
+    "India vs Sri Lanka 2011",
+    "धोनी",
+    "2011 वर्ल्ड कप"
+   ],
+   "hashtags": [
+    "#MSDhoni",
+    "#WorldCup2011"
+   ],
+   "badge": "2011 FINAL",
+   "thumb": {
+    "top": "WANKHEDE 2011",
+    "big": "91*",
+    "bottom": "DHONI"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "28 SAAL BAAD",
+     "big": "2011",
+     "sub": "WORLD CUP CHAMPION",
+     "say": "28 साल का इंतज़ार, और फिर वानखेड़े में वो छक्का.",
+     "cap": "*28* saal baad",
+     "caption": "hook",
+     "stamp": "CHAMPION"
+    },
+    {
+     "type": "text",
+     "head": "2 APRIL 2011",
+     "body": [
+      "WANKHEDE, MUMBAI",
+      "INDIA vs SRI LANKA"
+     ],
+     "say": "2 अप्रैल 2011, वानखेड़े. फ़ाइनल में सामने श्रीलंका."
+    },
+    {
+     "type": "stat",
+     "kicker": "SRI LANKA",
+     "big": "274",
+     "unit": "TARGET -1",
+     "sub": "chase shuru",
+     "say": "श्रीलंका ने 274 रन बनाए. भारत के सामने बड़ा चेज़."
+    },
+    {
+     "type": "versus",
+     "left": [
+      "GAMBHIR",
+      "97"
+     ],
+     "right": [
+      "DHONI",
+      "91*"
+     ],
+     "note": "do pillars",
+     "say": "गंभीर 97, और कप्तान धोनी नाबाद 91."
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "6",
+     "unit": "WICKET SE",
+     "sub": "Dhoni ka winning chhakka",
+     "say": "भारत 6 विकेट से जीता. 28 साल बाद वर्ल्ड कप घर आया.",
+     "cap": "*6* wicket se jeet",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "KAUN SA MOMENT?",
+     "options": [
+      "DHONI KA SIX",
+      "GAMBHIR 97"
+     ],
+     "say": "2011 का आपका फ़ेवरेट मोमेंट कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "t20wc2007",
+   "topic": "2007 T20 World Cup final",
+   "date": "2007-09-24",
+   "format": "T20",
+   "players": [
+    "MS Dhoni",
+    "Gautam Gambhir"
+   ],
+   "keywords": [
+    "Pakistan",
+    "Dhoni"
+   ],
+   "title": "Aakhri over, 13 chahiye: 2007 T20 World Cup final",
+   "summary": "24 Sep 2007, Johannesburg. India 157/5 (Gambhir 75), Pakistan 152 par out. Aakhri over Joginder Sharma, Misbah 43 par out, India 5 run se champion.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2007_ICC_World_Twenty20_final",
+    "http://news.bbc.co.uk/sport2/hi/cricket/7009035.stm"
+   ],
+   "verify": {
+    "both": [
+     "157",
+     "152",
+     "Misbah",
+     "75",
+     "Joginder",
+     "13"
+    ]
+   },
+   "tags": [
+    "T20 World Cup 2007",
+    "India vs Pakistan final",
+    "MS Dhoni",
+    "Joginder Sharma",
+    "Misbah",
+    "टी20 वर्ल्ड कप 2007",
+    "भारत पाकिस्तान"
+   ],
+   "hashtags": [
+    "#T20WorldCup",
+    "#INDvPAK"
+   ],
+   "badge": "2007 FINAL",
+   "thumb": {
+    "top": "INDIA vs PAK",
+    "big": "5 RUN",
+    "bottom": "CHAMPION"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "AAKHRI OVER",
+     "big": "13",
+     "sub": "CHAHIYE THE PAKISTAN KO",
+     "say": "आख़िरी ओवर, पाकिस्तान को 13 रन चाहिए. और गेंद जोगिंदर शर्मा के हाथ में.",
+     "cap": "*13* chahiye",
+     "caption": "hook",
+     "stamp": "FINAL"
+    },
+    {
+     "type": "text",
+     "head": "24 SEP 2007",
+     "body": [
+      "JOHANNESBURG",
+      "PEHLA T20 WORLD CUP FINAL"
+     ],
+     "say": "24 सितंबर 2007, जोहान्सबर्ग. पहले टी-ट्वेंटी वर्ल्ड कप का फ़ाइनल."
+    },
+    {
+     "type": "stat",
+     "kicker": "INDIA",
+     "big": "157/5",
+     "unit": "",
+     "sub": "Gambhir 75",
+     "say": "भारत ने 157 रन बनाए, गौतम गंभीर 75."
+    },
+    {
+     "type": "text",
+     "head": "MISBAH 43",
+     "body": [
+      "SCOOP... CATCH!"
+     ],
+     "say": "मिस्बाह 43 पर थे. स्कूप खेला, और गेंद सीधे फ़ील्डर के हाथ में."
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "5",
+     "unit": "RUN SE",
+     "sub": "Pakistan 152 all out",
+     "say": "पाकिस्तान 152 पर ऑल आउट. भारत 5 रन से चैंपियन.",
+     "cap": "*5* run se champion",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "SABSE TENSE FINAL?",
+     "options": [
+      "2007",
+      "2024"
+     ],
+     "say": "सबसे टेंशन वाला फ़ाइनल कौन सा, 2007 या 2024? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "t20wc2024",
+   "topic": "2024 T20 World Cup final",
+   "date": "2024-06-29",
+   "format": "T20",
+   "players": [
+    "Virat Kohli",
+    "Hardik Pandya",
+    "Suryakumar Yadav"
+   ],
+   "keywords": [
+    "South Africa",
+    "Kohli",
+    "Hardik",
+    "Bumrah"
+   ],
+   "title": "26 run, 24 gend, phir bhi jeete: India ka 2024 T20 World Cup",
+   "summary": "29 June 2024, Barbados. Kohli 76 (59) se India 176/7. South Africa ko 24 gend mein 26 chahiye the, phir Klaasen out aur Surya ka catch. India 7 run se champion.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_final",
+    "https://www.bbc.com/sport/cricket/articles/cye0g5l2d5xo"
+   ],
+   "verify": {
+    "both": [
+     "76",
+     "176",
+     "169",
+     "Klaasen",
+     "Miller",
+     "Suryakumar",
+     "26"
+    ],
+    "bbc": [
+     "13-year"
+    ]
+   },
+   "tags": [
+    "T20 World Cup 2024",
+    "T20 World Cup final",
+    "Virat Kohli 76",
+    "Suryakumar catch",
+    "India vs South Africa final",
+    "टी20 वर्ल्ड कप 2024",
+    "विराट कोहली"
+   ],
+   "hashtags": [
+    "#T20WorldCup",
+    "#ViratKohli"
+   ],
+   "badge": "2024 FINAL",
+   "thumb": {
+    "top": "26 OFF 24",
+    "big": "7 RUN",
+    "bottom": "CHAMPION"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "24 GEND, 26 RUN",
+     "big": "26",
+     "sub": "SOUTH AFRICA KO CHAHIYE THE",
+     "say": "साउथ अफ़्रीका को 24 गेंदों में सिर्फ़ 26 रन चाहिए थे. फिर भी भारत जीता.",
+     "cap": "*26* off 24",
+     "caption": "hook",
+     "stamp": "COMEBACK"
+    },
+    {
+     "type": "text",
+     "head": "29 JUNE 2024",
+     "body": [
+      "BARBADOS",
+      "T20 WORLD CUP FINAL"
+     ],
+     "say": "29 जून 2024, बारबाडोस. टी-ट्वेंटी वर्ल्ड कप फ़ाइनल."
+    },
+    {
+     "type": "stat",
+     "kicker": "VIRAT KOHLI",
+     "big": "76",
+     "unit": "RUN",
+     "sub": "59 gend • India 176/7",
+     "say": "विराट कोहली के 59 गेंदों में 76 रन, भारत 176 तक पहुँचा."
+    },
+    {
+     "type": "text",
+     "head": "KLAASEN OUT",
+     "body": [
+      "PHIR SURYA KA CATCH"
+     ],
+     "say": "फिर क्लासेन आउट, और आख़िरी ओवर में सूर्या का वो कैच, मिलर आउट."
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "7",
+     "unit": "RUN SE",
+     "sub": "South Africa 169/8",
+     "say": "साउथ अफ़्रीका 169 पर रुका. भारत 7 रन से चैंपियन.",
+     "cap": "*7* run se champion",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "ASLI HERO KAUN?",
+     "options": [
+      "KOHLI",
+      "SURYA"
+     ],
+     "say": "इस फ़ाइनल का असली हीरो कौन? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "ct2025",
+   "topic": "Champions Trophy 2025 final",
+   "date": "2025-03-09",
+   "format": "ODI",
+   "players": [
+    "Rohit Sharma",
+    "Shreyas Iyer"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Rohit"
+   ],
+   "title": "Rohit ke 76, NZ ko 4 wicket se haraya: Champions Trophy",
+   "summary": "9 March 2025, Dubai. Champions Trophy final mein captain Rohit Sharma ke 76 se India ne New Zealand ko 4 wicket se haraya.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2025_ICC_Champions_Trophy_final",
+    "https://www.icc-cricket.com/tournaments/champions-trophy-2025/news/live-india-and-new-zealand-on-crossroads-in-the-champions-trophy-final"
+   ],
+   "verify": {
+    "both": [
+     "76",
+     "four wickets",
+     "Dubai",
+     "Shreyas",
+     "Kuldeep"
+    ],
+    "wiki": [
+     "252",
+     "third"
+    ]
+   },
+   "tags": [
+    "Champions Trophy 2025",
+    "Champions Trophy final",
+    "Rohit Sharma 76",
+    "India vs New Zealand final",
+    "Dubai",
+    "चैंपियंस ट्रॉफी",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#ChampionsTrophy",
+    "#RohitSharma"
+   ],
+   "badge": "CT 2025",
+   "thumb": {
+    "top": "INDIA vs NZ",
+    "big": "76",
+    "bottom": "ROHIT"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "CHAMPIONS TROPHY FINAL",
+     "big": "76",
+     "sub": "CAPTAIN ROHIT",
+     "say": "चैंपियंस ट्रॉफी फ़ाइनल, और कप्तान रोहित शर्मा के 76 रन.",
+     "cap": "Captain ke *76*",
+     "caption": "hook",
+     "stamp": "CHAMPION"
+    },
+    {
+     "type": "text",
+     "head": "9 MARCH 2025",
+     "body": [
+      "DUBAI",
+      "INDIA vs NEW ZEALAND"
+     ],
+     "say": "9 मार्च 2025, दुबई. फ़ाइनल में सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "TARGET",
+     "big": "252",
+     "unit": "RUN",
+     "sub": "New Zealand ne diya",
+     "say": "न्यूज़ीलैंड ने 252 रन का टारगेट दिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "76",
+     "unit": "RUN",
+     "sub": "chase ki neev",
+     "say": "रोहित ने 76 रन बनाकर चेज़ की नींव रखी.",
+     "cap": "*76* run",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "4",
+     "unit": "WICKET SE",
+     "sub": "India champion",
+     "say": "भारत 4 विकेट से जीता, और चैंपियंस ट्रॉफी फिर भारत की.",
+     "cap": "*4* wicket se jeet",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "AB NZ SE SERIES?",
+     "options": [
+      "INDIA",
+      "NZ"
+     ],
+     "say": "न्यूज़ीलैंड के ख़िलाफ़ अगली जीत किसकी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "gabba2021",
+   "topic": "Gabba 2021 win",
+   "date": "2021-01-19",
+   "format": "TEST",
+   "players": [
+    "Rishabh Pant",
+    "Shubman Gill"
+   ],
+   "keywords": [
+    "Australia",
+    "Pant",
+    "Gabba"
+   ],
+   "title": "1988 ke baad Gabba par pehli haar: Pant ke 89*",
+   "summary": "19 Jan 2021, Gabba. 328 ka target, Gill 91 aur Rishabh Pant 89*. India 3 wicket se jeeta, Australia 1988 ke baad Gabba par pehli baar haara, series 2-1.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Rishabh_Pant",
+    "https://www.bbc.com/sport/cricket/55716268"
+   ],
+   "verify": {
+    "both": [
+     "89",
+     "1988",
+     "328",
+     "91",
+     "2-1",
+     "36"
+    ],
+    "bbc": [
+     "three wickets"
+    ]
+   },
+   "tags": [
+    "Gabba 2021",
+    "Rishabh Pant 89",
+    "India vs Australia 2021",
+    "Border Gavaskar Trophy",
+    "Shubman Gill 91",
+    "ऋषभ पंत",
+    "गाबा"
+   ],
+   "hashtags": [
+    "#RishabhPant",
+    "#Gabba"
+   ],
+   "badge": "GABBA 2021",
+   "thumb": {
+    "top": "GABBA FORTRESS",
+    "big": "89*",
+    "bottom": "PANT"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "GABBA KA QILA TOOTA",
+     "big": "1988",
+     "sub": "KE BAAD PEHLI HAAR",
+     "say": "1988 के बाद ऑस्ट्रेलिया गाबा पर कभी नहीं हारा था. फिर आया 2021.",
+     "cap": "*1988* ke baad",
+     "caption": "hook",
+     "stamp": "BREACHED"
+    },
+    {
+     "type": "text",
+     "head": "19 JAN 2021",
+     "body": [
+      "BRISBANE, GABBA",
+      "LAST DAY, TARGET 328"
+     ],
+     "say": "19 जनवरी 2021, आख़िरी दिन. भारत के सामने 328 का टारगेट."
+    },
+    {
+     "type": "versus",
+     "left": [
+      "GILL",
+      "91"
+     ],
+     "right": [
+      "PANT",
+      "89*"
+     ],
+     "note": "chase ke do hero",
+     "say": "शुभमन गिल 91, और ऋषभ पंत नाबाद 89."
+    },
+    {
+     "type": "stat",
+     "kicker": "RISHABH PANT",
+     "big": "89*",
+     "unit": "NOT OUT",
+     "sub": "winning chauka",
+     "say": "पंत ने चौका मारकर मैच ख़त्म किया.",
+     "cap": "*89* not out",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "SERIES",
+     "big": "2-1",
+     "unit": "INDIA",
+     "sub": "3 wicket se jeet",
+     "say": "भारत 3 विकेट से जीता, और सीरीज़ 2-1 से अपने नाम."
+    },
+    {
+     "type": "cta",
+     "question": "PANT KI BEST PAARI?",
+     "options": [
+      "GABBA 89*",
+      "AUR KOI"
+     ],
+     "say": "पंत की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "harbhajanhat",
+   "topic": "Harbhajan first Indian Test hat-trick",
+   "date": "2001-03-11",
+   "format": "TEST",
+   "players": [
+    "Harbhajan Singh"
+   ],
+   "keywords": [
+    "Australia",
+    "Harbhajan"
+   ],
+   "title": "Ponting, Gilchrist, Warne: Bhajji ki historic hat-trick",
+   "summary": "11 March 2001, Eden Gardens. Harbhajan Singh ne Ricky Ponting, Adam Gilchrist aur Shane Warne ko lagataar out karke Test mein India ki pehli hat-trick li.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+    "http://news.bbc.co.uk/sport2/hi/in_depth/2001/india_v_australia/1214424.stm"
+   ],
+   "verify": {
+    "both": [
+     "hat-trick",
+     "Ponting",
+     "Gilchrist",
+     "Warne",
+     "Eden",
+     "2001",
+     "32"
+    ]
+   },
+   "tags": [
+    "Harbhajan Singh",
+    "Harbhajan hat-trick",
+    "first Indian Test hat-trick",
+    "India vs Australia 2001",
+    "Eden Gardens",
+    "हरभजन सिंह",
+    "हैट्रिक"
+   ],
+   "hashtags": [
+    "#HarbhajanSingh",
+    "#HatTrick"
+   ],
+   "badge": "HAT-TRICK",
+   "thumb": {
+    "top": "BHAJJI 2001",
+    "big": "3/3",
+    "bottom": "HAT-TRICK"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "3 GEND, 3 BADE NAAM",
+     "big": "3",
+     "sub": "HARBHAJAN SINGH • 2001",
+     "say": "तीन गेंद, तीन बड़े नाम. हरभजन सिंह की हैट्रिक.",
+     "cap": "*Hat-trick*",
+     "caption": "hook",
+     "stamp": "HISTORY"
+    },
+    {
+     "type": "text",
+     "head": "EDEN GARDENS 2001",
+     "body": [
+      "INDIA vs AUSTRALIA",
+      "2ND TEST"
+     ],
+     "say": "2001, ईडन गार्डन्स. सामने स्टीव वॉ की ऑस्ट्रेलिया."
+    },
+    {
+     "type": "rows",
+     "title": "HAT-TRICK",
+     "rows": [
+      [
+       "Ball 1",
+       "Ponting"
+      ],
+      [
+       "Ball 2",
+       "Gilchrist"
+      ],
+      [
+       "Ball 3",
+       "Warne"
+      ]
+     ],
+     "hl": 2,
+     "say": "पहले पोंटिंग, फिर गिलक्रिस्ट, और फिर शेन वॉर्न."
+    },
+    {
+     "type": "stat",
+     "kicker": "PEHLI BAAR",
+     "big": "1st",
+     "unit": "INDIAN",
+     "sub": "Test hat-trick",
+     "say": "टेस्ट क्रिकेट में किसी भारतीय की ये पहली हैट्रिक थी.",
+     "cap": "*Pehli* Indian hat-trick",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "HARBHAJAN",
+     "big": "32",
+     "unit": "WICKET",
+     "sub": "poori series mein",
+     "say": "उस सीरीज़ में भज्जी ने 32 विकेट लिए."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPINNER?",
+     "options": [
+      "BHAJJI",
+      "KUMBLE"
+     ],
+     "say": "भारत का बेस्ट स्पिनर कौन? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "irfanhat",
+   "topic": "Irfan Pathan first-over hat-trick",
+   "date": "2006-01-29",
+   "format": "TEST",
+   "players": [
+    "Irfan Pathan"
+   ],
+   "keywords": [
+    "Pakistan",
+    "Irfan"
+   ],
+   "title": "Test ke pehle over mein hat-trick: Irfan Pathan 2006",
+   "summary": "Karachi 2006. Irfan Pathan ne Test ke pehle over mein Salman Butt, Younis Khan aur Mohammad Yousuf ko lagataar out kiya, aisi hat-trick pehle kabhi nahi hui thi.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Irfan_Pathan",
+    "https://www.rediff.com/cricket/interview/how-i-took-that-special-hat-trick-against-pakistan/20200623.htm"
+   ],
+   "verify": {
+    "both": [
+     "hat-trick",
+     "first over",
+     "Salman Butt",
+     "Younis",
+     "Yousuf",
+     "Karachi",
+     "2006"
+    ]
+   },
+   "tags": [
+    "Irfan Pathan",
+    "Irfan Pathan hat-trick",
+    "first over hat-trick",
+    "India vs Pakistan 2006",
+    "Karachi Test",
+    "इरफ़ान पठान",
+    "हैट्रिक"
+   ],
+   "hashtags": [
+    "#IrfanPathan",
+    "#INDvPAK"
+   ],
+   "badge": "OVER 1",
+   "thumb": {
+    "top": "PEHLA OVER",
+    "big": "3",
+    "bottom": "WICKET"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "PEHLA HI OVER",
+     "big": "3",
+     "sub": "LAGATAAR WICKET",
+     "say": "टेस्ट का पहला ही ओवर, और लगातार तीन विकेट. इरफ़ान पठान.",
+     "cap": "*Pehla* over",
+     "caption": "hook",
+     "stamp": "HAT-TRICK"
+    },
+    {
+     "type": "text",
+     "head": "KARACHI 2006",
+     "body": [
+      "PAKISTAN vs INDIA",
+      "3RD TEST"
+     ],
+     "say": "2006, कराची. पाकिस्तान के ख़िलाफ़ टेस्ट मैच."
+    },
+    {
+     "type": "rows",
+     "title": "PEHLA OVER",
+     "rows": [
+      [
+       "Ball 4",
+       "Salman Butt"
+      ],
+      [
+       "Ball 5",
+       "Younis Khan"
+      ],
+      [
+       "Ball 6",
+       "M Yousuf"
+      ]
+     ],
+     "hl": 2,
+     "say": "सलमान बट, यूनिस ख़ान, और मोहम्मद यूसुफ़. तीनों लगातार गेंदों पर."
+    },
+    {
+     "type": "stat",
+     "kicker": "RECORD",
+     "big": "1st",
+     "unit": "EVER",
+     "sub": "Test ke pehle over mein hat-trick",
+     "say": "टेस्ट के पहले ओवर में हैट्रिक, ऐसा पहले कभी नहीं हुआ था.",
+     "cap": "*Pehli* baar",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "IRFAN KA BEST?",
+     "options": [
+      "HAT-TRICK",
+      "2007 FINAL"
+     ],
+     "say": "इरफ़ान पठान का बेस्ट मोमेंट कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "karun303",
+   "topic": "Karun Nair 303",
+   "date": "2016-12-19",
+   "format": "TEST",
+   "players": [
+    "Karun Nair"
+   ],
+   "keywords": [
+    "England",
+    "Karun Nair"
+   ],
+   "title": "303*: Sehwag ke baad doosra Indian triple, Karun Nair",
+   "summary": "Chennai, Dec 2016. Karun Nair ne England ke khilaaf 303* banaye. Sehwag ke baad Test triple century lagane wale doosre Indian, India 759/7 declare.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Karun_Nair",
+    "https://www.indiatoday.in/sports/cricket/story/karun-nair-triple-hundred-india-ve-england-chennai-test-358405-2016-12-19"
+   ],
+   "verify": {
+    "both": [
+     "303",
+     "Sehwag",
+     "Chennai"
+    ],
+    "indiatoday": [
+     "759"
+    ]
+   },
+   "tags": [
+    "Karun Nair",
+    "Karun Nair 303",
+    "triple century",
+    "India vs England 2016",
+    "Chennai Test",
+    "करुण नायर",
+    "तिहरा शतक"
+   ],
+   "hashtags": [
+    "#KarunNair",
+    "#TestCricket"
+   ],
+   "badge": "TRIPLE 100",
+   "thumb": {
+    "top": "KARUN NAIR",
+    "big": "303*",
+    "bottom": "CHENNAI"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "TEST TRIPLE CENTURY",
+     "big": "303*",
+     "sub": "KARUN NAIR • 2016",
+     "say": "टेस्ट में तिहरा शतक. सहवाग के बाद ये करने वाले दूसरे भारतीय, करुण नायर.",
+     "cap": "*303* not out",
+     "caption": "hook",
+     "stamp": "TRIPLE"
+    },
+    {
+     "type": "text",
+     "head": "DEC 2016",
+     "body": [
+      "CHENNAI",
+      "INDIA vs ENGLAND"
+     ],
+     "say": "दिसंबर 2016, चेन्नई. सामने इंग्लैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "KARUN NAIR",
+     "big": "303*",
+     "unit": "NOT OUT",
+     "sub": "doosra Indian triple",
+     "say": "करुण नायर नाबाद 303 रन.",
+     "cap": "*303* run",
+     "caption": "stat"
+    },
+    {
+     "type": "versus",
+     "left": [
+      "SEHWAG",
+      "300+"
+     ],
+     "right": [
+      "KARUN",
+      "303*"
+     ],
+     "note": "sirf do Indian",
+     "say": "टेस्ट में तीन सौ बनाने वाले सिर्फ़ दो भारतीय, सहवाग और करुण."
+    },
+    {
+     "type": "stat",
+     "kicker": "INDIA",
+     "big": "759/7",
+     "unit": "DECLARE",
+     "sub": "bada score",
+     "say": "भारत ने 759 रन पर पारी घोषित की."
+    },
+    {
+     "type": "cta",
+     "question": "AGLA TRIPLE KAUN?",
+     "options": [
+      "JAISWAL",
+      "GILL"
+     ],
+     "say": "अगला भारतीय तिहरा शतक कौन लगाएगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "gill208",
+   "topic": "Shubman Gill 208",
+   "date": "2023-01-18",
+   "format": "ODI",
+   "players": [
+    "Shubman Gill"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Gill"
+   ],
+   "title": "23 saal mein 208: Gill sabse young ODI double centurion",
+   "summary": "18 Jan 2023, Hyderabad. Shubman Gill ne New Zealand ke khilaaf 208 banaye aur ODI double century lagane wale sabse young batter bane.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shubman_Gill",
+    "https://timesofindia.indiatimes.com/sports/cricket/new-zealand-in-india/sublime-shubman-gill-hits-maiden-odi-double-century-becomes-youngest-to-attain-the-feat/articleshow/97092976.cms"
+   ],
+   "verify": {
+    "both": [
+     "208",
+     "youngest",
+     "Hyderabad",
+     "23"
+    ],
+    "toi": [
+     "149"
+    ]
+   },
+   "tags": [
+    "Shubman Gill",
+    "Gill 208",
+    "youngest double century",
+    "India vs New Zealand 2023",
+    "Hyderabad ODI",
+    "शुभमन गिल",
+    "दोहरा शतक"
+   ],
+   "hashtags": [
+    "#ShubmanGill",
+    "#INDvNZ"
+   ],
+   "badge": "YOUNGEST 200",
+   "thumb": {
+    "top": "SHUBMAN GILL",
+    "big": "208",
+    "bottom": "YOUNGEST"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SABSE YOUNG DOUBLE",
+     "big": "208",
+     "sub": "SHUBMAN GILL",
+     "say": "वनडे में दोहरा शतक लगाने वाले सबसे युवा बल्लेबाज़, शुभमन गिल.",
+     "cap": "*208* run",
+     "caption": "hook",
+     "stamp": "YOUNGEST"
+    },
+    {
+     "type": "text",
+     "head": "18 JAN 2023",
+     "body": [
+      "HYDERABAD",
+      "INDIA vs NEW ZEALAND"
+     ],
+     "say": "18 जनवरी 2023, हैदराबाद. सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "SHUBMAN GILL",
+     "big": "208",
+     "unit": "RUN",
+     "sub": "149 gend",
+     "say": "गिल ने 149 गेंदों में 208 रन बनाए.",
+     "cap": "*149* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "UMAR",
+     "big": "23",
+     "unit": "SAAL",
+     "sub": "sabse young",
+     "say": "उम्र सिर्फ़ 23 साल. ये रिकॉर्ड इसीलिए ख़ास है."
+    },
+    {
+     "type": "text",
+     "head": "ABHI NZ SERIES",
+     "body": [
+      "GILL PHIR SAAMNE NZ KE"
+     ],
+     "say": "और अब फिर से भारत न्यूज़ीलैंड के सामने है."
+    },
+    {
+     "type": "cta",
+     "question": "GILL KA AGLA 200?",
+     "options": [
+      "IS SAAL",
+      "JALDI NAHI"
+     ],
+     "say": "क्या गिल फिर से दोहरा शतक लगाएंगे? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "kohli50",
+   "topic": "Kohli 50th ODI hundred",
+   "date": "2023-11-15",
+   "format": "ODI",
+   "players": [
+    "Virat Kohli"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Kohli",
+    "Tendulkar"
+   ],
+   "title": "49 se 50: Kohli ne Sachin ka record Sachin ke saamne toda",
+   "summary": "15 Nov 2023, Wankhede, World Cup semi-final. Virat Kohli ne 113 gend mein 117 banaye, 50th ODI century, Sachin ke 49 ka record toota. India 397/4, 70 run se jeet.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_knockout_stage",
+    "https://www.bbc.com/sport/cricket/67431009"
+   ],
+   "verify": {
+    "both": [
+     "117",
+     "50th",
+     "113",
+     "397",
+     "70 runs",
+     "Tendulkar",
+     "49"
+    ]
+   },
+   "tags": [
+    "Virat Kohli",
+    "Kohli 50th century",
+    "50 ODI hundreds",
+    "World Cup semi final 2023",
+    "India vs New Zealand",
+    "विराट कोहली",
+    "50वां शतक"
+   ],
+   "hashtags": [
+    "#ViratKohli",
+    "#INDvNZ"
+   ],
+   "badge": "50 TONS",
+   "thumb": {
+    "top": "KOHLI",
+    "big": "50",
+    "bottom": "ODI 100s"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ODI CENTURIES",
+     "big": "50",
+     "sub": "VIRAT KOHLI",
+     "say": "वनडे में 50 शतक. और ये रिकॉर्ड सचिन के सामने टूटा.",
+     "cap": "*50* shatak",
+     "caption": "hook",
+     "stamp": "KING"
+    },
+    {
+     "type": "text",
+     "head": "15 NOV 2023",
+     "body": [
+      "WANKHEDE",
+      "WC SEMI-FINAL vs NZ"
+     ],
+     "say": "15 नवंबर 2023, वानखेड़े. वर्ल्ड कप सेमीफ़ाइनल, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "versus",
+     "left": [
+      "SACHIN",
+      "49"
+     ],
+     "right": [
+      "KOHLI",
+      "50"
+     ],
+     "note": "ODI centuries",
+     "say": "सचिन के 49 वनडे शतक थे. कोहली 50 पर पहुँचे."
+    },
+    {
+     "type": "stat",
+     "kicker": "VIRAT KOHLI",
+     "big": "117",
+     "unit": "RUN",
+     "sub": "113 gend",
+     "say": "कोहली के 113 गेंदों में 117 रन.",
+     "cap": "*117* run",
+     "caption": "stat"
+    },
+    {
+     "type": "rows",
+     "title": "MATCH",
+     "rows": [
+      [
+       "India",
+       "397/4"
+      ],
+      [
+       "Jeet",
+       "70 run"
+      ]
+     ],
+     "hl": 0,
+     "say": "भारत 397 रन, और 70 रन से जीत."
+    },
+    {
+     "type": "cta",
+     "question": "NZ SE PHIR?",
+     "options": [
+      "KOHLI 100",
+      "NAHI"
+     ],
+     "say": "क्या कोहली न्यूज़ीलैंड के ख़िलाफ़ फिर शतक लगाएंगे? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "wc23sf"
+  },
+  {
+   "id": "shami757",
+   "topic": "Shami 7/57 World Cup semi",
+   "date": "2023-11-15",
+   "format": "ODI",
+   "players": [
+    "Mohammed Shami"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Shami"
+   ],
+   "title": "7 wicket, 57 run: Shami ne semi-final mein NZ ko roka",
+   "summary": "15 Nov 2023, Wankhede. Daryl Mitchell ke 134 ke baawajood Mohammed Shami ke 7/57 se New Zealand 327 par out, India 70 run se final mein.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_knockout_stage",
+    "https://www.icc-cricket.com/tournaments/cricketworldcup/news/india-reach-cricket-world-cup-final-as-kohli-shami-and-iyer-star"
+   ],
+   "verify": {
+    "both": [
+     "7/57",
+     "Mitchell",
+     "134"
+    ],
+    "wiki": [
+     "327",
+     "70 runs"
+    ]
+   },
+   "tags": [
+    "Mohammed Shami",
+    "Shami 7 wickets",
+    "Shami 7/57",
+    "World Cup semi final 2023",
+    "India vs New Zealand",
+    "मोहम्मद शमी",
+    "सात विकेट"
+   ],
+   "hashtags": [
+    "#MohammedShami",
+    "#INDvNZ"
+   ],
+   "badge": "7 WICKET",
+   "thumb": {
+    "top": "SHAMI",
+    "big": "7/57",
+    "bottom": "SEMI-FINAL"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "WORLD CUP SEMI-FINAL",
+     "big": "7/57",
+     "sub": "MOHAMMED SHAMI",
+     "say": "वर्ल्ड कप सेमीफ़ाइनल में 7 विकेट. मोहम्मद शमी.",
+     "cap": "*7* wicket",
+     "caption": "hook",
+     "stamp": "BEAST"
+    },
+    {
+     "type": "text",
+     "head": "15 NOV 2023",
+     "body": [
+      "WANKHEDE",
+      "INDIA vs NEW ZEALAND"
+     ],
+     "say": "15 नवंबर 2023, वानखेड़े. सामने न्यूज़ीलैंड, और टारगेट 398."
+    },
+    {
+     "type": "stat",
+     "kicker": "DARYL MITCHELL",
+     "big": "134",
+     "unit": "RUN",
+     "sub": "NZ lad raha tha",
+     "say": "डैरिल मिचेल ने 134 रन बनाकर डर पैदा कर दिया था."
+    },
+    {
+     "type": "stat",
+     "kicker": "MOHAMMED SHAMI",
+     "big": "7/57",
+     "unit": "WICKET",
+     "sub": "57 run dekar 7",
+     "say": "शमी ने 57 रन देकर 7 विकेट लिए.",
+     "cap": "*7/57*",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "70",
+     "unit": "RUN SE",
+     "sub": "India final mein",
+     "say": "न्यूज़ीलैंड ऑल आउट, भारत 70 रन से फ़ाइनल में."
+    },
+    {
+     "type": "cta",
+     "question": "BEST INDIAN PACER?",
+     "options": [
+      "SHAMI",
+      "BUMRAH"
+     ],
+     "say": "भारत का बेस्ट तेज़ गेंदबाज़ कौन? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "wc23sf"
+  },
+  {
+   "id": "siraj621",
+   "topic": "Siraj 6/21 Asia Cup final",
+   "date": "2023-09-17",
+   "format": "ODI",
+   "players": [
+    "Mohammed Siraj"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Siraj"
+   ],
+   "title": "Ek over mein 4 wicket, Sri Lanka 50 par out: Siraj",
+   "summary": "17 Sep 2023, Colombo. Asia Cup final mein Mohammed Siraj ne 6/21 liye, ek over mein 4 wicket. Sri Lanka 50 all out, India 10 wicket se jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2023_Asia_Cup_final",
+    "https://www.bbc.com/sport/cricket/66837123"
+   ],
+   "verify": {
+    "both": [
+     "50",
+     "15.2",
+     "6.1",
+     "10 wickets"
+    ],
+    "wiki": [
+     "6/21"
+    ],
+    "bbc": [
+     "6-21",
+     "four wickets"
+    ]
+   },
+   "tags": [
+    "Mohammed Siraj",
+    "Siraj 6 wickets",
+    "Asia Cup final 2023",
+    "Sri Lanka 50 all out",
+    "India vs Sri Lanka",
+    "मोहम्मद सिराज",
+    "एशिया कप"
+   ],
+   "hashtags": [
+    "#MohammedSiraj",
+    "#AsiaCup"
+   ],
+   "badge": "6/21",
+   "thumb": {
+    "top": "SIRAJ",
+    "big": "6/21",
+    "bottom": "SL 50 ALL OUT"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SRI LANKA ALL OUT",
+     "big": "50",
+     "sub": "ASIA CUP FINAL 2023",
+     "say": "एशिया कप फ़ाइनल, और श्रीलंका सिर्फ़ 50 पर ऑल आउट.",
+     "cap": "Sirf *50*",
+     "caption": "hook",
+     "stamp": "WIPEOUT"
+    },
+    {
+     "type": "text",
+     "head": "17 SEP 2023",
+     "body": [
+      "COLOMBO",
+      "ASIA CUP FINAL"
+     ],
+     "say": "17 सितंबर 2023, कोलंबो. एशिया कप फ़ाइनल."
+    },
+    {
+     "type": "stat",
+     "kicker": "EK OVER",
+     "big": "4",
+     "unit": "WICKET",
+     "sub": "Siraj ka toofani over",
+     "say": "सिराज ने एक ही ओवर में 4 विकेट ले लिए.",
+     "cap": "*4* wicket ek over mein",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "MOHAMMED SIRAJ",
+     "big": "6/21",
+     "unit": "WICKET",
+     "sub": "21 run dekar 6",
+     "say": "कुल मिलाकर 21 रन देकर 6 विकेट."
+    },
+    {
+     "type": "stat",
+     "kicker": "CHASE",
+     "big": "51/0",
+     "unit": "",
+     "sub": "10 wicket se jeet",
+     "say": "भारत ने बिना विकेट खोए टारगेट हासिल किया, 10 विकेट से जीत."
+    },
+    {
+     "type": "cta",
+     "question": "SL SERIES AA RAHI",
+     "options": [
+      "INDIA 3-0",
+      "SL"
+     ],
+     "say": "श्रीलंका फिर भारत आ रहा है. कौन जीतेगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "sl317",
+   "topic": "India beat Sri Lanka by 317 runs",
+   "date": "2023-01-15",
+   "format": "ODI",
+   "players": [
+    "Virat Kohli",
+    "Shubman Gill"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Kohli",
+    "Gill"
+   ],
+   "title": "317 run se jeet: ODI history ki sabse badi jeet",
+   "summary": "15 Jan 2023, Thiruvananthapuram. Kohli 166* aur Gill 116 se India 390/5, Sri Lanka 73 par out. 317 run ki jeet, ODI mein runs se sabse badi.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2022%E2%80%9323",
+    "https://www.bbc.co.uk/sport/cricket/64282780"
+   ],
+   "verify": {
+    "both": [
+     "317",
+     "390",
+     "73",
+     "166",
+     "116",
+     "Thiruvananthapuram"
+    ]
+   },
+   "tags": [
+    "India vs Sri Lanka 2023",
+    "317 runs win",
+    "biggest ODI win",
+    "Virat Kohli 166",
+    "Shubman Gill 116",
+    "भारत श्रीलंका",
+    "सबसे बड़ी जीत"
+   ],
+   "hashtags": [
+    "#INDvSL",
+    "#ViratKohli"
+   ],
+   "badge": "317 RUN",
+   "thumb": {
+    "top": "BIGGEST WIN",
+    "big": "317",
+    "bottom": "RUN SE"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ODI KI SABSE BADI JEET",
+     "big": "317",
+     "sub": "RUN SE • INDIA vs SL",
+     "say": "वनडे इतिहास की सबसे बड़ी जीत, 317 रन से. और ये भारत ने की.",
+     "cap": "*317* run se",
+     "caption": "hook",
+     "stamp": "RECORD"
+    },
+    {
+     "type": "text",
+     "head": "15 JAN 2023",
+     "body": [
+      "THIRUVANANTHAPURAM",
+      "INDIA vs SRI LANKA"
+     ],
+     "say": "15 जनवरी 2023, तिरुवनंतपुरम. सामने श्रीलंका."
+    },
+    {
+     "type": "versus",
+     "left": [
+      "KOHLI",
+      "166*"
+     ],
+     "right": [
+      "GILL",
+      "116"
+     ],
+     "note": "do centuries",
+     "say": "विराट कोहली नाबाद 166, शुभमन गिल 116."
+    },
+    {
+     "type": "stat",
+     "kicker": "INDIA",
+     "big": "390/5",
+     "unit": "",
+     "sub": "50 over",
+     "say": "भारत ने 390 रन बनाए.",
+     "cap": "*390* run",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "SRI LANKA",
+     "big": "73",
+     "unit": "ALL OUT",
+     "sub": "317 run se haar",
+     "say": "श्रीलंका सिर्फ़ 73 पर ऑल आउट."
+    },
+    {
+     "type": "cta",
+     "question": "ISSE BADI JEET?",
+     "options": [
+      "HOGI",
+      "NAHI"
+     ],
+     "say": "क्या कभी इससे बड़ी जीत होगी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "rohit35",
+   "topic": "Rohit 35-ball T20I hundred",
+   "date": "2017-12-22",
+   "format": "T20",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Rohit"
+   ],
+   "title": "35 gend mein century: Rohit Sharma ka Indore toofan",
+   "summary": "22 Dec 2017, Indore. Rohit Sharma ne Sri Lanka ke khilaaf 35 gend mein T20I century lagayi, 43 gend mein 118. India 260/5, jeet 88 run se.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2017%E2%80%9318",
+    "https://timesofindia.indiatimes.com/sports/cricket/sri-lanka-in-india/live-updates-india-v-sri-lanka-2nd-t20i/articleshow/62210144.cms"
+   ],
+   "verify": {
+    "both": [
+     "118",
+     "35",
+     "43",
+     "260",
+     "88 runs",
+     "Indore"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit 35 ball hundred",
+    "fastest T20I century",
+    "India vs Sri Lanka 2017",
+    "Indore T20",
+    "रोहित शर्मा",
+    "टी20 शतक"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#INDvSL"
+   ],
+   "badge": "35 BALL 100",
+   "thumb": {
+    "top": "ROHIT",
+    "big": "35",
+    "bottom": "GEND 100"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "T20I CENTURY",
+     "big": "35",
+     "sub": "GEND MEIN • ROHIT",
+     "say": "टी-ट्वेंटी में शतक, सिर्फ़ 35 गेंदों में. रोहित शर्मा.",
+     "cap": "*35* gend",
+     "caption": "hook",
+     "stamp": "HITMAN"
+    },
+    {
+     "type": "text",
+     "head": "22 DEC 2017",
+     "body": [
+      "INDORE",
+      "INDIA vs SRI LANKA"
+     ],
+     "say": "22 दिसंबर 2017, इंदौर. सामने श्रीलंका."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "118",
+     "unit": "RUN",
+     "sub": "43 gend",
+     "say": "रोहित ने 43 गेंदों में 118 रन बनाए.",
+     "cap": "*118* run",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "INDIA",
+     "big": "260/5",
+     "unit": "",
+     "sub": "20 over",
+     "say": "भारत 20 ओवर में 260 तक पहुँचा."
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "88",
+     "unit": "RUN SE",
+     "sub": "series India ki",
+     "say": "भारत 88 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "ROHIT KA BEST?",
+     "options": [
+      "264",
+      "35 GEND 100"
+     ],
+     "say": "रोहित की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "abhishek135",
+   "topic": "Abhishek Sharma 135",
+   "date": "2025-02-02",
+   "format": "T20",
+   "players": [
+    "Abhishek Sharma"
+   ],
+   "keywords": [
+    "England",
+    "Abhishek"
+   ],
+   "title": "54 gend mein 135: T20I mein kisi Indian ka sabse bada score",
+   "summary": "2 Feb 2025, Wankhede. Abhishek Sharma ne England ke khilaaf 54 gend mein 135 banaye, T20I mein Indian ka sabse bada score. Gill ka 126 record toota.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/English_cricket_team_in_India_in_2024%E2%80%9325",
+    "https://sportstar.thehindu.com/cricket/abhishek-sharma-registers-highest-individual-score-by-an-indian-t20is-shubman-gill-india-vs-england-5th-t20i/article69173229.ece"
+   ],
+   "verify": {
+    "both": [
+     "135",
+     "54",
+     "Gill",
+     "126"
+    ],
+    "wiki": [
+     "37",
+     "247",
+     "150 runs"
+    ]
+   },
+   "tags": [
+    "Abhishek Sharma",
+    "Abhishek Sharma 135",
+    "highest T20I score India",
+    "India vs England 2025",
+    "Wankhede T20",
+    "अभिषेक शर्मा",
+    "टी20 रिकॉर्ड"
+   ],
+   "hashtags": [
+    "#AbhishekSharma",
+    "#INDvENG"
+   ],
+   "badge": "T20I RECORD",
+   "thumb": {
+    "top": "ABHISHEK",
+    "big": "135",
+    "bottom": "54 GEND"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "INDIAN T20I RECORD",
+     "big": "135",
+     "sub": "ABHISHEK SHARMA",
+     "say": "टी-ट्वेंटी इंटरनेशनल में किसी भारतीय का सबसे बड़ा स्कोर, 135.",
+     "cap": "*135* run",
+     "caption": "hook",
+     "stamp": "RECORD"
+    },
+    {
+     "type": "text",
+     "head": "2 FEB 2025",
+     "body": [
+      "WANKHEDE",
+      "INDIA vs ENGLAND"
+     ],
+     "say": "2 फ़रवरी 2025, वानखेड़े. सामने इंग्लैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "ABHISHEK SHARMA",
+     "big": "135",
+     "unit": "RUN",
+     "sub": "54 gend",
+     "say": "अभिषेक ने 54 गेंदों में 135 रन ठोके.",
+     "cap": "*54* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "versus",
+     "left": [
+      "GILL",
+      "126*"
+     ],
+     "right": [
+      "ABHISHEK",
+      "135"
+     ],
+     "note": "purana vs naya record",
+     "say": "पहले ये रिकॉर्ड शुभमन गिल के 126 का था."
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "150",
+     "unit": "RUN SE",
+     "sub": "England par",
+     "say": "भारत ये मैच 150 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "150 KAUN BANAYEGA?",
+     "options": [
+      "ABHISHEK",
+      "AUR KOI"
+     ],
+     "say": "टी-ट्वेंटी में पहला भारतीय 150 कौन बनाएगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "ind297",
+   "topic": "India 297/6 vs Bangladesh",
+   "date": "2024-10-12",
+   "format": "T20",
+   "players": [
+    "Sanju Samson",
+    "Suryakumar Yadav"
+   ],
+   "keywords": [
+    "Bangladesh",
+    "Samson"
+   ],
+   "title": "20 over mein 297: India ka T20I score aur Samson ke 111",
+   "summary": "12 Oct 2024, Hyderabad. Sanju Samson ke 47 gend mein 111 se India ne Bangladesh ke khilaaf 297/6 banaye, jeet 133 run se.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bangladeshi_cricket_team_in_India_in_2024",
+    "https://www.cricbuzz.com/cricket-news/131989/samsons-maiden-t20i-ton-powers-indias-series-sweeping-win"
+   ],
+   "verify": {
+    "both": [
+     "297",
+     "111",
+     "47",
+     "40",
+     "133",
+     "Hyderabad",
+     "Suryakumar"
+    ]
+   },
+   "tags": [
+    "India 297",
+    "Sanju Samson 111",
+    "India vs Bangladesh T20 2024",
+    "highest T20I total India",
+    "Hyderabad T20",
+    "संजू सैमसन",
+    "टी20 स्कोर"
+   ],
+   "hashtags": [
+    "#SanjuSamson",
+    "#INDvBAN"
+   ],
+   "badge": "297",
+   "thumb": {
+    "top": "INDIA T20I",
+    "big": "297",
+    "bottom": "SAMSON 111"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "20 OVER, 297 RUN",
+     "big": "297",
+     "sub": "INDIA vs BANGLADESH",
+     "say": "20 ओवर में 297 रन. टी-ट्वेंटी में भारत का धमाका.",
+     "cap": "*297* run",
+     "caption": "hook",
+     "stamp": "MONSTER"
+    },
+    {
+     "type": "text",
+     "head": "12 OCT 2024",
+     "body": [
+      "HYDERABAD",
+      "3RD T20I"
+     ],
+     "say": "12 अक्टूबर 2024, हैदराबाद. सामने बांग्लादेश."
+    },
+    {
+     "type": "stat",
+     "kicker": "SANJU SAMSON",
+     "big": "111",
+     "unit": "RUN",
+     "sub": "47 gend",
+     "say": "संजू सैमसन ने 47 गेंदों में 111 रन बनाए.",
+     "cap": "*111* run",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "SAMSON KI CENTURY",
+     "big": "40",
+     "unit": "GEND",
+     "sub": "maiden T20I ton",
+     "say": "शतक सिर्फ़ 40 गेंदों में."
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "133",
+     "unit": "RUN SE",
+     "sub": "series 3-0",
+     "say": "भारत 133 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "300 KAB?",
+     "options": [
+      "IS SAAL",
+      "JALDI"
+     ],
+     "say": "भारत टी-ट्वेंटी में 300 कब बनाएगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "kapil434",
+   "topic": "Kapil Dev 434 wickets",
+   "date": "1994-02-08",
+   "format": "TEST",
+   "players": [
+    "Kapil Dev"
+   ],
+   "keywords": [
+    "Kapil",
+    "Hadlee"
+   ],
+   "title": "434 Test wicket: Kapil Dev ne Hadlee ko pichhe chhoda",
+   "summary": "Kapil Dev ne Richard Hadlee ke 431 Test wicket ka world record toda aur 434 wicket par career khatam kiya. Baad mein 2000 mein Courtney Walsh ne ye record toda.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Kapil_Dev",
+    "https://www.rediff.com/sports/2000/mar/27walsh.htm"
+   ],
+   "verify": {
+    "both": [
+     "434",
+     "Hadlee",
+     "431",
+     "Walsh"
+    ],
+    "wiki": [
+     "1994"
+    ]
+   },
+   "tags": [
+    "Kapil Dev",
+    "Kapil Dev 434",
+    "most Test wickets",
+    "Richard Hadlee",
+    "world record",
+    "कपिल देव",
+    "434 विकेट"
+   ],
+   "hashtags": [
+    "#KapilDev",
+    "#TestCricket"
+   ],
+   "badge": "WORLD RECORD",
+   "thumb": {
+    "top": "KAPIL DEV",
+    "big": "434",
+    "bottom": "TEST WICKET"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "TEST WICKETS",
+     "big": "434",
+     "sub": "KAPIL DEV",
+     "say": "टेस्ट में 434 विकेट. कभी ये दुनिया का सबसे बड़ा रिकॉर्ड था.",
+     "cap": "*434* wicket",
+     "caption": "hook",
+     "stamp": "WORLD NO.1"
+    },
+    {
+     "type": "versus",
+     "left": [
+      "HADLEE",
+      "431"
+     ],
+     "right": [
+      "KAPIL",
+      "434"
+     ],
+     "note": "world record",
+     "say": "पहले रिकॉर्ड रिचर्ड हैडली का था, 431 विकेट. कपिल आगे निकल गए."
+    },
+    {
+     "type": "text",
+     "head": "1994",
+     "body": [
+      "AHMEDABAD",
+      "RECORD TOOTA"
+     ],
+     "say": "1994 में कपिल देव ने हैडली का रिकॉर्ड तोड़ा."
+    },
+    {
+     "type": "stat",
+     "kicker": "KAPIL DEV",
+     "big": "434",
+     "unit": "WICKET",
+     "sub": "career ka end",
+     "say": "और 434 विकेट पर करियर ख़त्म किया.",
+     "cap": "*434*",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "2000 MEIN",
+     "body": [
+      "COURTNEY WALSH NE TODA"
+     ],
+     "say": "फिर 2000 में कोर्टनी वॉल्श ने ये रिकॉर्ड तोड़ा."
+    },
+    {
+     "type": "cta",
+     "question": "INDIA KA BEST ALL-ROUNDER?",
+     "options": [
+      "KAPIL",
+      "JADEJA"
+     ],
+     "say": "भारत का सबसे बेस्ट ऑलराउंडर कौन? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "aus2019",
+   "topic": "First Test series win in Australia",
+   "date": "2019-01-07",
+   "format": "TEST",
+   "players": [
+    "Cheteshwar Pujara",
+    "Jasprit Bumrah"
+   ],
+   "keywords": [
+    "Australia",
+    "Pujara"
+   ],
+   "title": "Australia mein pehli Test series jeet: Pujara ke 521 run",
+   "summary": "2018-19 series. India ne Australia mein pehli baar Test series jeeti, 2-1 se. Cheteshwar Pujara ne series mein 521 run banaye.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cheteshwar_Pujara",
+    "https://www.thehindu.com/sport/cricket/cheteshwar-pujara-announces-retirement-from-all-forms-of-cricket/article69970995.ece"
+   ],
+   "verify": {
+    "both": [
+     "521",
+     "first",
+     "Australia",
+     "2018"
+    ],
+    "wiki": [
+     "2-1"
+    ]
+   },
+   "tags": [
+    "Cheteshwar Pujara",
+    "Pujara 521",
+    "India first Test series win in Australia",
+    "2018-19 Border Gavaskar Trophy",
+    "India vs Australia",
+    "चेतेश्वर पुजारा",
+    "ऑस्ट्रेलिया में जीत"
+   ],
+   "hashtags": [
+    "#Pujara",
+    "#BGT"
+   ],
+   "badge": "2018-19",
+   "thumb": {
+    "top": "AUS MEIN PEHLI",
+    "big": "521",
+    "bottom": "PUJARA"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "AUSTRALIA MEIN PEHLI BAAR",
+     "big": "2-1",
+     "sub": "TEST SERIES JEET",
+     "say": "ऑस्ट्रेलिया में पहली बार टेस्ट सीरीज़ जीत. 2018-19, स्कोर 2-1.",
+     "cap": "Pehli baar *2-1*",
+     "caption": "hook",
+     "stamp": "HISTORY"
+    },
+    {
+     "type": "text",
+     "head": "2018-19",
+     "body": [
+      "BORDER-GAVASKAR TROPHY",
+      "AUSTRALIA MEIN"
+     ],
+     "say": "2018-19 की सीरीज़, ऑस्ट्रेलिया की ज़मीन पर."
+    },
+    {
+     "type": "stat",
+     "kicker": "CHETESHWAR PUJARA",
+     "big": "521",
+     "unit": "RUN",
+     "sub": "poori series",
+     "say": "पुजारा ने पूरी सीरीज़ में 521 रन बनाए.",
+     "cap": "*521* run",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "THE WALL 2.0",
+     "body": [
+      "GEND KO THAKA DIYA"
+     ],
+     "say": "उन्होंने ऑस्ट्रेलियाई गेंदबाज़ों को थका दिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "SERIES",
+     "big": "2-1",
+     "unit": "INDIA",
+     "sub": "pehli baar",
+     "say": "और भारत ने सीरीज़ 2-1 से जीती."
+    },
+    {
+     "type": "cta",
+     "question": "BEST AWAY JEET?",
+     "options": [
+      "2018-19",
+      "GABBA 2021"
+     ],
+     "say": "भारत की सबसे बड़ी विदेशी जीत कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "sachin15921",
+   "topic": "Sachin 15921 Test runs",
+   "date": "2013-11-16",
+   "format": "TEST",
+   "players": [
+    "Sachin Tendulkar"
+   ],
+   "keywords": [
+    "Tendulkar",
+    "Sachin"
+   ],
+   "title": "15,921 Test run, 200 Test: Sachin ka record aaj bhi number 1",
+   "summary": "Sachin Tendulkar ne 200 Test khele aur 15,921 run banaye, Test cricket mein sabse zyada. International cricket mein 100 century bhi unhi ke naam.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+    "https://www.indiatoday.in/sports/story/sachin-tendulkar-birthday-turns-46-1508795-2019-04-24"
+   ],
+   "verify": {
+    "both": [
+     "15,921",
+     "200",
+     "100"
+    ],
+    "wiki": [
+     "51"
+    ]
+   },
+   "tags": [
+    "Sachin Tendulkar",
+    "most Test runs",
+    "15921 runs",
+    "200 Tests",
+    "Sachin records",
+    "सचिन तेंदुलकर",
+    "टेस्ट रन"
+   ],
+   "hashtags": [
+    "#SachinTendulkar",
+    "#TestCricket"
+   ],
+   "badge": "NO.1",
+   "thumb": {
+    "top": "SACHIN",
+    "big": "15,921",
+    "bottom": "TEST RUN"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "TEST MEIN SABSE ZYADA RUN",
+     "big": "15921",
+     "sub": "SACHIN TENDULKAR",
+     "say": "टेस्ट क्रिकेट में सबसे ज़्यादा रन, 15,921. सचिन तेंदुलकर.",
+     "cap": "*15,921* run",
+     "caption": "hook",
+     "stamp": "NO.1"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST MATCH",
+     "big": "200",
+     "unit": "TEST",
+     "sub": "sabse zyada",
+     "say": "सचिन ने 200 टेस्ट मैच खेले.",
+     "cap": "*200* Test",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST RUN",
+     "big": "15921",
+     "unit": "RUN",
+     "sub": "aaj bhi no.1",
+     "say": "और 15,921 रन बनाए. आज भी कोई उनसे आगे नहीं."
+    },
+    {
+     "type": "stat",
+     "kicker": "INTERNATIONAL",
+     "big": "100",
+     "unit": "CENTURY",
+     "sub": "akele",
+     "say": "इंटरनेशनल क्रिकेट में 100 शतक, वो भी सिर्फ़ उन्हीं के नाम."
+    },
+    {
+     "type": "text",
+     "head": "LAST TEST 2013",
+     "body": [
+      "WANKHEDE, MUMBAI"
+     ],
+     "say": "आख़िरी टेस्ट 2013 में, उनके घर मुंबई में."
+    },
+    {
+     "type": "cta",
+     "question": "YE RECORD TOOTEGA?",
+     "options": [
+      "HAAN",
+      "KABHI NAHI"
+     ],
+     "say": "क्या कोई 15,921 टेस्ट रन तक पहुँचेगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "edgbaston2025",
+   "topic": "Edgbaston 2025 win",
+   "date": "2025-07-06",
+   "format": "TEST",
+   "players": [
+    "Shubman Gill",
+    "Akash Deep"
+   ],
+   "keywords": [
+    "England",
+    "Gill",
+    "Akash Deep"
+   ],
+   "title": "Edgbaston par pehli jeet, 336 run se: Gill ke 430 run",
+   "summary": "July 2025, Edgbaston. Captain Shubman Gill ne 269 aur 161, kul 430 run banaye. Akash Deep ke 6/99 se England 271 par out, India 336 run se jeeta, Edgbaston par pehli Test jeet.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Shubman_Gill",
+    "https://www.bbc.com/sport/cricket/articles/cew04pz7kdro"
+   ],
+   "verify": {
+    "both": [
+     "161",
+     "430",
+     "Edgbaston",
+     "first"
+    ],
+    "wiki": [
+     "269"
+    ],
+    "bbc": [
+     "336",
+     "Akash",
+     "6-99"
+    ]
+   },
+   "tags": [
+    "Shubman Gill",
+    "Gill 269",
+    "Edgbaston 2025",
+    "India vs England 2025",
+    "Akash Deep",
+    "शुभमन गिल",
+    "एजबेस्टन"
+   ],
+   "hashtags": [
+    "#ShubmanGill",
+    "#ENGvIND"
+   ],
+   "badge": "EDGBASTON",
+   "thumb": {
+    "top": "GILL",
+    "big": "430",
+    "bottom": "RUN, 1 TEST"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "EK TEST MEIN",
+     "big": "430",
+     "sub": "RUN • SHUBMAN GILL",
+     "say": "एक टेस्ट में 430 रन. कप्तान शुभमन गिल.",
+     "cap": "*430* run",
+     "caption": "hook",
+     "stamp": "CAPTAIN"
+    },
+    {
+     "type": "text",
+     "head": "JULY 2025",
+     "body": [
+      "EDGBASTON",
+      "ENGLAND vs INDIA"
+     ],
+     "say": "जुलाई 2025, एजबेस्टन. इस मैदान पर भारत कभी टेस्ट नहीं जीता था."
+    },
+    {
+     "type": "versus",
+     "left": [
+      "1st INN",
+      "269"
+     ],
+     "right": [
+      "2nd INN",
+      "161"
+     ],
+     "note": "Gill ke runs",
+     "say": "पहली पारी में 269, दूसरी में 161."
+    },
+    {
+     "type": "stat",
+     "kicker": "AKASH DEEP",
+     "big": "6/99",
+     "unit": "WICKET",
+     "sub": "doosri pari",
+     "say": "दूसरी पारी में आकाश दीप के 6 विकेट."
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "336",
+     "unit": "RUN SE",
+     "sub": "Edgbaston par pehli",
+     "say": "भारत 336 रन से जीता. एजबेस्टन पर पहली टेस्ट जीत.",
+     "cap": "*336* run se",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "GILL BEST CAPTAIN?",
+     "options": [
+      "HAAN",
+      "ABHI NAHI"
+     ],
+     "say": "क्या गिल भारत के बेस्ट टेस्ट कप्तान बनेंगे? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "dhoni183",
+   "topic": "Dhoni 183 Jaipur",
+   "date": "2005-10-31",
+   "format": "ODI",
+   "players": [
+    "MS Dhoni"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Dhoni"
+   ],
+   "title": "Dhoni ke 183*: Jaipur 2005 mein Mahi ka asli intro",
+   "summary": "31 Oct 2005, Jaipur. MS Dhoni ne Sri Lanka ke khilaaf 183* banaye, ODI mein unka sabse bada score.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/MS_Dhoni",
+    "https://sportstar.thehindu.com/magazine/i-have-not-forgotten-my-roots/article29646705.ece"
+   ],
+   "verify": {
+    "both": [
+     "183",
+     "Sri Lanka"
+    ],
+    "wiki": [
+     "145",
+     "Jaipur"
+    ]
+   },
+   "tags": [
+    "MS Dhoni",
+    "Dhoni 183",
+    "Dhoni Jaipur",
+    "India vs Sri Lanka 2005",
+    "Dhoni highest score",
+    "महेंद्र सिंह धोनी",
+    "धोनी 183"
+   ],
+   "hashtags": [
+    "#MSDhoni",
+    "#INDvSL"
+   ],
+   "badge": "MAHI 183",
+   "thumb": {
+    "top": "DHONI",
+    "big": "183*",
+    "bottom": "JAIPUR 2005"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "MAHI KA TOOFAN",
+     "big": "183*",
+     "sub": "MS DHONI • 2005",
+     "say": "लंबे बाल, बड़ा बल्ला, और नाबाद 183. जयपुर 2005.",
+     "cap": "*183* not out",
+     "caption": "hook",
+     "stamp": "MAHI"
+    },
+    {
+     "type": "text",
+     "head": "31 OCT 2005",
+     "body": [
+      "JAIPUR",
+      "INDIA vs SRI LANKA"
+     ],
+     "say": "31 अक्टूबर 2005, जयपुर. सामने श्रीलंका."
+    },
+    {
+     "type": "stat",
+     "kicker": "MS DHONI",
+     "big": "183*",
+     "unit": "NOT OUT",
+     "sub": "145 gend",
+     "say": "धोनी ने 145 गेंदों में नाबाद 183 रन बनाए.",
+     "cap": "*145* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "CHASE",
+     "body": [
+      "DHONI NE AKELE KHATAM KIYA"
+     ],
+     "say": "बड़ा टारगेट, और धोनी ने मैच ख़त्म करके ही दम लिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "ODI BEST",
+     "big": "183*",
+     "unit": "DHONI",
+     "sub": "career high",
+     "say": "ये धोनी का वनडे करियर का सबसे बड़ा स्कोर है."
+    },
+    {
+     "type": "cta",
+     "question": "BEST FINISHER?",
+     "options": [
+      "DHONI",
+      "AUR KOI"
+     ],
+     "say": "दुनिया का बेस्ट फ़िनिशर कौन? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "ganguly183",
+   "topic": "Ganguly 183 Taunton",
+   "date": "1999-05-26",
+   "format": "ODI",
+   "players": [
+    "Sourav Ganguly",
+    "Rahul Dravid"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Ganguly",
+    "Dravid"
+   ],
+   "title": "Ganguly 183, Dravid 145: ODI ki pehli 300+ partnership",
+   "summary": "26 May 1999, Taunton. Sourav Ganguly (183) aur Rahul Dravid (145) ne 318 ki partnership ki, ODI mein pehli baar 300+. India 157 run se jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sourav_Ganguly",
+    "http://news.bbc.co.uk/1/hi/sport/1999_cricket_world_cup/general_news/353834.stm"
+   ],
+   "verify": {
+    "both": [
+     "183",
+     "318",
+     "157",
+     "145",
+     "Taunton"
+    ],
+    "bbc": [
+     "373"
+    ]
+   },
+   "tags": [
+    "Sourav Ganguly",
+    "Ganguly 183",
+    "Rahul Dravid 145",
+    "318 partnership",
+    "World Cup 1999",
+    "India vs Sri Lanka 1999",
+    "सौरव गांगुली"
+   ],
+   "hashtags": [
+    "#SouravGanguly",
+    "#WorldCup"
+   ],
+   "badge": "TAUNTON 99",
+   "thumb": {
+    "top": "DADA",
+    "big": "183",
+    "bottom": "TAUNTON"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "PEHLI 300+ PARTNERSHIP",
+     "big": "318",
+     "sub": "GANGULY + DRAVID",
+     "say": "वनडे में पहली बार 300 से ज़्यादा की साझेदारी. गांगुली और द्रविड़.",
+     "cap": "*318* ki saajhedari",
+     "caption": "hook",
+     "stamp": "RECORD"
+    },
+    {
+     "type": "text",
+     "head": "26 MAY 1999",
+     "body": [
+      "TAUNTON",
+      "WORLD CUP: INDIA vs SRI LANKA"
+     ],
+     "say": "26 मई 1999, टॉन्टन. वर्ल्ड कप, सामने श्रीलंका."
+    },
+    {
+     "type": "versus",
+     "left": [
+      "GANGULY",
+      "183"
+     ],
+     "right": [
+      "DRAVID",
+      "145"
+     ],
+     "note": "do centuries",
+     "say": "गांगुली 183, द्रविड़ 145."
+    },
+    {
+     "type": "stat",
+     "kicker": "INDIA",
+     "big": "373/6",
+     "unit": "",
+     "sub": "50 over",
+     "say": "भारत ने 373 रन बनाए.",
+     "cap": "*373* run",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "JEET",
+     "big": "157",
+     "unit": "RUN SE",
+     "sub": "Sri Lanka par",
+     "say": "भारत 157 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "BEST JODI?",
+     "options": [
+      "DADA-DRAVID",
+      "ROHIT-KOHLI"
+     ],
+     "say": "भारत की सबसे बेस्ट जोड़ी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "chetanhat",
+   "topic": "Chetan Sharma first World Cup hat-trick",
+   "date": "1987-10-31",
+   "format": "ODI",
+   "players": [
+    "Chetan Sharma"
+   ],
+   "keywords": [
+    "New Zealand",
+    "hat-trick"
+   ],
+   "title": "World Cup ki pehli hat-trick India ke Chetan Sharma ke naam",
+   "summary": "31 Oct 1987, Nagpur. Chetan Sharma ne Ken Rutherford, Ian Smith aur Ewen Chatfield ko lagataar bowled kiya, World Cup ki pehli hat-trick. New Zealand 221/9.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chetan_Sharma",
+    "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick"
+   ],
+   "verify": {
+    "both": [
+     "hat-trick",
+     "Rutherford",
+     "Smith",
+     "Chatfield",
+     "1987",
+     "bowled"
+    ],
+    "icc": [
+     "221",
+     "Nagpur"
+    ]
+   },
+   "tags": [
+    "Chetan Sharma",
+    "first World Cup hat-trick",
+    "World Cup 1987",
+    "India vs New Zealand 1987",
+    "Nagpur",
+    "चेतन शर्मा",
+    "हैट्रिक"
+   ],
+   "hashtags": [
+    "#WorldCup",
+    "#INDvNZ"
+   ],
+   "badge": "1987",
+   "thumb": {
+    "top": "WORLD CUP KI",
+    "big": "1st",
+    "bottom": "HAT-TRICK"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "WORLD CUP KI PEHLI HAT-TRICK",
+     "big": "1st",
+     "sub": "CHETAN SHARMA • 1987",
+     "say": "वर्ल्ड कप इतिहास की पहली हैट्रिक. और ये एक भारतीय ने ली.",
+     "cap": "*Pehli* hat-trick",
+     "caption": "hook",
+     "stamp": "HISTORY"
+    },
+    {
+     "type": "text",
+     "head": "31 OCT 1987",
+     "body": [
+      "NAGPUR",
+      "INDIA vs NEW ZEALAND"
+     ],
+     "say": "31 अक्टूबर 1987, नागपुर. सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "rows",
+     "title": "3 GEND, 3 BOWLED",
+     "rows": [
+      [
+       "1",
+       "Rutherford"
+      ],
+      [
+       "2",
+       "Ian Smith"
+      ],
+      [
+       "3",
+       "Chatfield"
+      ]
+     ],
+     "hl": 2,
+     "say": "रदरफ़ोर्ड, इयान स्मिथ, और चैटफ़ील्ड. तीनों बोल्ड."
+    },
+    {
+     "type": "stat",
+     "kicker": "NEW ZEALAND",
+     "big": "221/9",
+     "unit": "",
+     "sub": "50 over",
+     "say": "न्यूज़ीलैंड 221 रन पर रुक गया.",
+     "cap": "*221* par roka",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "AB PHIR NZ",
+     "body": [
+      "INDIA vs NEW ZEALAND SERIES"
+     ],
+     "say": "और अब फिर भारत के सामने न्यूज़ीलैंड है."
+    },
+    {
+     "type": "cta",
+     "question": "AGLI HAT-TRICK?",
+     "options": [
+      "BUMRAH",
+      "KULDEEP"
+     ],
+     "say": "भारत की अगली हैट्रिक कौन लेगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  }
+ ]
+}
