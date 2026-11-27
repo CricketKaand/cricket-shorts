@@ -1,0 +1,11 @@
+[
+ {
+  "video": "ashwin300",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
+ }
+]

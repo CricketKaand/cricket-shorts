@@ -82,5 +82,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-11-27",
+  "video": "ashwin300",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "rgb_glitch",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
