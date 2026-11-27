@@ -28,5 +28,65 @@
    "https://en.wikipedia.org/wiki/Rishabh_Pant",
    "https://www.bbc.com/sport/cricket/55716268"
   ]
+ },
+ {
+  "video_id": "dDyBL3EGVNA",
+  "id": "t20wc2024",
+  "slot": "morning",
+  "title": "26 run, 24 gend, phir bhi jeete: India ka 2024 T20 World Cup",
+  "uploaded_at": "2026-11-27T09:05+05:30",
+  "publish_at": "2026-11-28T04:30:00Z",
+  "privacy": "private",
+  "thumb": "HTTP 403 The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+  "duration": 36.6,
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bebas_poppins",
+   "background": "radial_streaks",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  },
+  "photo_fx": "cutout_parallax",
+  "photos": [
+   "File:Virat Kohli charity.jpg",
+   "File:Hardik Pandya (cropped).jpg"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_final",
+   "https://www.bbc.com/sport/cricket/articles/cye0g5l2d5xo"
+  ]
+ },
+ {
+  "video_id": "78UKxy2fg9E",
+  "id": "edgbaston2025",
+  "slot": "morning",
+  "title": "Edgbaston par pehli jeet, 336 run se: Gill ke 430 run",
+  "uploaded_at": "2026-11-27T09:09+05:30",
+  "publish_at": "2026-11-29T04:30:00Z",
+  "privacy": "private",
+  "thumb": "HTTP 403 The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+  "duration": 33.7,
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "bungee_mont",
+   "background": "diagonal_bands",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "split_screen",
+  "photos": [
+   "File:Shubman Gill 2023.jpg",
+   "File:Akash Deep, Varanasi.jpg"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shubman_Gill",
+   "https://www.bbc.com/sport/cricket/articles/cew04pz7kdro"
+  ]
  }
 ]

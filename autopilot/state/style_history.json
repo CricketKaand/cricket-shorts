@@ -26,5 +26,47 @@
    "layout": "card_stack",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-11-27",
+  "video": "t20wc2024",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bebas_poppins",
+   "background": "radial_streaks",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "video": "edgbaston2025",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "bungee_mont",
+   "background": "diagonal_bands",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "video": "sl317",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bebas_poppins",
+   "background": "radial_streaks",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

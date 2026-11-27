@@ -8,5 +8,20 @@
   "date": "2026-11-26",
   "video": "gabba2021",
   "photo_fx": "split_screen"
+ },
+ {
+  "date": "2026-11-27",
+  "video": "t20wc2024",
+  "photo_fx": "cutout_parallax"
+ },
+ {
+  "date": "2026-11-27",
+  "video": "edgbaston2025",
+  "photo_fx": "split_screen"
+ },
+ {
+  "date": "2026-11-27",
+  "video": "sl317",
+  "photo_fx": "shape_mask"
  }
 ]
