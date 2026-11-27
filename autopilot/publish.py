@@ -48,21 +48,38 @@ def open_channel():
     return Channel.open()
 
 
-def check_gates(spec, built, reserve=0, ch=None):
+def is_long(slot):
+    return str(slot).startswith("long")
+
+
+def kind_count_today(long):
+    today = C.now_ist().date().isoformat()
+    return sum(1 for u in log_uploads() if u.get("uploaded_at", "")[:10] == today and u.get("video_id")
+               and is_long(u.get("slot", "")) == long)
+
+
+def check_gates(spec, built, reserve=0, ch=None, slot=""):
     if kill_switch():
         raise GateError("autoupload is OFF (config/autoupload or repo variable AUTOUPLOAD)")
     if len([s for s in spec.get("sources", []) if s and s.startswith("http")]) < C.MIN_SOURCES:
         raise GateError("fewer than 2 source URLs")
-    if len(built["meta"]["title"]) > C.TITLE_MAX:
+    long = is_long(slot)
+    if len(built["meta"]["title"]) > (C.LONG_TITLE_MAX if long else C.TITLE_MAX):
         raise GateError("title too long")
-    if not (C.TARGET_MIN_S - 0.5 <= built["duration"] <= C.TARGET_MAX_S + 2):
+    lo, hi = (C.LONG_MIN_S, C.LONG_MAX_S) if long else (C.TARGET_MIN_S - 0.5, C.TARGET_MAX_S + 2)
+    if not (lo <= built["duration"] <= hi):
         raise GateError(f"duration {built['duration']} s out of range")
     if dry():
         raise GateError("dry-run")
+    # per-kind caps (owner 27 Nov: 4 Shorts incl. recaps + 2 long = 6/day, YouTube quota)
+    k = kind_count_today(long)
+    cap = C.MAX_LONG_PER_DAY if long else C.MAX_SHORTS_PER_DAY
+    if k + 1 > cap - (0 if long else reserve):
+        raise GateError(f"{'long' if long else 'shorts'} cap: {k} today, cap {cap}, reserve {reserve}")
     ch = ch or open_channel()
     n = uploads_today_count(ch)
-    if n + 1 > C.MAX_UPLOADS_PER_DAY - reserve:
-        raise GateError(f"daily cap: {n} uploads today, cap {C.MAX_UPLOADS_PER_DAY}, reserve {reserve}")
+    if n + 1 > C.MAX_UPLOADS_PER_DAY:
+        raise GateError(f"daily cap: {n} uploads today, cap {C.MAX_UPLOADS_PER_DAY}")
     return ch
 
 
@@ -106,7 +123,7 @@ def set_thumb(ch, video_id, png):
 
 def upload(spec, built, slot, publish_at=None, reserve=0, ch=None):
     """Upload one built Short. slot: facts|morning|recap|nomiss. Returns video id or raises GateError."""
-    ch = check_gates(spec, built, reserve, ch)
+    ch = check_gates(spec, built, reserve, ch, slot)
     meta = built["meta"]
     try:
         res = _insert(ch, built["mp4"], meta, publish_at)
@@ -120,7 +137,7 @@ def upload(spec, built, slot, publish_at=None, reserve=0, ch=None):
              "uploaded_at": C.now_ist().isoformat(timespec="minutes"),
              "publish_at": got_pa or (publish_at.isoformat() if publish_at else None),
              "privacy": res.get("status", {}).get("privacyStatus"), "thumb": "ok" if thumb_ok else why,
-             "duration": built["duration"], "style": built.get("style"), "photo_fx": built.get("photo_fx"),
+             "duration": built["duration"], "voice": built.get("voice"), "style": built.get("style"), "photo_fx": built.get("photo_fx"),
              "photos": built.get("photos"), "sources": spec.get("sources")}
     lg = log_uploads(); lg.append(entry); jsave(C.UPLOADS_LOG, lg[-500:])
     if spec.get("fact_id") or spec.get("kind") == "fact":
@@ -130,8 +147,9 @@ def upload(spec, built, slot, publish_at=None, reserve=0, ch=None):
     if publish_at and not got_pa:
         tg.alert(f"publishat-missing-{vid}", f"publishAt scheduling not accepted for {vid}; video is private. Morning slot switches to direct 10:00 upload.")
         entry["schedule_failed"] = True
-    elif not publish_at:
-        tg.uploaded(meta["title"], vid)
+    else:   # owner 27 Nov: one Telegram line per upload (scheduled ones too)
+        tg.uploaded(meta["title"], vid, long=is_long(slot),
+                    when=publish_at.astimezone(C.IST).strftime("%d %b %H:%M IST") if publish_at else None)
     if not thumb_ok:
         tg.alert("thumb-" + why[:40], f"thumbnail not set ({why}). Video is fine; custom thumbnails may need phone verification on the channel.")
     log("uploaded", vid, entry["publish_at"], "thumb", entry["thumb"])

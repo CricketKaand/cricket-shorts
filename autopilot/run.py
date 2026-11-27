@@ -130,11 +130,46 @@ def catch_up_recap(ch=None):
     return None
 
 
+def match_today():
+    """India match starting today (IST) or in progress: a recap may need one Short slot."""
+    from . import match as M
+    now = dt.datetime.now(dt.timezone.utc); today = C.now_ist().date()
+    try:
+        for m in M.fixtures():
+            st = dt.datetime.fromtimestamp(m["start"] / 1000, dt.timezone.utc)
+            en = dt.datetime.fromtimestamp(max(m["end"], m["start"]) / 1000, dt.timezone.utc)
+            if st.astimezone(C.IST).date() == today or st <= now <= en + dt.timedelta(hours=6):
+                return True
+    except Exception as e:
+        log("match_today check failed", type(e).__name__)
+    return False
+
+
+def slot_name():
+    """facts13 / facts17 / facts21 from the IST hour the run started."""
+    h = C.now_ist().hour
+    return "facts" + str(min((13, 17, 21), key=lambda x: abs(x - h)))
+
+
+def ranked_facts():
+    """Unused facts first; when the bank is exhausted, re-use facts not used in the last 30 days."""
+    from . import factspec as F
+    news = F.news_text(); squad = F.current_squad()
+    ranked = F.rank(C.now_ist().date(), F.used_ids(), news, squad)
+    if ranked:
+        return ranked
+    used = jload(C.USED, {})
+    cutoff = (C.now_ist().date() - dt.timedelta(days=30)).isoformat()
+    recent = {k for k, v in used.items() if v.get("date", "") > cutoff}
+    from . import tg
+    tg.alert("facts-reuse-" + C.now_ist().strftime("%Y-%m"), "facts.json ke saare facts use ho gaye: ab 30+ din purane facts dobara (naye facts add karo).")
+    return F.rank(C.now_ist().date(), recent, news, squad)
+
+
 def fact_upload(slot):
     from . import factspec as F, publish as P
     ch = None if dry() else P.open_channel()
-    news = F.news_text(); squad = F.current_squad()
-    ranked = F.rank(C.now_ist().date(), F.used_ids(), news, squad)
+    ranked = ranked_facts()
     if not ranked:
         from . import tg
         tg.alert("facts-empty", "facts.json me unused fact nahi bacha. Naye facts add karo.")
@@ -144,7 +179,37 @@ def fact_upload(slot):
     built = build(spec)
     if dry():
         log("dry-run fact built:", built["meta"]["title"]); return None
-    vid, _ = P.upload(spec, built, slot, ch=ch)
+    if slot == "facts":
+        slot = slot_name()
+    vid, _ = P.upload(spec, built, slot, ch=ch, reserve=1 if match_today() else 0)
+    return vid
+
+
+def _slot_dt(h, m):
+    n = C.now_ist()
+    return dt.datetime(n.year, n.month, n.day, h, m, tzinfo=C.IST)
+
+
+def mode_long():
+    """Long 16:9 countdown video. AP_LONG_SLOT=am|pm (default from the hour). publishAt = 08:30 / 19:30 IST
+    when that is still >= 20 min ahead after rendering, else public right away."""
+    from . import longform as L, publish as P, tg
+    slot = os.environ.get("AP_LONG_SLOT") or ("am" if C.now_ist().hour < 13 else "pm")
+    topic = L.pick_topic()
+    if not topic:
+        tg.alert("long-no-topic", "long video: koi topic nahi (facts.json / long_topics.json)"); return None
+    spec = L.build_spec(topic)
+    log("long topic", topic["id"], "items", len(spec["facts"]))
+    built = L.build(spec)
+    summary(f"- long `{spec['id']}` {built['duration']} s, voice {built['voice']}: **{built['meta']['title']}**")
+    if dry():
+        log("dry-run long built:", built["meta"]["title"], built["duration"]); return None
+    pa = os.environ.get("AP_PUBLISH_AT")
+    pa = dt.datetime.fromisoformat(pa) if pa else _slot_dt(8, 30) if slot == "am" else _slot_dt(19, 30)
+    if pa < C.now_ist() + dt.timedelta(minutes=20):
+        pa = None
+    vid, entry = P.upload(spec, built, "long-" + slot, publish_at=pa)
+    L.mark_used(topic["id"], vid)
     return vid
 
 
@@ -227,13 +292,13 @@ def mode_morning(direct=False):
     if not direct:
         catch_up_recap()
     ch = None if dry() else P.open_channel()
-    n_today = 0 if dry() else P.uploads_today_count(ch)
+    n_today = 0 if dry() else P.kind_count_today(False)     # Shorts made today (long videos have their own cap)
     news = F.news_text(); squad = F.current_squad()
     def up(spec, built, pa):
         return P.upload(spec, built, "morning", publish_at=pa, ch=ch,
-                        reserve=morning.RESERVE_FACTS + (1 if M.match_today_or_tomorrow() else 0) if pa else 0)
+                        reserve=morning.RESERVE_FACTS if pa else 0)
     done = morning.fill(build, up, dry=dry(), direct_only=direct, news=news, squad=squad,
-                        n_today=n_today, match_soon=M.match_today_or_tomorrow())
+                        n_today=n_today, match_soon=False)   # recap replaces a fact Short (facts slots reserve on match days)
     log("morning done:", done)
 
 
@@ -303,7 +368,7 @@ def main(argv):
         if mode == "plan":
             return mode_plan(argv[1])
         fn = {"morning": mode_morning, "morning-direct": lambda: mode_morning(direct=True), "facts": mode_facts,
-              "match": mode_match, "nomiss": mode_nomiss, "guard": mode_guard, "selftest": mode_selftest,
+              "match": mode_match, "nomiss": mode_nomiss, "long": mode_long, "guard": mode_guard, "selftest": mode_selftest,
               "fixtures": lambda: __import__("autopilot.match", fromlist=["x"]).refresh_fixtures()}[mode]
         fn()
     except SystemExit:

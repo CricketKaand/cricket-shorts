@@ -1,0 +1,88 @@
+{
+ "note": "Long-video countdown topics. Order = #N..#1 is reversed list (last id = #1). Facts must exist in data/facts.json.",
+ "topics": [
+  {
+   "id": "odi-big-scores",
+   "title": "ODI ke {n} sabse bade Indian score | Top {n} Cricket Kaand",
+   "head": "TOP {n} ODI SCORE",
+   "intro": "वनडे क्रिकेट में भारतीय बल्लेबाज़ों के {n} सबसे धमाकेदार स्कोर. नंबर एक तक रुकना.",
+   "facts": [
+    "dhoni183",
+    "ganguly183",
+    "kapil175",
+    "gill208",
+    "sachin200",
+    "rohit208",
+    "sehwag219",
+    "rohit264"
+   ]
+  },
+  {
+   "id": "bowling-kaand",
+   "title": "India ke {n} sabse khatarnak bowling kaand | Top {n}",
+   "head": "TOP {n} BOWLING KAAND",
+   "intro": "जब भारतीय गेंदबाज़ों ने इतिहास लिख दिया. ये हैं {n} सबसे बड़े बॉलिंग कारनामे.",
+   "facts": [
+    "chetanhat",
+    "irfanhat",
+    "harbhajanhat",
+    "siraj621",
+    "bumrahhat",
+    "kapil434",
+    "ashwin300",
+    "shami757",
+    "kumble10"
+   ]
+  },
+  {
+   "id": "world-cup-kaand",
+   "title": "World Cup mein India ke {n} sabse bade kaand | Top {n}",
+   "head": "TOP {n} WORLD CUP KAAND",
+   "intro": "वर्ल्ड कप के मंच पर भारत के {n} सबसे बड़े कारनामे. ट्रॉफी से लेकर रिकॉर्ड तक.",
+   "facts": [
+    "chetanhat",
+    "kapil175",
+    "shami757",
+    "kohli50",
+    "rohit5wc",
+    "ct2025",
+    "t20wc2007",
+    "t20wc2024",
+    "wc1983",
+    "wc2011"
+   ],
+   "shuffle": true
+  },
+  {
+   "id": "away-kaand",
+   "title": "Videsh mein India ke {n} sabse yaadgaar kaand | Top {n}",
+   "head": "TOP {n} VIDESH KAAND",
+   "intro": "घर से दूर, विदेशी मैदानों पर भारत के {n} सबसे यादगार कारनामे.",
+   "facts": [
+    "ganguly183",
+    "kohli183",
+    "bumrahhat",
+    "t20wc2007",
+    "aus2019",
+    "edgbaston2025",
+    "wc1983",
+    "gabba2021"
+   ]
+  },
+  {
+   "id": "rohit-kohli",
+   "title": "Rohit aur Kohli ke {n} sabse bade record | Top {n}",
+   "head": "TOP {n} RO-KO RECORD",
+   "intro": "रोहित शर्मा और विराट कोहली. दो दिग्गज, और उनके {n} सबसे बड़े रिकॉर्ड.",
+   "facts": [
+    "rohit35",
+    "kohli254",
+    "rohit208",
+    "kohli183",
+    "rohit5wc",
+    "kohli50",
+    "rohit264"
+   ]
+  }
+ ]
+}

@@ -14,12 +14,14 @@ from . import config as C
 from . import photos as P
 from .util import log, jload
 
-PHOTOS_SOURCE = os.environ.get("AP_PHOTOS_SOURCE") or "bcci"      # bcci | player_posts | commons
-CHAINS = {"bcci": ["bcci", "player_posts", "commons"], "player_posts": ["player_posts", "commons"], "commons": ["commons"]}
+PHOTOS_SOURCE = os.environ.get("AP_PHOTOS_SOURCE") or C.PHOTOS_SOURCE      # none (default) | bcci | player_posts | commons
+CHAINS = {"bcci": ["bcci", "player_posts", "commons"], "player_posts": ["player_posts", "commons"], "commons": ["commons"], "none": []}
 
 
 def mode():
     rt = jload(C.RUNTIME, {})
+    if PHOTOS_SOURCE == "none":           # owner 27 Nov: stat-graphics only; guard can never turn photos back on
+        return "none"
     m = rt.get("photos_source") or PHOTOS_SOURCE
     return m if m in CHAINS else "commons"
 

@@ -1,0 +1,143 @@
+"""Long 16:9 videos (1920x1080, 4-8 min): 'Top N' countdowns built from data/facts.json.
+
+No photos, same natural voice as the Shorts, stat-graphics look (autopilot/gfx.py).
+Topics: data/long_topics.json (hand-made lists) + automatic format lists. A topic is not
+repeated within REPEAT_DAYS; facts in it are re-used (long videos are compilations).
+"""
+import datetime as dt
+import json, os, zlib
+from . import config as C
+from .util import log, jload, jsave
+
+TOPICS = os.path.join(C.ROOT, "data", "long_topics.json")
+USED = os.path.join(C.STATE_DIR, "long_used.json")
+REPEAT_DAYS = 21
+MIN_ITEMS, MAX_ITEMS = 7, 8          # 7-8 items -> ~4.5-6 min
+FMT_HI = {"ODI": "वनडे", "TEST": "टेस्ट", "T20": "टी20"}
+FMT_EN = {"ODI": "ODI", "TEST": "TEST", "T20": "T20I"}
+
+
+def _facts():
+    return {f["id"]: f for f in jload(C.FACTS, {}).get("facts", [])}
+
+
+def topics():
+    fx = _facts()
+    out = [t for t in jload(TOPICS, {}).get("topics", []) if sum(1 for i in t["facts"] if i in fx) >= MIN_ITEMS]
+    for fmt in ("ODI", "TEST", "T20"):
+        ids = [f["id"] for f in fx.values() if f.get("format") == fmt]
+        if len(ids) >= MIN_ITEMS:
+            out.append({"id": f"auto-{fmt.lower()}", "title": f"India ke {{n}} sabse bade {FMT_EN[fmt]} kaand | Top {{n}}",
+                        "head": f"TOP {{n}} {FMT_EN[fmt]} KAAND", "intro": f"भारतीय {FMT_HI[fmt]} क्रिकेट के {{n}} सबसे बड़े कारनामे. नंबर एक तक रुकना.",
+                        "facts": ids, "shuffle": True})
+    return out
+
+
+def pick_topic(today=None):
+    today = today or C.now_ist().date()
+    used = jload(USED, {})
+    ts = topics()
+    fresh = [t for t in ts if t["id"] not in used or
+             (today - dt.date.fromisoformat(used[t["id"]]["date"])).days >= REPEAT_DAYS]
+    pool = fresh or sorted(ts, key=lambda t: used.get(t["id"], {}).get("date", ""))
+    pool.sort(key=lambda t: used.get(t["id"], {}).get("date", ""))
+    return pool[0] if pool else None
+
+
+def _item_scenes(f):
+    """A fact's scenes without its own CTA, hook turned into a stat-style opener."""
+    sc = [dict(s) for s in f["scenes"] if s.get("type") != "cta"]
+    for s in sc:
+        s.pop("caption", None); s.pop("cap", None)
+    return sc
+
+
+def build_spec(topic, n=None, today=None):
+    fx = _facts()
+    ids = [i for i in topic["facts"] if i in fx]
+    if topic.get("shuffle"):
+        seed = zlib.crc32(f"{topic['id']}{today or C.now_ist().date()}".encode())
+        ids = sorted(ids, key=lambda i: zlib.crc32(f"{seed}{i}".encode()))
+    n = n or min(MAX_ITEMS, len(ids))
+    ids = ids[:n]
+    order = list(reversed(ids))                      # countdown: #n ... #1
+    head = topic["head"].format(n=n)
+    title = topic["title"].format(n=n)
+    scenes = [{"type": "title", "kicker": "CRICKET KAAND", "head": head, "big2": f"TOP {n}",
+               "sub": "SIRF INDIA • SIRF RECORDS", "say": topic["intro"].format(n=n)}]
+    chapters, sources, tags = [], [], []
+    for k, fid in enumerate(order):
+        f = fx[fid]; rank = n - k
+        chapters.append((len(scenes), f"#{rank} {f['topic']}"))
+        scenes.append({"type": "rank", "n": rank, "kicker": "NUMBER", "title": f["thumb"]["top"],
+                       "sub": f"{f['thumb']['big']} • {f['date'][:4]}", "say": f"नंबर {rank}.", "gap": 0.5})
+        scenes += _item_scenes(f)
+        sources += f["sources"][:2]; tags += f.get("tags", [])[:3]
+    scenes.append({"type": "cta", "question": "AAPKA NUMBER 1?", "options": ["COMMENT KARO", "SUBSCRIBE"],
+                   "footer": "CRICKET KAAND", "say": "इनमें से आपका नंबर वन कौन सा है? कमेंट में बताओ, और ऐसे और वीडियो के लिए क्रिकेट कांड को सब्सक्राइब करो."})
+    chapters.append((len(scenes) - 1, "Aapka number 1?"))
+    top = fx[order[-1]]
+    return {"id": f"long-{topic['id']}-{(today or C.now_ist().date()).isoformat()}", "kind": "long", "topic_id": topic["id"],
+            "title": title, "head": head, "scenes": scenes, "chapters": chapters,
+            "sources": list(dict.fromkeys(sources)), "tags": list(dict.fromkeys(tags)),
+            "badge": f"TOP {n}", "facts": order,
+            "thumb": {"top": head, "big": top["thumb"]["big"], "bottom": f"#1 {top['thumb']['top']}"}}
+
+
+def _ts(s):
+    s = int(s); return f"{s // 60}:{s % 60:02d}" if s < 3600 else f"{s // 3600}:{s % 3600 // 60:02d}:{s % 60:02d}"
+
+
+def metadata(spec, timing):
+    from .make import _clip_title
+    fx = _facts()
+    lines = [f"{spec['head'].title()} — Team India ke records, stat-graphics ke saath (Hindi).", "", "Chapters:"]
+    starts = [0.0] + [s - 0.12 for s in timing["starts"][1:]]
+    lines.append("0:00 Intro")
+    for idx, name in spec["chapters"]:
+        lines.append(f"{_ts(starts[idx])} {name}")
+    lines += ["", "Is video mein:"]
+    for fid in spec["facts"]:
+        lines.append(f"• {fx[fid]['summary']}")
+    lines += ["", "Sources (har fact 2 source se check):"] + spec["sources"]
+    lines += ["", "Graphics aur voice-over: Cricket Kaand (original stats video, koi match footage nahi).", "",
+              "#TeamIndia #CricketKaand #IndianCricket"]
+    desc = "\n".join(lines)
+    if len(desc) > 4900:
+        desc = desc[:4890] + "…"
+    tags, total = [], 0
+    for t in list(dict.fromkeys(spec["tags"] + C.BASE_TAGS + ["cricket records hindi", "top 10 cricket", "ck-" + spec["topic_id"]])):
+        if total + len(t) + 3 > 480:
+            break
+        tags.append(t); total += len(t) + 3
+    return {"title": _clip_title(spec["title"], C.LONG_TITLE_MAX), "description": desc, "tags": tags, "privacy": "public"}
+
+
+def build(spec, outdir=None):
+    from . import audio, gfx, thumb
+    from kit.style_kit import pick_style
+    outdir = outdir or os.path.join(C.OUT, spec["id"])
+    os.makedirs(outdir, exist_ok=True)
+    lines = [s["say"] for s in spec["scenes"]]
+    gaps = [s.get("gap", 0.45) for s in spec["scenes"]]
+    wavs = audio.tts(lines, os.path.join(outdir, "tts"))
+    timing = audio.build_timeline(wavs, gaps=gaps)
+    log("long duration", round(timing["total"], 1), "s", "voice", audio.LAST_ENGINE)
+    style = pick_style(spec["id"], today=C.now_ist().date().isoformat(), path=C.STYLE_HISTORY, record=True)
+    look = gfx.pick_look(spec["id"])
+    r = gfx.GfxRenderer(spec, timing, look, C.LONG_W, C.LONG_H, C.FPS)
+    wav = audio.mix(r.events(), style["music"])
+    mp4 = gfx.render_video(r, wav, os.path.join(outdir, f"{spec['id']}.mp4"))
+    pal = next(p for p in gfx.PALETTES if p["name"] == look["palette"])
+    png = thumb.make(spec["thumb"], pal, os.path.join(outdir, f"{spec['id']}_thumb.png"))
+    meta = metadata(spec, timing)
+    with open(os.path.join(outdir, "meta.json"), "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, indent=1)
+    import subprocess
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "20", "-i", mp4, "-frames:v", "1", os.path.join(outdir, "frame20.png")], check=False)
+    return {"mp4": mp4, "thumb": png, "meta": meta, "duration": round(timing["total"], 1), "voice": audio.LAST_ENGINE,
+            "style": {"music": style["music"], **look}, "photo_fx": "gfx-long", "photos": [], "outdir": outdir}
+
+
+def mark_used(topic_id, video_id):
+    u = jload(USED, {}); u[topic_id] = {"date": C.now_ist().date().isoformat(), "video_id": video_id}; jsave(USED, u)

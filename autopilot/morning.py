@@ -19,7 +19,7 @@ QUEUE = F.MORNING_Q
 DAYS = 7
 SLOT_H, SLOT_M = 10, 0
 MAX_PER_RUN = 3
-RESERVE_FACTS = 1          # 17:00 IST facts slot
+RESERVE_FACTS = 3          # 13:00 / 17:00 / 21:00 IST fact Shorts (owner 27 Nov)
 LEAD_MIN = 20              # a slot closer than this is uploaded public right away
 
 
@@ -43,7 +43,7 @@ def missing_dates(q, now=None):
 
 def budget(n_today, match_soon):
     reserve = RESERVE_FACTS + (1 if match_soon else 0)
-    return max(0, min(MAX_PER_RUN, C.MAX_UPLOADS_PER_DAY - reserve - n_today))
+    return max(0, min(MAX_PER_RUN, C.MAX_SHORTS_PER_DAY - reserve - n_today))
 
 
 def fill(build_fn, upload_fn, dry=False, direct_only=False, news=None, squad=None, n_today=0, match_soon=False):

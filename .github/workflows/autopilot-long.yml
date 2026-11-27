@@ -1,0 +1,69 @@
+name: autopilot-long
+# Long 16:9 stat-graphics video (4-8 min), 2/day: rendered ~07:45 IST -> publishAt 08:30 IST,
+# rendered ~18:45 IST -> publishAt 19:30 IST (private + scheduled; public right away if the slot is too close).
+on:
+  schedule:
+    - cron: "15 2 * * *"    # 07:45 IST (am slot)
+    - cron: "15 13 * * *"   # 18:45 IST (pm slot)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "render only, no upload / telegram / state commit"
+        type: boolean
+        default: true
+      slot:
+        description: "am | pm"
+        default: "pm"
+      publish_at:
+        description: "optional ISO time, e.g. 2026-11-27T19:30:00+05:30"
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot-long
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      AP_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+      AP_LONG_SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot || (github.event.schedule == '15 2 * * *' && 'am' || 'pm') }}
+      AP_PUBLISH_AT: ${{ github.event_name == 'workflow_dispatch' && inputs.publish_at || '' }}
+      AUTOUPLOAD: ${{ vars.AUTOUPLOAD }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Plan (stdlib only, seconds)
+        id: plan
+        run: python -m autopilot.run plan long
+      - name: Install render stack
+        if: steps.plan.outputs.need == '1'
+        uses: ./.github/actions/ap-setup
+      - name: Run long
+        if: steps.plan.outputs.need == '1'
+        run: python -m autopilot.run long
+      - name: Keep dry-run output
+        if: always() && env.AP_DRY_RUN == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: dry-run-long
+          path: |
+            /tmp/ck_out/**/*.mp4
+            /tmp/ck_out/**/*.png
+            /tmp/ck_out/**/meta.json
+          retention-days: 3
+          if-no-files-found: ignore
+      - name: Save state
+        if: always() && env.AP_DRY_RUN != '1'
+        run: bash .github/actions/ap-setup/commit_state.sh long

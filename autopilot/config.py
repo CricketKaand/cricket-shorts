@@ -12,7 +12,9 @@ AP = os.path.join(ROOT, "autopilot")
 # ---------------------------------------------------------------- channel gates
 CHANNEL_ID = "UCyRNiP_aQwCi_6WPwYZ4Ouw"      # Cricket Kaand. NEVER CrikYug.
 CHANNEL_NAME_MUST_CONTAIN = "kaand"           # second guard on the channel title (lowercase match)
-MAX_UPLOADS_PER_DAY = 5                       # counted on the channel itself, IST day
+MAX_UPLOADS_PER_DAY = 6                       # counted on the channel itself, IST day (quota 10k / ~1,600 per upload)
+MAX_SHORTS_PER_DAY = 4                        # fact Shorts + match recaps (a recap replaces a fact Short)
+MAX_LONG_PER_DAY = 2                          # long 16:9 videos (08:30 + 19:30 IST)
 MIN_SOURCES = 2                               # every upload needs >= 2 source URLs
 KILL_SWITCH_FILE = os.path.join(ROOT, "config", "autoupload")   # file content "off" stops all uploads
 # A repo variable AUTOUPLOAD=off (Settings > Variables) also stops uploads (passed in as env AUTOUPLOAD).
@@ -43,7 +45,11 @@ AUDIO_WORK = "/tmp/v3"                                     # fixed by tools/audi
 # ---------------------------------------------------------------- video
 W, H, FPS = 1080, 1920, 30
 TARGET_MIN_S, TARGET_MAX_S = 20.0, 45.0
-VOICE = "hm_omega"            # Kokoro-82M (Apache-2.0) Hindi male
+TTS_ENGINE = "edge"           # owner 27 Nov: natural voice like Short t_56cRKrM8Y; Kokoro only as fallback
+EDGE_VOICE = "hi-IN-MadhurNeural"   # Microsoft edge-tts stock Hindi male (no cloning)
+EDGE_RATE_PCT = 12            # energetic delivery (+12 %)
+EDGE_PITCH = "+2Hz"
+VOICE = "hm_omega"            # Kokoro-82M (Apache-2.0) Hindi male, fallback only
 VOICE_SPEED = 1.08
 VOICE_PITCH = 0.0             # semitones applied after TTS (0 = Kokoro native)
 VOICE_REPO = "hexgrad/Kokoro-82M"
@@ -55,6 +61,9 @@ RENDER_PROCS = int(os.environ.get("AP_PROCS", "2"))
 CATEGORY_ID = "17"            # Sports
 LANG = "hi"
 TITLE_MAX = 60
+LONG_TITLE_MAX = 70
+LONG_W, LONG_H = 1920, 1080
+LONG_MIN_S, LONG_MAX_S = 240.0, 480.0
 BASE_HASHTAGS = ["#Shorts", "#TeamIndia"]
 BASE_TAGS = ["Team India", "Indian cricket", "cricket shorts hindi", "Cricket Kaand", "भारतीय क्रिकेट", "क्रिकेट"]
 
@@ -82,7 +91,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 # "bcci": bcci.tv official match galleries first (owner decision 26 Nov 2026), Commons fallback.
 # "commons": Wikimedia Commons CC0/PD/CC BY/CC BY-SA only. The copyright guard switches to
 # commons automatically (state/runtime.json) and turns autoupload off if a claim/takedown shows up.
-PHOTOS_SOURCE = "bcci"
+PHOTOS_SOURCE = "none"        # owner 27 Nov: no photos, stat-graphics only ("bcci"/"commons" still work)
 MAX_PHOTOS = 3
 
 # ---------------------------------------------------------------- telegram

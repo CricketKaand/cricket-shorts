@@ -1,8 +1,11 @@
 name: autopilot-facts
-# 17:00 IST classic-record Short (catches a missed match recap first).
+# Fact Shorts at 13:00, 17:00 and 21:00 IST (catches a missed match recap first).
+# With the 10:00 morning queue = 4 Shorts/day; on India match days the recap takes the 21:00 slot.
 on:
   schedule:
+    - cron: "30 7 * * *"    # 13:00 IST
     - cron: "30 11 * * *"   # 17:00 IST
+    - cron: "30 15 * * *"   # 21:00 IST
   workflow_dispatch:
     inputs:
       dry_run:

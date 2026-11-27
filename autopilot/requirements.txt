@@ -1,8 +1,7 @@
-# Render stack for the autopilot (torch CPU is installed first from the PyTorch CPU index)
-kokoro>=0.9.4
+# Render stack for the autopilot. Voice = edge-tts (owner 27 Nov). Kokoro + torch-cpu are installed
+# at runtime only if edge-tts fails (autopilot/audio.py). rembg only matters if photos are switched on.
+edge-tts>=7.0
 soundfile
 numpy
 scipy
 pillow
-rembg
-onnxruntime

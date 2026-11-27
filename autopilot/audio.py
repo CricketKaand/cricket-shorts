@@ -1,4 +1,4 @@
-"""Voice (Kokoro-82M, Apache-2.0) + timeline + final mix.
+"""Voice (Microsoft edge-tts hi-IN-MadhurNeural by default, Kokoro-82M fallback) + timeline + final mix.
 
 1. tts(lines)            -> one wav per line (Devanagari/Hinglish text, voice from config)
 2. build_timeline(wavs)  -> trims silence, places lines with gaps, writes voice.wav + timing.json
@@ -20,8 +20,63 @@ def _pipeline():
     return _PIPE
 
 
+def _edge_rate(speed):
+    """speed multiplier (1.0 = config default) -> edge-tts rate string."""
+    pct = int(round((1 + C.EDGE_RATE_PCT / 100) * (speed or C.VOICE_SPEED) / C.VOICE_SPEED * 100 - 100))
+    pct = max(-30, min(40, pct))
+    return f"{pct:+d}%"
+
+
+def tts_edge(lines, outdir, speed=None):
+    import asyncio, edge_tts
+    os.makedirs(outdir, exist_ok=True); paths = []
+    rate = _edge_rate(speed)
+    async def one(text, mp3):
+        for attempt in range(3):
+            try:
+                await edge_tts.Communicate(text, C.EDGE_VOICE, rate=rate, pitch=C.EDGE_PITCH).save(mp3)
+                if os.path.getsize(mp3) > 1000:
+                    return
+            except Exception as e:
+                log("edge-tts retry", attempt, type(e).__name__)
+            await asyncio.sleep(2 + attempt * 3)
+        raise RuntimeError("edge-tts failed")
+    for i, text in enumerate(lines):
+        mp3 = os.path.join(outdir, f"line{i}.mp3"); wav = os.path.join(outdir, f"line{i}.wav")
+        asyncio.run(one(text, mp3))
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ar", "24000", "-ac", "1", wav], check=True)
+        paths.append(wav)
+    return paths
+
+
+def _ensure_kokoro():
+    try:
+        import kokoro  # noqa: F401
+    except ImportError:
+        log("installing Kokoro fallback (torch cpu)")
+        import sys
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "torch", "--index-url", "https://download.pytorch.org/whl/cpu"], check=True)
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "kokoro>=0.9.4"], check=True)
+
+
 def tts(lines, outdir, voice=None, speed=None):
-    """lines: list of strings to speak. Returns wav paths (24 kHz mono)."""
+    """lines: list of strings to speak. Returns wav paths (24 kHz mono).
+    Default engine edge-tts (natural Hindi male); Kokoro only if edge-tts fails."""
+    global LAST_ENGINE
+    if C.TTS_ENGINE == "edge" and not voice:
+        try:
+            p = tts_edge(lines, outdir, speed); LAST_ENGINE = C.EDGE_VOICE; return p
+        except Exception as e:
+            log("edge-tts failed, Kokoro fallback:", type(e).__name__, str(e)[:120])
+    _ensure_kokoro()
+    LAST_ENGINE = "kokoro:" + (voice or C.VOICE)
+    return tts_kokoro(lines, outdir, voice, speed)
+
+
+LAST_ENGINE = None
+
+
+def tts_kokoro(lines, outdir, voice=None, speed=None):
     import numpy as np, soundfile as sf
     os.makedirs(outdir, exist_ok=True)
     p = _pipeline(); paths = []

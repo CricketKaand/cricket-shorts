@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-27",
  "note": "Every fact double-sourced; numbers checked on both pages (see verify).",
  "facts": [
   {
@@ -3410,6 +3410,1191 @@
       "KULDEEP"
      ],
      "say": "भारत की अगली हैट्रिक कौन लेगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "kumble10",
+   "topic": "Kumble 10/74 Delhi 1999",
+   "date": "1999-02-07",
+   "format": "TEST",
+   "players": [
+    "Anil Kumble"
+   ],
+   "keywords": [
+    "Pakistan",
+    "Kumble",
+    "Delhi"
+   ],
+   "title": "10 wicket, ek pari: Kumble ka perfect 10 Pakistan ke khilaaf",
+   "summary": "7 Feb 1999, Delhi. Anil Kumble ne Pakistan ki doosri pari ke sabhi 10 wicket liye, 26.3 over mein 10/74. India 212 run se jeeta. Pehle sirf Jim Laker (10/53, 1956) ne aisa kiya tha.",
+   "sources": [
+    "http://news.bbc.co.uk/1/hi/sport/cricket/274227.stm",
+    "https://www.icc-cricket.com/news/laker-kumble-patel-how-the-trio-claimed-all-ten"
+   ],
+   "verify": {
+    "both": [
+     "10",
+     "74",
+     "212"
+    ]
+   },
+   "tags": [
+    "Anil Kumble",
+    "Kumble 10 wickets",
+    "perfect 10",
+    "India vs Pakistan 1999",
+    "अनिल कुंबले"
+   ],
+   "hashtags": [
+    "#AnilKumble",
+    "#Perfect10"
+   ],
+   "badge": "TEST RECORD",
+   "thumb": {
+    "top": "ANIL KUMBLE",
+    "big": "10/74",
+    "bottom": "PERFECT 10"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "EK PARI, SAARE WICKET",
+     "big": "10/74",
+     "sub": "ANIL KUMBLE • 1999",
+     "say": "एक पारी, दस के दस विकेट. और गेंदबाज़ एक ही. अनिल कुंबले.",
+     "cap": "*10* wicket",
+     "caption": "hook",
+     "stamp": "PERFECT 10"
+    },
+    {
+     "type": "text",
+     "head": "7 FEB 1999",
+     "body": [
+      "FEROZ SHAH KOTLA, DELHI",
+      "INDIA vs PAKISTAN"
+     ],
+     "say": "7 फरवरी 1999, दिल्ली. सामने पाकिस्तान, और जीत के लिए 420 रन का टारगेट."
+    },
+    {
+     "type": "stat",
+     "kicker": "KUMBLE KA SPELL",
+     "big": "10",
+     "unit": "WICKET",
+     "sub": "26.3 over • 74 run",
+     "say": "कुंबले ने 26.3 ओवर में सिर्फ 74 रन देकर पूरी टीम समेट दी.",
+     "cap": "*74* run",
+     "caption": "stat"
+    },
+    {
+     "type": "versus",
+     "left": [
+      "LAKER 1956",
+      "10/53"
+     ],
+     "right": [
+      "KUMBLE 1999",
+      "10/74"
+     ],
+     "note": "sirf do gendbaaz",
+     "say": "इससे पहले सिर्फ इंग्लैंड के जिम लेकर ने 1956 में ये कारनामा किया था."
+    },
+    {
+     "type": "rows",
+     "title": "NATEEJA",
+     "rows": [
+      [
+       "Pakistan",
+       "207"
+      ],
+      [
+       "India jeeta",
+       "212 run"
+      ]
+     ],
+     "hl": 1,
+     "say": "पाकिस्तान 207 पर ऑल आउट, और भारत 212 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "AISA PHIR HOGA?",
+     "options": [
+      "HAAN",
+      "MUSHKIL"
+     ],
+     "say": "क्या कोई भारतीय फिर से ये परफेक्ट 10 ले पाएगा? कमेंट में बताओ.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "sehwag319",
+   "topic": "Sehwag 319 Chennai 2008",
+   "date": "2008-03-28",
+   "format": "TEST",
+   "players": [
+    "Virender Sehwag"
+   ],
+   "keywords": [
+    "South Africa",
+    "Sehwag",
+    "Chennai"
+   ],
+   "title": "278 gend mein 300: Sehwag ka sabse tez Test triple",
+   "summary": "Chennai 2008, South Africa ke khilaaf Virender Sehwag ne 304 gend mein 319 banaye. 300 sirf 278 gend mein, Test itihaas ka sabse tez triple century. 42 chauke, 5 chhakke.",
+   "sources": [
+    "http://news.bbc.co.uk/sport2/hi/cricket/other_international/india/7318463.stm",
+    "https://www.rediff.com/cricket/report/stats1/20080329.htm"
+   ],
+   "verify": {
+    "both": [
+     "319",
+     "304",
+     "278"
+    ]
+   },
+   "tags": [
+    "Virender Sehwag",
+    "Sehwag 319",
+    "fastest triple century",
+    "India vs South Africa 2008",
+    "वीरेंद्र सहवाग"
+   ],
+   "hashtags": [
+    "#Sehwag",
+    "#TestRecord"
+   ],
+   "badge": "TEST RECORD",
+   "thumb": {
+    "top": "VIRENDER SEHWAG",
+    "big": "319",
+    "bottom": "278 GEND MEIN 300"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SABSE TEZ TEST TRIPLE",
+     "big": "319",
+     "sub": "SEHWAG • CHENNAI 2008",
+     "say": "टेस्ट इतिहास का सबसे तेज़ तिहरा शतक. और ये बनाया वीरेंद्र सहवाग ने.",
+     "cap": "*319* run",
+     "caption": "hook",
+     "stamp": "RECORD"
+    },
+    {
+     "type": "text",
+     "head": "MARCH 2008",
+     "body": [
+      "CHENNAI",
+      "INDIA vs SOUTH AFRICA"
+     ],
+     "say": "मार्च 2008, चेन्नई. साउथ अफ्रीका ने 540 रन बनाए थे, और फिर आए सहवाग."
+    },
+    {
+     "type": "stat",
+     "kicker": "300 RUN",
+     "big": "278",
+     "unit": "GEND",
+     "sub": "Test itihaas mein sabse tez",
+     "say": "सहवाग ने 300 रन सिर्फ 278 गेंदों में पूरे कर दिए.",
+     "cap": "*278* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "rows",
+     "title": "POORI PARI",
+     "rows": [
+      [
+       "Run",
+       "319"
+      ],
+      [
+       "Gend",
+       "304"
+      ],
+      [
+       "Chauke",
+       "42"
+      ],
+      [
+       "Chhakke",
+       "5"
+      ]
+     ],
+     "hl": 0,
+     "say": "आख़िर में 304 गेंदों में 319 रन. 42 चौके और 5 छक्के."
+    },
+    {
+     "type": "versus",
+     "left": [
+      "MULTAN 2004",
+      "309"
+     ],
+     "right": [
+      "CHENNAI 2008",
+      "319"
+     ],
+     "note": "apna hi record toda",
+     "say": "इससे पहले भारत का सबसे बड़ा टेस्ट स्कोर भी सहवाग का था, मुल्तान में 309."
+    },
+    {
+     "type": "cta",
+     "question": "ISKO KOI TODEGA?",
+     "options": [
+      "HAAN",
+      "KABHI NAHI"
+     ],
+     "say": "क्या कोई 278 गेंदों वाला ये रिकॉर्ड तोड़ पाएगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "sehwag219",
+   "topic": "Sehwag 219 Indore 2011",
+   "date": "2011-12-08",
+   "format": "ODI",
+   "players": [
+    "Virender Sehwag"
+   ],
+   "keywords": [
+    "West Indies",
+    "Sehwag",
+    "Indore"
+   ],
+   "title": "219 run, 149 gend: jab Sehwag ne Sachin ka record toda",
+   "summary": "8 Dec 2011, Indore. Captain Sehwag ne West Indies ke khilaaf 149 gend mein 219 banaye, us waqt ODI ka sabse bada score. India 418/5, jeet 153 run se.",
+   "sources": [
+    "https://www.bbc.com/sport/cricket/16090375",
+    "https://www.icc-cricket.com/news/sehwag-breaks-odi-batting-record"
+   ],
+   "verify": {
+    "both": [
+     "219",
+     "149",
+     "153"
+    ]
+   },
+   "tags": [
+    "Virender Sehwag",
+    "Sehwag 219",
+    "ODI double century",
+    "India vs West Indies 2011",
+    "वीरेंद्र सहवाग"
+   ],
+   "hashtags": [
+    "#Sehwag",
+    "#ODIRecord"
+   ],
+   "badge": "ODI RECORD",
+   "thumb": {
+    "top": "VIRENDER SEHWAG",
+    "big": "219",
+    "bottom": "149 GEND"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ODI KA DOOSRA 200",
+     "big": "219",
+     "sub": "SEHWAG • INDORE 2011",
+     "say": "वनडे का दूसरा दोहरा शतक. 219 रन, और वो भी कप्तान सहवाग के बल्ले से.",
+     "cap": "*219* run",
+     "caption": "hook"
+    },
+    {
+     "type": "text",
+     "head": "8 DEC 2011",
+     "body": [
+      "HOLKAR STADIUM, INDORE",
+      "INDIA vs WEST INDIES"
+     ],
+     "say": "8 दिसंबर 2011, इंदौर. सामने वेस्टइंडीज़."
+    },
+    {
+     "type": "stat",
+     "kicker": "SEHWAG",
+     "big": "219",
+     "unit": "RUN",
+     "sub": "149 gend • 25 chauke • 7 chhakke",
+     "say": "सहवाग ने 149 गेंदों में 219 रन ठोके. 25 चौके, 7 छक्के.",
+     "cap": "*149* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "versus",
+     "left": [
+      "SACHIN 2010",
+      "200"
+     ],
+     "right": [
+      "SEHWAG 2011",
+      "219"
+     ],
+     "note": "record 19 run upar",
+     "say": "इससे पहले रिकॉर्ड सचिन का था, नाबाद 200. सहवाग 19 रन आगे निकल गए."
+    },
+    {
+     "type": "rows",
+     "title": "MATCH",
+     "rows": [
+      [
+       "India",
+       "418/5"
+      ],
+      [
+       "West Indies",
+       "265"
+      ],
+      [
+       "Jeet",
+       "153 run"
+      ]
+     ],
+     "hl": 0,
+     "say": "भारत ने 418 रन बनाए और मैच 153 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "SACHIN YA SEHWAG?",
+     "options": [
+      "SACHIN",
+      "SEHWAG"
+     ],
+     "say": "तुम्हारा फेवरेट ओपनर कौन, सचिन या सहवाग? कमेंट में बताओ.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "rohit208",
+   "topic": "Rohit third ODI double 208*",
+   "date": "2017-12-13",
+   "format": "ODI",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Rohit",
+    "Mohali"
+   ],
+   "title": "Teesra ODI double: Rohit ke 208*, sirf 153 gend",
+   "summary": "13 Dec 2017, Mohali. Captain Rohit Sharma ne Sri Lanka ke khilaaf 153 gend mein naabad 208 banaye, ODI mein teesra double century. 12 chhakke. India 392/4, jeet 141 run se.",
+   "sources": [
+    "https://www.icc-cricket.com/news/rohits-third-double-ton-powers-india-to-victory",
+    "https://www.espncricinfo.com/series/sl-in-india-2017-18-1122718/india-vs-sri-lanka-2nd-odi-1122727/match-report"
+   ],
+   "verify": {
+    "both": [
+     "208",
+     "153",
+     "141"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit 208",
+    "third double century",
+    "India vs Sri Lanka 2017",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#Hitman"
+   ],
+   "badge": "ODI RECORD",
+   "thumb": {
+    "top": "ROHIT SHARMA",
+    "big": "208*",
+    "bottom": "TEESRA DOUBLE"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "TEESRA ODI DOUBLE",
+     "big": "208*",
+     "sub": "ROHIT • MOHALI 2017",
+     "say": "वनडे में तीसरा दोहरा शतक. ये कारनामा सिर्फ रोहित शर्मा के नाम है.",
+     "cap": "*208* run",
+     "caption": "hook",
+     "stamp": "RECORD"
+    },
+    {
+     "type": "text",
+     "head": "13 DEC 2017",
+     "body": [
+      "MOHALI",
+      "INDIA vs SRI LANKA"
+     ],
+     "say": "13 दिसंबर 2017, मोहाली. कप्तान रोहित, सामने श्रीलंका."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT",
+     "big": "208*",
+     "unit": "RUN",
+     "sub": "153 gend • 13 chauke • 12 chhakke",
+     "say": "रोहित 153 गेंदों में 208 रन बनाकर नाबाद लौटे. 12 छक्के.",
+     "cap": "*12* chhakke",
+     "caption": "stat"
+    },
+    {
+     "type": "rows",
+     "title": "PEHLA 100 vs POORI PARI",
+     "rows": [
+      [
+       "Pehla 100",
+       "115 gend"
+      ],
+      [
+       "Poori pari",
+       "153 gend"
+      ]
+     ],
+     "hl": 1,
+     "say": "पहला शतक 115 गेंदों में आया, और फिर रोहित ने गियर बदल दिया."
+    },
+    {
+     "type": "rows",
+     "title": "MATCH",
+     "rows": [
+      [
+       "India",
+       "392/4"
+      ],
+      [
+       "Sri Lanka",
+       "251/8"
+      ],
+      [
+       "Jeet",
+       "141 run"
+      ]
+     ],
+     "hl": 0,
+     "say": "भारत 392 पर पहुंचा और मैच 141 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "CHAUTHA DOUBLE?",
+     "options": [
+      "AAYEGA",
+      "MUSHKIL"
+     ],
+     "say": "क्या रोहित का चौथा दोहरा शतक आएगा? कमेंट में बताओ.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "kohli183",
+   "topic": "Kohli 183 vs Pakistan 2012",
+   "date": "2012-03-18",
+   "format": "ODI",
+   "players": [
+    "Virat Kohli"
+   ],
+   "keywords": [
+    "Pakistan",
+    "Kohli",
+    "Asia Cup"
+   ],
+   "title": "330 ka chase, 183 Kohli ke: Pakistan ke khilaaf yaadgaar pari",
+   "summary": "18 March 2012, Mirpur (Asia Cup). Pakistan 329/6. Virat Kohli ne 148 gend mein 183 banaye aur India ne 330 chase karke 6 wicket se jeeta, 13 gend baaki.",
+   "sources": [
+    "https://www.bbc.com/sport/cricket/17423138",
+    "https://www.espncricinfo.com/series/asia-cup-2011-12-524504/india-vs-pakistan-5th-match-535798/match-report"
+   ],
+   "verify": {
+    "both": [
+     "183",
+     "148",
+     "330"
+    ]
+   },
+   "tags": [
+    "Virat Kohli",
+    "Kohli 183",
+    "India vs Pakistan Asia Cup 2012",
+    "run chase",
+    "विराट कोहली"
+   ],
+   "hashtags": [
+    "#ViratKohli",
+    "#INDvPAK"
+   ],
+   "badge": "ASIA CUP",
+   "thumb": {
+    "top": "VIRAT KOHLI",
+    "big": "183",
+    "bottom": "PAK KE KHILAAF"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "PAKISTAN KE KHILAAF",
+     "big": "183",
+     "sub": "KOHLI • MIRPUR 2012",
+     "say": "पाकिस्तान के सामने 330 का टारगेट. और विराट कोहली ने अकेले 183 ठोक दिए.",
+     "cap": "*183* run",
+     "caption": "hook"
+    },
+    {
+     "type": "text",
+     "head": "18 MARCH 2012",
+     "body": [
+      "MIRPUR, ASIA CUP",
+      "INDIA vs PAKISTAN"
+     ],
+     "say": "18 मार्च 2012, एशिया कप. पाकिस्तान ने 329 रन बना दिए थे."
+    },
+    {
+     "type": "stat",
+     "kicker": "KOHLI",
+     "big": "183",
+     "unit": "RUN",
+     "sub": "148 gend • 22 chauke • 1 chhakka",
+     "say": "कोहली ने 148 गेंदों में 183 रन बनाए. 22 चौके.",
+     "cap": "*148* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "rows",
+     "title": "CHASE",
+     "rows": [
+      [
+       "Pakistan",
+       "329/6"
+      ],
+      [
+       "India",
+       "330/4"
+      ]
+     ],
+     "hl": 1,
+     "say": "भारत ने 330 रन चेज़ कर लिए, सिर्फ 4 विकेट खोकर."
+    },
+    {
+     "type": "text",
+     "head": "6 WICKET SE JEET",
+     "body": [
+      "13 GEND BAAKI"
+     ],
+     "say": "मैच 6 विकेट से जीता, और 13 गेंदें बाकी थीं."
+    },
+    {
+     "type": "cta",
+     "question": "KOHLI KI BEST PARI?",
+     "options": [
+      "183",
+      "KOI AUR"
+     ],
+     "say": "क्या ये कोहली की सबसे बेस्ट पारी है? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "bumrahhat",
+   "topic": "Bumrah Test hat-trick Kingston 2019",
+   "date": "2019-08-31",
+   "format": "TEST",
+   "players": [
+    "Jasprit Bumrah"
+   ],
+   "keywords": [
+    "West Indies",
+    "Bumrah",
+    "Kingston"
+   ],
+   "title": "3 gend, 3 wicket: Bumrah bane Test hat-trick lene wale teesre Indian",
+   "summary": "31 Aug 2019, Kingston. Jasprit Bumrah ne West Indies ke khilaaf Test hat-trick li (Bravo, Brooks, Chase) aur 6/16 ka spell daala. Harbhajan (2001) aur Irfan (2006) ke baad teesre Indian.",
+   "sources": [
+    "https://www.thehindu.com/sport/cricket/bumrah-bags-hat-trick-for-india-against-west-indies/article61990705.ece",
+    "https://www.icc-cricket.com/news/bumrahs-hat-trick-puts-west-indies-on-the-ropes-after-viharis-maiden-ton"
+   ],
+   "verify": {
+    "both": [
+     "6/16",
+     "hat-trick"
+    ]
+   },
+   "tags": [
+    "Jasprit Bumrah",
+    "Bumrah hat-trick",
+    "Test hat-trick India",
+    "India vs West Indies 2019",
+    "जसप्रीत बुमराह"
+   ],
+   "hashtags": [
+    "#Bumrah",
+    "#HatTrick"
+   ],
+   "badge": "TEST HAT-TRICK",
+   "thumb": {
+    "top": "JASPRIT BUMRAH",
+    "big": "6/16",
+    "bottom": "HAT-TRICK"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "TEST HAT-TRICK",
+     "big": "6/16",
+     "sub": "BUMRAH • KINGSTON 2019",
+     "say": "तीन गेंद, तीन विकेट. जसप्रीत बुमराह की टेस्ट हैट्रिक.",
+     "cap": "*3* gend *3* wicket",
+     "caption": "hook",
+     "stamp": "HAT-TRICK"
+    },
+    {
+     "type": "text",
+     "head": "31 AUG 2019",
+     "body": [
+      "SABINA PARK, KINGSTON",
+      "INDIA vs WEST INDIES"
+     ],
+     "say": "31 अगस्त 2019, किंग्स्टन, जमैका. सामने वेस्टइंडीज़."
+    },
+    {
+     "type": "rows",
+     "title": "LAGATAAR 3 GEND",
+     "rows": [
+      [
+       "Darren Bravo",
+       "OUT"
+      ],
+      [
+       "Shamarh Brooks",
+       "OUT"
+      ],
+      [
+       "Roston Chase",
+       "OUT"
+      ]
+     ],
+     "hl": 2,
+     "say": "पहले डैरेन ब्रावो, फिर ब्रूक्स, और फिर रोस्टन चेज़. लगातार तीन गेंदों पर."
+    },
+    {
+     "type": "stat",
+     "kicker": "BUMRAH KA SPELL",
+     "big": "6",
+     "unit": "WICKET",
+     "sub": "sirf 16 run",
+     "say": "बुमराह ने सिर्फ 16 रन देकर 6 विकेट झटक लिए.",
+     "cap": "*16* run",
+     "caption": "stat"
+    },
+    {
+     "type": "rows",
+     "title": "TEST HAT-TRICK, INDIA",
+     "rows": [
+      [
+       "Harbhajan",
+       "2001"
+      ],
+      [
+       "Irfan",
+       "2006"
+      ],
+      [
+       "Bumrah",
+       "2019"
+      ]
+     ],
+     "hl": 2,
+     "say": "हरभजन और इरफ़ान के बाद, बुमराह टेस्ट हैट्रिक लेने वाले तीसरे भारतीय बने."
+    },
+    {
+     "type": "cta",
+     "question": "AGLA KAUN?",
+     "options": [
+      "SIRAJ",
+      "KOI AUR"
+     ],
+     "say": "अगली टेस्ट हैट्रिक कौन लेगा? कमेंट में बताओ.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "rohit5wc",
+   "topic": "Rohit five hundreds 2019 World Cup",
+   "date": "2019-07-06",
+   "format": "ODI",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "World Cup",
+    "Rohit",
+    "Sri Lanka"
+   ],
+   "title": "Ek World Cup, 5 shatak: Rohit Sharma ka world record",
+   "summary": "World Cup 2019 mein Rohit Sharma ne 5 century lagayi, ek World Cup mein sabse zyada. 5th century 6 July 2019 ko Leeds mein Sri Lanka ke khilaaf. Pichla record Sangakkara ka, 4 (2015).",
+   "sources": [
+    "https://www.bbc.com/sport/cricket/48894355",
+    "https://www.icc-cricket.com/tournaments/cricketworldcup/news/cwc19-team-of-the-tournament"
+   ],
+   "verify": {
+    "both": [
+     "five",
+     "Sangakkara"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit 5 centuries",
+    "World Cup 2019",
+    "most hundreds in a World Cup",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#CWC19"
+   ],
+   "badge": "WORLD CUP RECORD",
+   "thumb": {
+    "top": "ROHIT SHARMA",
+    "big": "5",
+    "bottom": "EK WORLD CUP MEIN"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "EK WORLD CUP MEIN",
+     "big": "5",
+     "sub": "SHATAK • ROHIT 2019",
+     "say": "एक ही वर्ल्ड कप में पांच शतक. ऐसा पहले कभी किसी ने नहीं किया था.",
+     "cap": "*5* shatak",
+     "caption": "hook",
+     "stamp": "RECORD"
+    },
+    {
+     "type": "text",
+     "head": "WORLD CUP 2019",
+     "body": [
+      "ENGLAND",
+      "ROHIT SHARMA"
+     ],
+     "say": "वर्ल्ड कप 2019, इंग्लैंड. ओपनिंग पर रोहित शर्मा."
+    },
+    {
+     "type": "rows",
+     "title": "ROHIT KE SHATAK",
+     "rows": [
+      [
+       "South Africa",
+       "122*"
+      ],
+      [
+       "Pakistan",
+       "140"
+      ],
+      [
+       "England",
+       "102"
+      ],
+      [
+       "Bangladesh",
+       "104"
+      ],
+      [
+       "Sri Lanka",
+       "103"
+      ]
+     ],
+     "hl": 1,
+     "say": "साउथ अफ्रीका, पाकिस्तान, इंग्लैंड, बांग्लादेश और श्रीलंका. पांच टीमें, पांच शतक."
+    },
+    {
+     "type": "versus",
+     "left": [
+      "SANGAKKARA 2015",
+      "4"
+     ],
+     "right": [
+      "ROHIT 2019",
+      "5"
+     ],
+     "note": "naya world record",
+     "say": "पिछला रिकॉर्ड कुमार संगकारा का था, 2015 में चार शतक."
+    },
+    {
+     "type": "stat",
+     "kicker": "5VAN SHATAK",
+     "big": "103",
+     "unit": "RUN",
+     "sub": "Leeds • 6 July 2019",
+     "say": "पांचवां शतक 6 जुलाई को लीड्स में आया, श्रीलंका के खिलाफ 103 रन.",
+     "cap": "*103* run",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "YE RECORD TOOTEGA?",
+     "options": [
+      "HAAN",
+      "KABHI NAHI"
+     ],
+     "say": "क्या एक वर्ल्ड कप में पांच शतक का ये रिकॉर्ड टूटेगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "jaiswal712",
+   "topic": "Jaiswal 712 runs vs England 2024",
+   "date": "2024-03-09",
+   "format": "TEST",
+   "players": [
+    "Yashasvi Jaiswal"
+   ],
+   "keywords": [
+    "England",
+    "Jaiswal"
+   ],
+   "title": "712 run, 2 double century: Jaiswal ki England ke khilaaf series",
+   "summary": "2024 Test series (India 4-1). Yashasvi Jaiswal ne England ke khilaaf 712 run banaye, 2 double century. Sunil Gavaskar ke baad 700+ run ek series mein banane wale doosre Indian. Gavaskar 774 (1971).",
+   "sources": [
+    "https://www.icc-cricket.com/tournaments/world-test-championship/news/milestones-for-anderson-aswhin-jaiswal-rewrites-history-books-key-stats-from-the-india-england-series",
+    "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-breaks-virat-kohli-record-test-series-700-runs-sunil-gavaskar-ind-vs-eng-9201294/"
+   ],
+   "verify": {
+    "both": [
+     "712",
+     "774"
+    ]
+   },
+   "tags": [
+    "Yashasvi Jaiswal",
+    "Jaiswal 712",
+    "India vs England 2024",
+    "Sunil Gavaskar 774",
+    "यशस्वी जायसवाल"
+   ],
+   "hashtags": [
+    "#YashasviJaiswal",
+    "#INDvENG"
+   ],
+   "badge": "TEST SERIES",
+   "thumb": {
+    "top": "YASHASVI JAISWAL",
+    "big": "712",
+    "bottom": "EK SERIES MEIN"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "EK SERIES MEIN",
+     "big": "712",
+     "sub": "JAISWAL • 2024",
+     "say": "एक टेस्ट सीरीज़ में 712 रन. 22 साल के यशस्वी जायसवाल.",
+     "cap": "*712* run",
+     "caption": "hook"
+    },
+    {
+     "type": "text",
+     "head": "INDIA vs ENGLAND",
+     "body": [
+      "2024 TEST SERIES",
+      "INDIA JEETA 4-1"
+     ],
+     "say": "2024, इंग्लैंड के खिलाफ पांच टेस्ट की सीरीज़. भारत 4-1 से जीता."
+    },
+    {
+     "type": "stat",
+     "kicker": "DOUBLE CENTURY",
+     "big": "2",
+     "unit": "BAAR",
+     "sub": "sirf ek hi series mein",
+     "say": "इसी सीरीज़ में जायसवाल ने दो दोहरे शतक लगाए.",
+     "cap": "*2* double",
+     "caption": "stat"
+    },
+    {
+     "type": "rows",
+     "title": "700+ EK SERIES, INDIA",
+     "rows": [
+      [
+       "Gavaskar 1971",
+       "774"
+      ],
+      [
+       "Gavaskar 1979",
+       "732"
+      ],
+      [
+       "Jaiswal 2024",
+       "712"
+      ]
+     ],
+     "hl": 2,
+     "say": "सुनील गावस्कर के बाद, एक सीरीज़ में 700 से ज़्यादा रन बनाने वाले जायसवाल दूसरे भारतीय बने."
+    },
+    {
+     "type": "stat",
+     "kicker": "AVERAGE",
+     "big": "89",
+     "unit": "",
+     "sub": "712 run • 26 chhakke",
+     "say": "पूरी सीरीज़ में एवरेज 89, और 26 छक्के.",
+     "cap": "*26* chhakke",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "GAVASKAR KA 774?",
+     "options": [
+      "TOOTEGA",
+      "MUSHKIL"
+     ],
+     "say": "क्या जायसवाल गावस्कर का 774 वाला रिकॉर्ड तोड़ेंगे? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "ashwin300",
+   "topic": "Ashwin fastest to 300 Test wickets",
+   "date": "2017-11-27",
+   "format": "TEST",
+   "players": [
+    "Ravichandran Ashwin"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Ashwin",
+    "Nagpur"
+   ],
+   "title": "Sirf 54 Test mein 300 wicket: Ashwin duniya mein sabse tez",
+   "summary": "27 Nov 2017, Nagpur. R Ashwin ne apne 54th Test mein 300 wicket poore kiye, duniya mein sabse tez. Pehle record Dennis Lillee ka (56 Test). India innings aur 239 run se jeeta.",
+   "sources": [
+    "https://www.icc-cricket.com/news/ashwin-spins-india-to-commanding-win",
+    "https://www.espncricinfo.com/story/ashwin-quickest-bowler-to-300-wickets-in-test-history-1127239"
+   ],
+   "verify": {
+    "both": [
+     "300",
+     "54",
+     "56"
+    ]
+   },
+   "tags": [
+    "Ravichandran Ashwin",
+    "Ashwin 300 wickets",
+    "fastest to 300 Test wickets",
+    "India vs Sri Lanka 2017",
+    "रविचंद्रन अश्विन"
+   ],
+   "hashtags": [
+    "#Ashwin",
+    "#TestRecord"
+   ],
+   "badge": "WORLD RECORD",
+   "thumb": {
+    "top": "R ASHWIN",
+    "big": "300",
+    "bottom": "SIRF 54 TEST"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SABSE TEZ 300",
+     "big": "54",
+     "sub": "TEST • ASHWIN 2017",
+     "say": "सबसे तेज़ 300 टेस्ट विकेट. सिर्फ 54 टेस्ट. रविचंद्रन अश्विन.",
+     "cap": "*54* Test",
+     "caption": "hook",
+     "stamp": "WORLD RECORD"
+    },
+    {
+     "type": "text",
+     "head": "27 NOV 2017",
+     "body": [
+      "NAGPUR",
+      "INDIA vs SRI LANKA"
+     ],
+     "say": "27 नवंबर 2017, नागपुर. सामने श्रीलंका."
+    },
+    {
+     "type": "rows",
+     "title": "300 WICKET, KITNE TEST",
+     "rows": [
+      [
+       "Ashwin",
+       "54"
+      ],
+      [
+       "Lillee",
+       "56"
+      ],
+      [
+       "Muralitharan",
+       "58"
+      ]
+     ],
+     "hl": 0,
+     "say": "अश्विन 54 टेस्ट. डेनिस लिली को 56 लगे थे, मुरलीधरन को 58."
+    },
+    {
+     "type": "stat",
+     "kicker": "300VAN WICKET",
+     "big": "300",
+     "unit": "WICKET",
+     "sub": "Lahiru Gamage bowled",
+     "say": "तीन सौवां विकेट था लाहिरु गमागे का, बोल्ड.",
+     "cap": "*300* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "INNINGS AUR 239",
+     "body": [
+      "INDIA KI JEET"
+     ],
+     "say": "और भारत ने ये मैच पारी और 239 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "ASHWIN KA BEST?",
+     "options": [
+      "300 RECORD",
+      "KOI AUR"
+     ],
+     "say": "अश्विन का सबसे बड़ा कारनामा कौन सा? कमेंट में बताओ.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "kohli254",
+   "topic": "Kohli 254* Pune 2019",
+   "date": "2019-10-11",
+   "format": "TEST",
+   "players": [
+    "Virat Kohli"
+   ],
+   "keywords": [
+    "South Africa",
+    "Kohli",
+    "Pune"
+   ],
+   "title": "254* Kohli ka sabse bada Test score, 7 double century ka record",
+   "summary": "11 Oct 2019, Pune. Virat Kohli ne South Africa ke khilaaf 336 gend mein naabad 254 banaye, unka sabse bada Test score aur 7th double century (Indian record). India 601/5 dec, jeet innings aur 137 run se.",
+   "sources": [
+    "https://www.bbc.com/sport/cricket/50012360",
+    "https://www.icc-cricket.com/news/kohli-showcases-brilliance-before-seamers-dent-south-africa-further"
+   ],
+   "verify": {
+    "both": [
+     "254",
+     "601"
+    ]
+   },
+   "tags": [
+    "Virat Kohli",
+    "Kohli 254",
+    "India vs South Africa 2019",
+    "Kohli double century",
+    "विराट कोहली"
+   ],
+   "hashtags": [
+    "#ViratKohli",
+    "#TestCricket"
+   ],
+   "badge": "TEST RECORD",
+   "thumb": {
+    "top": "VIRAT KOHLI",
+    "big": "254*",
+    "bottom": "7VA DOUBLE"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SABSE BADA TEST SCORE",
+     "big": "254*",
+     "sub": "KOHLI • PUNE 2019",
+     "say": "विराट कोहली का सबसे बड़ा टेस्ट स्कोर. नाबाद 254.",
+     "cap": "*254* run",
+     "caption": "hook"
+    },
+    {
+     "type": "text",
+     "head": "OCT 2019",
+     "body": [
+      "PUNE",
+      "INDIA vs SOUTH AFRICA"
+     ],
+     "say": "अक्टूबर 2019, पुणे. सामने साउथ अफ्रीका."
+    },
+    {
+     "type": "stat",
+     "kicker": "KOHLI",
+     "big": "254*",
+     "unit": "RUN",
+     "sub": "336 gend • 33 chauke • 2 chhakke",
+     "say": "कोहली ने 336 गेंदों में नाबाद 254 बनाए. 33 चौके.",
+     "cap": "*336* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "DOUBLE CENTURY",
+     "big": "7",
+     "unit": "",
+     "sub": "kisi bhi Indian se zyada",
+     "say": "ये कोहली का सातवां टेस्ट दोहरा शतक था, किसी भी भारतीय से ज़्यादा.",
+     "cap": "*7* double",
+     "caption": "stat"
+    },
+    {
+     "type": "rows",
+     "title": "MATCH",
+     "rows": [
+      [
+       "India",
+       "601/5d"
+      ],
+      [
+       "South Africa",
+       "275 & 189"
+      ]
+     ],
+     "hl": 0,
+     "say": "भारत ने 601 पर पारी घोषित की, और मैच पारी और 137 रन से जीता."
+    },
+    {
+     "type": "cta",
+     "question": "8VA DOUBLE?",
+     "options": [
+      "AAYEGA",
+      "NAHI"
+     ],
+     "say": "तुम्हें कोहली की कौन सी टेस्ट पारी सबसे अच्छी लगी? कमेंट करो.",
      "cap": "*Comment* karo",
      "caption": "punchline"
     }

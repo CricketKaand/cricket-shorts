@@ -1,0 +1,29 @@
+name: autopilot-voiceprobe
+# One-off: compare the owner's reference Short audio with edge-tts hi-IN-MadhurNeural settings
+# (pitch / spectral stats). Nothing is uploaded; artifact keeps 1 day.
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          sudo apt-get update -qq >/dev/null && sudo apt-get install -y -qq ffmpeg >/dev/null
+          pip install -q yt-dlp edge-tts numpy
+          mkdir -p /tmp/vp && cd /tmp/vp
+          yt-dlp -q -x --audio-format wav -o "ref.%(ext)s" "https://youtube.com/shorts/t_56cRKrM8Y" || echo "REF DOWNLOAD FAILED"
+          T="वनडे इतिहास का सबसे बड़ा स्कोर, 264 रन. और ये एक भारतीय के नाम है. रोहित ने 173 गेंदों में 264 रन ठोक दिए."
+          for v in "hi-IN-MadhurNeural|+0%|+0Hz" "hi-IN-MadhurNeural|+12%|+2Hz" "hi-IN-MadhurNeural|+15%|+5Hz" "hi-IN-MadhurNeural|+10%|-3Hz"; do
+            IFS='|' read n r p <<< "$v"; f="tts_${r}_${p}.mp3"; edge-tts --voice "$n" --rate="$r" --pitch="$p" --text "$T" --write-media "$f"; done
+          edge-tts --list-voices | grep -i "hi-IN\|en-IN" || true
+          python $GITHUB_WORKSPACE/autopilot/voiceprobe.py /tmp/vp/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voiceprobe
+          path: /tmp/vp/
+          retention-days: 1

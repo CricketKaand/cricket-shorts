@@ -18,8 +18,9 @@ def send(text):
     except Exception as e:
         log("telegram failed:", type(e).__name__); return False
 
-def uploaded(title, video_id):
-    return send(f"✅ {title}\nhttps://youtube.com/shorts/{video_id}")
+def uploaded(title, video_id, long=False, when=None):
+    url = f"https://youtu.be/{video_id}" if long else f"https://youtube.com/shorts/{video_id}"
+    return send(f"✅ {'LONG ' if long else ''}{title} {url}" + (f" (publish {when})" if when else ""))
 
 def alert(key, text, once=True):
     """Failure alert. With once=True the same key alerts only once (state/alerts.json)."""

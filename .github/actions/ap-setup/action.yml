@@ -1,5 +1,5 @@
 name: ap-setup
-description: Render stack for the Cricket Kaand autopilot (ffmpeg, fonts, torch-cpu, Kokoro, rembg) with caches
+description: Render stack for the Cricket Kaand autopilot (ffmpeg, fonts, edge-tts; Kokoro only installed on fallback) with caches
 runs:
   using: composite
   steps:
@@ -10,8 +10,8 @@ runs:
           ~/.cache/pip
           ~/.cache/huggingface
           ~/.u2net
-        key: ap-v1-${{ runner.os }}-${{ hashFiles('autopilot/requirements.txt') }}
-        restore-keys: ap-v1-${{ runner.os }}-
+        key: ap-v2-${{ runner.os }}-${{ hashFiles('autopilot/requirements.txt') }}
+        restore-keys: ap-v2-${{ runner.os }}-
     - name: System packages
       shell: bash
       run: |
@@ -21,6 +21,5 @@ runs:
     - name: Python packages
       shell: bash
       run: |
-        pip install -q torch --index-url https://download.pytorch.org/whl/cpu
         pip install -q -r autopilot/requirements.txt
-        python -c "import kokoro, soundfile, numpy, scipy, PIL; print('render stack ok')"
+        python -c "import edge_tts, soundfile, numpy, scipy, PIL; print('render stack ok')"
