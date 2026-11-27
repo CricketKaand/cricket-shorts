@@ -88,5 +88,36 @@
    "https://en.wikipedia.org/wiki/Shubman_Gill",
    "https://www.bbc.com/sport/cricket/articles/cew04pz7kdro"
   ]
+ },
+ {
+  "video_id": "IX9b9k85ggE",
+  "id": "recap-161296-d1",
+  "slot": "recap",
+  "title": "Day 1 stumps: NZ 246/5 | NZ vs India 2nd Test",
+  "uploaded_at": "2026-11-27T11:28+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "HTTP 403 The authenticated user doesn't have permissions to upload and set custom video thumbnails.",
+  "duration": 27.2,
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "anton_mont",
+   "background": "halftone_dots",
+   "transition": "flash_cut",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "split_screen",
+  "photos": [
+   "https://www.bcci.tv/cms/photos/galleries/master/6zwPPLeLzZe7Z15pVjqCwU/36ec29c1a29e961750be6650.webp",
+   "https://www.bcci.tv/cms/photos/galleries/master/6zwPPLeLzZe7Z15pVjqCwU/455b2a2f6725c580b6999e2b.webp",
+   "https://www.bcci.tv/cms/photos/galleries/master/6zwPPLeLzZe7Z15pVjqCwU/b3a5e76fb1f5d32e1fd00dcb.webp"
+  ],
+  "sources": [
+   "https://www.cricbuzz.com/live-cricket-scorecard/161296",
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRkFSRFZYenViSTJYb0FWUnFqS0hoeWhIeVRfWXhPX0pWYk5uU2Q4RWhRX01vcHl0bHMtYVhyTGR0b1g2LUdfc2Y0bUdldUY1RHE4Nk9sNmFaMDJRWmZoWm1SdXRObkhjQkZ1UkJrUEttYmR2VE8yLTcyclpXVTBqMkpQSEh4SXpjRDBBXzVwdFdsMmdLXzdqa1NrQzY4VjBZUkJKVDh5ZF9wWDhtNFJDZHNROWRoTkRSSWlRMUgwS0tjNzlYQlFwUEFjUVhnaGhvSG1zYWdvWV8weVAtNHl0MtIB5wFBVV95cUxOOEw2a0tqYWZobDczM3pScm9TV1hkR05DbkROVDdfSmV6dzVOS3JHUi1Dd0JKU3luMENSUTRCVWg3T25YdG1DVXZGcXZHRjl5WUJKeURVVkE5ZVh6YjkyUnVWOG1hWG5xVWk2ZzRuQWx0TUxScmt3VmF1bnN1bzBvWkpEdjJFbU5ZS1pzSlItb2N4d1dnS09PQVlrYTRFeTdIdzc0LUExMThBaXE5UTRTZWlwVDUwTU1yWVp1Q3poSVYxZzdHZWl3WHVWQktwMHB4bHU0eGFTVHlINW96aTROTmJnUkVwcVU?oc=5"
+  ]
  }
 ]
