@@ -7,5 +7,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "long-odi-big-scores-2026-11-27",
+  "look": {
+   "palette": "dusk",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]
