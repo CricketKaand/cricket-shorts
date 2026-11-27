@@ -8,7 +8,8 @@ channel check karta hai, CrikYug par kabhi upload nahi hoga. Content: sirf India
 | Workflow | Time (IST) | Kaam |
 |---|---|---|
 | `autopilot-morning` | 08:00 roz | Agle 7 din ka 10:00 IST slot bharta hai: classic record Short, **private + publishAt 10:00 IST**. Har run me max 3 naye, steady state 1/din. 09:55 wala run sirf tab kaam karta hai jab publishAt fail hua ho (direct mode). |
-| `autopilot-facts` | 17:00 roz | Ek classic record Short turant public. Pehle koi chhoota hua match recap ho to wo. |
+| `autopilot-facts` | 13:00, 17:00, 21:00 roz | Har run ek classic record Short turant public. Pehle koi chhoota hua match recap ho to wo. India match din par 21:00 wala slot recap ke liye chhoda jata hai. |
+| `autopilot-long` | 07:45 + 18:45 roz | Long 16:9 video (4-8 min, Top N countdown, `data/long_topics.json` + auto lists), private + publishAt **08:30 / 19:30 IST**. Chapters + sources description me. |
 | `autopilot-nomiss` | 20:00 roz | Agar aaj (IST) ek bhi video public nahi hua, to ek fact Short. Chhoota recap bhi pakadta hai. |
 | `autopilot-match` | match windows (generated) | India match khatam → result recap. Test me har din stumps recap (day 1-4). ODI/T20I end window har 10 min, Test day 3-5 har 30 min, day 1-2 stumps par. |
 | `autopilot-guard` | 08:30 roz | Copyright guard: humare uploads me rejected / region-blocked / removed mile to autoupload OFF + photos Commons-only + Telegram alert. |
@@ -18,11 +19,11 @@ ya `GH_PAT` secret do). Fixtures 08:00/17:00/20:00 runs me Cricbuzz se apne aap 
 liye gen_cron dobara chalana hoga, warna recap 17:00/20:00/08:00 catch-up me aayega (36 h tak).
 
 ## Safety rules (code me)
-- Max 5 uploads/din (channel + apna log, IST). Morning job 17:00 slot aur match din par 1 recap ke liye jagah chhodta hai.
+- Max 6 uploads/din (YouTube quota 10,000 / ~1,600 per upload): 4 Shorts (recap bhi Short gina jata hai) + 2 long. Morning job 13/17/21 slots ke liye jagah chhodta hai.
 - Har video me 2+ source URL. Facts `data/facts.json` me (har number dono pages par check kiya), recap = Cricbuzz scorecard + Google News/Cricinfo headline jo same result bole. Doosra source na mile to upload nahi.
 - Koi match footage, broadcast clip, screenshot, agency photo (Getty/AFP/PTI/Reuters), AI image ya cloned voice nahi.
-- Photos: BCCI official gallery → player ka apna verified Instagram/X post (credit line nahi) → Wikimedia Commons (credit line). 2-3 photos, hamesha cut-out/grade/motion ke saath. Guard trip hone par sirf Commons.
-- Voice: Kokoro-82M `hm_omega` (Apache-2.0). Kisi real insaan ki voice clone nahi.
+- **Photos OFF (owner 27 Nov)**: `PHOTOS_SOURCE = "none"` in config.py. Style = `autopilot/gfx.py`: dark warm gradient, bold headline, animated stat bars, boxed big stat, CRICKET KAAND footer, progress bar; palette/font/bar-style har video badalta hai. Purana photo code rakha hai (`bcci`/`commons` set karke chalu).
+- Voice: Microsoft edge-tts `hi-IN-MadhurNeural` (+12% rate, +2Hz) default; fail ho to Kokoro `hm_omega` fallback (runtime install). Kisi real insaan ki voice clone nahi. `autopilot-voiceprobe` workflow reference Short se compare karta hai.
 - Telegram: har upload/schedule ka ek message + sirf failures.
 
 ## Band kaise karein (turn OFF)

@@ -300,7 +300,7 @@ class GfxRenderer:
             if typ in ("stat", "hook", "rank"):
                 ev.append(("impact", t0 + 0.12))
             if typ in ("rows", "bars", "versus"):
-                ev += [("pop", t0 + 0.25 + i * 0.22) for i in range(len(sc.get("rows") or sc.get("bars") or [1, 2])[:6])]
+                ev += [("pop", t0 + 0.25 + i * 0.22) for i in range(min(6, len(sc.get("rows") or sc.get("bars") or [1, 2])))]
             if typ == "stat":
                 ev.append(("ding", t0 + 1.2))
         return [(n, round(max(0.0, t - 0.03), 3)) for n, t in ev if t < self.total - 0.3]

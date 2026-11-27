@@ -77,7 +77,7 @@ def fit_duration(spec, ideal=39.0):
             spec["gaps"] = [round(C.LINE_GAP + extra, 2)] * (n - 1) + [C.LINE_GAP]
             t2 = t + extra * (n - 1)
             if t2 < ideal - 2:                                             # rest from a calmer voice
-                spec["voice_speed"] = round(max(0.9, sp * t2 / (ideal - 1)), 3)
+                spec["voice_speed"] = round(max(C.VOICE_SPEED * 0.97, sp * t2 / (ideal - 1)), 3)   # keep edge-tts energetic
         log("duration probe", round(t, 1), "s -> speed", spec.get("voice_speed", sp), "gaps", spec.get("gaps"))
     except Exception as e:
         log("duration probe skipped", type(e).__name__, e)

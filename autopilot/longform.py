@@ -12,7 +12,7 @@ from .util import log, jload, jsave
 TOPICS = os.path.join(C.ROOT, "data", "long_topics.json")
 USED = os.path.join(C.STATE_DIR, "long_used.json")
 REPEAT_DAYS = 21
-MIN_ITEMS, MAX_ITEMS = 7, 8          # 7-8 items -> ~4.5-6 min
+MIN_ITEMS, MAX_ITEMS = 7, 10         # 8 items ~4 min of voice; pauses stretch it to >= 4:15
 FMT_HI = {"ODI": "वनडे", "TEST": "टेस्ट", "T20": "टी20"}
 FMT_EN = {"ODI": "ODI", "TEST": "TEST", "T20": "T20I"}
 
@@ -122,6 +122,10 @@ def build(spec, outdir=None):
     gaps = [s.get("gap", 0.45) for s in spec["scenes"]]
     wavs = audio.tts(lines, os.path.join(outdir, "tts"))
     timing = audio.build_timeline(wavs, gaps=gaps)
+    if timing["total"] < 258:                       # stretch pauses (max +0.8 s each) to clear the 4-min floor
+        extra = min(0.8, (258 - timing["total"]) / len(gaps))
+        gaps = [g + extra for g in gaps]
+        timing = audio.build_timeline(wavs, gaps=gaps)
     log("long duration", round(timing["total"], 1), "s", "voice", audio.LAST_ENGINE)
     style = pick_style(spec["id"], today=C.now_ist().date().isoformat(), path=C.STYLE_HISTORY, record=True)
     look = gfx.pick_look(spec["id"])
