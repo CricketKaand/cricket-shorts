@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T08:58+05:30",
+ "updated": "2026-11-27T22:04+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -98,7 +98,7 @@
    "venue": "Seddon Park",
    "city": "Hamilton",
    "state": "Complete",
-   "status": "Match abandoned due to rain (with toss)"
+   "status": "Abandoned"
   },
   {
    "id": 161271,
@@ -153,8 +153,8 @@
    "team2": "India",
    "venue": "Hagley Oval",
    "city": "Christchurch",
-   "state": "In Progress",
-   "status": "Day 1: 3rd Session"
+   "state": "Stumps",
+   "status": "Day 1: Stumps"
   },
   {
    "id": 151613,
