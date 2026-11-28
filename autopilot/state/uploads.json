@@ -282,5 +282,47 @@
    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2022%E2%80%9323",
    "https://www.bbc.co.uk/sport/cricket/64282780"
   ]
+ },
+ {
+  "video_id": "0tdpPVZHj5o",
+  "id": "long-world-cup-kaand-2026-11-28",
+  "slot": "long-pm",
+  "title": "World Cup mein India ke 10 sabse bade kaand | Top 10",
+  "uploaded_at": "2026-11-28T19:45+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 268.1,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "music": "fm_db_ab_eb_120",
+   "palette": "saffron",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_ICC_Champions_Trophy_final",
+   "https://www.icc-cricket.com/tournaments/champions-trophy-2025/news/live-india-and-new-zealand-on-crossroads-in-the-champions-trophy-final",
+   "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_final",
+   "https://www.bbc.com/sport/cricket/articles/cye0g5l2d5xo",
+   "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_knockout_stage",
+   "https://www.bbc.com/sport/cricket/67431009",
+   "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final",
+   "https://www.hindustantimes.com/cricket/yuvraj-player-of-the-tournament-dhoni-man-of-the-match-of-wc-final/story-8ll0UfgXUaIUtVeIrJMOIM.html",
+   "https://en.wikipedia.org/wiki/Kapil_Dev",
+   "https://www.thehindu.com/sport/cricket/kapils-masterpiece-a-tipping-point-in-indias-sporting-history/article28089383.ece",
+   "https://www.bbc.com/sport/cricket/48894355",
+   "https://www.icc-cricket.com/tournaments/cricketworldcup/news/cwc19-team-of-the-tournament",
+   "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
+   "https://www.icc-cricket.com/news/1983-crickets-greatest-underdog-story-scripted-by-kapils-devils",
+   "https://en.wikipedia.org/wiki/2007_ICC_World_Twenty20_final",
+   "http://news.bbc.co.uk/sport2/hi/cricket/7009035.stm",
+   "https://en.wikipedia.org/wiki/Chetan_Sharma",
+   "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick",
+   "https://www.icc-cricket.com/tournaments/cricketworldcup/news/india-reach-cricket-world-cup-final-as-kohli-shami-and-iyer-star"
+  ]
  }
 ]

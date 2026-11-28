@@ -61,5 +61,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "long-world-cup-kaand-2026-11-28",
+  "look": {
+   "palette": "saffron",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]
