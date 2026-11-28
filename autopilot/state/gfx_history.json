@@ -70,5 +70,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "jaiswal712",
+  "look": {
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]
