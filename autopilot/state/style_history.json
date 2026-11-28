@@ -152,5 +152,19 @@
    "layout": "centered_big",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-11-28",
+  "video": "ct2025",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "righteous_bebas",
+   "background": "pitch_stripes",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
  }
 ]

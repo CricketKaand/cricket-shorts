@@ -52,5 +52,14 @@
    "bars": "sharp",
    "align": "c"
   }
+ },
+ {
+  "video": "ct2025",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]
