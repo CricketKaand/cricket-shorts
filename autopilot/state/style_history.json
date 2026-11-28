@@ -138,5 +138,19 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-11-28",
+  "video": "recap-161296-d2",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "staatliches_pop",
+   "background": "grid_scan",
+   "transition": "rgb_glitch",
+   "caption": "underline_sweep",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

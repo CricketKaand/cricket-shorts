@@ -34,5 +34,14 @@
    "bars": "sharp",
    "align": "c"
   }
+ },
+ {
+  "video": "recap-161296-d2",
+  "look": {
+   "palette": "saffron",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

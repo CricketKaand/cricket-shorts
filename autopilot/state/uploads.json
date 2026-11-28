@@ -226,5 +226,33 @@
    "https://en.wikipedia.org/wiki/Bangladeshi_cricket_team_in_India_in_2024",
    "https://www.cricbuzz.com/cricket-news/131989/samsons-maiden-t20i-ton-powers-indias-series-sweeping-win"
   ]
+ },
+ {
+  "video_id": "pwqS4BQV3Sk",
+  "id": "recap-161296-d2",
+  "slot": "recap",
+  "title": "Day 2 stumps: India 116/6 | NZ vs India 2nd Test",
+  "uploaded_at": "2026-11-28T11:26+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 32.4,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "staatliches_pop",
+   "background": "grid_scan",
+   "transition": "rgb_glitch",
+   "caption": "underline_sweep",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:saffron/Anton-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "https://www.cricbuzz.com/live-cricket-scorecard/161296",
+   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGc1RG1JNnl5WnozajIteUE3R3M1ZUl3eTRWTkc3bDBtNTloUTdZRXZMYjRaeWdyaXlNQlNXOHllRi1Benp2WGhuancxOU54aE15cVFfVDhIendLNGFrQTI1SnlnSjRiaFRUajc2ZndnVnltYUN2MW1RSy1wMU1SY1dXTTlMTDhqaWFkMWwtX3B5TWVSWmVqdjcwYnVRRTVFZjRjeURYdFdFek02NHRGSGI0WmpLdEMzWDJCeHJJZw?oc=5"
+  ]
  }
 ]
