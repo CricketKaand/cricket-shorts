@@ -124,5 +124,19 @@
    "layout": "centered_big",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-11-28",
+  "video": "ind297",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "anton_mont",
+   "background": "diagonal_bands",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  }
  }
 ]

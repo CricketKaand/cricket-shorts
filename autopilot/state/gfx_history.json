@@ -25,5 +25,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "ind297",
+  "look": {
+   "palette": "maroon",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "c"
+  }
  }
 ]

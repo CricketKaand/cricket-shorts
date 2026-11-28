@@ -198,5 +198,33 @@
    "https://en.wikipedia.org/wiki/Chetan_Sharma",
    "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick"
   ]
+ },
+ {
+  "video_id": "xedYBGCOJGk",
+  "id": "ind297",
+  "slot": "morning",
+  "title": "20 over mein 297: India ka T20I score aur Samson ke 111",
+  "uploaded_at": "2026-11-28T08:52+05:30",
+  "publish_at": "2026-11-30T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 27.7,
+  "voice": "kokoro:hm_omega",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "anton_mont",
+   "background": "diagonal_bands",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:maroon/BebasNeue-Regular.ttf/sharp/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Bangladeshi_cricket_team_in_India_in_2024",
+   "https://www.cricbuzz.com/cricket-news/131989/samsons-maiden-t20i-ton-powers-indias-series-sweeping-win"
+  ]
  }
 ]
