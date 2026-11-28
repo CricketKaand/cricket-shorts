@@ -16,5 +16,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "long-bowling-kaand-2026-11-28",
+  "look": {
+   "palette": "copper",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]

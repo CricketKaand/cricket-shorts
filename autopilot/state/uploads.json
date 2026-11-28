@@ -157,5 +157,46 @@
    "https://en.wikipedia.org/wiki/MS_Dhoni",
    "https://sportstar.thehindu.com/magazine/i-have-not-forgotten-my-roots/article29646705.ece"
   ]
+ },
+ {
+  "video_id": "EUXGZdXP5ZI",
+  "id": "long-bowling-kaand-2026-11-28",
+  "slot": "long-am",
+  "title": "India ke 9 sabse khatarnak bowling kaand | Top 9",
+  "uploaded_at": "2026-11-28T08:33+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 257.4,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "music": "dm_bb_f_c_92",
+   "palette": "copper",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "http://news.bbc.co.uk/1/hi/sport/cricket/274227.stm",
+   "https://www.icc-cricket.com/news/laker-kumble-patel-how-the-trio-claimed-all-ten",
+   "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_knockout_stage",
+   "https://www.icc-cricket.com/tournaments/cricketworldcup/news/india-reach-cricket-world-cup-final-as-kohli-shami-and-iyer-star",
+   "https://www.icc-cricket.com/news/ashwin-spins-india-to-commanding-win",
+   "https://www.espncricinfo.com/story/ashwin-quickest-bowler-to-300-wickets-in-test-history-1127239",
+   "https://en.wikipedia.org/wiki/Kapil_Dev",
+   "https://www.rediff.com/sports/2000/mar/27walsh.htm",
+   "https://www.thehindu.com/sport/cricket/bumrah-bags-hat-trick-for-india-against-west-indies/article61990705.ece",
+   "https://www.icc-cricket.com/news/bumrahs-hat-trick-puts-west-indies-on-the-ropes-after-viharis-maiden-ton",
+   "https://en.wikipedia.org/wiki/2023_Asia_Cup_final",
+   "https://www.bbc.com/sport/cricket/66837123",
+   "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+   "http://news.bbc.co.uk/sport2/hi/in_depth/2001/india_v_australia/1214424.stm",
+   "https://en.wikipedia.org/wiki/Irfan_Pathan",
+   "https://www.rediff.com/cricket/interview/how-i-took-that-special-hat-trick-against-pakistan/20200623.htm",
+   "https://en.wikipedia.org/wiki/Chetan_Sharma",
+   "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick"
+  ]
  }
 ]
