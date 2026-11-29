@@ -88,5 +88,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "recap-161296-d3",
+  "look": {
+   "palette": "saffron",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]

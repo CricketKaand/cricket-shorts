@@ -208,5 +208,19 @@
    "layout": "card_stack",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-11-29",
+  "video": "recap-161296-d3",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bebas_poppins",
+   "background": "halftone_dots",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

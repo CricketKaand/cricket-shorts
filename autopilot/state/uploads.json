@@ -391,5 +391,33 @@
    "https://en.wikipedia.org/wiki/2025_ICC_Champions_Trophy_final",
    "https://www.icc-cricket.com/tournaments/champions-trophy-2025/news/live-india-and-new-zealand-on-crossroads-in-the-champions-trophy-final"
   ]
+ },
+ {
+  "video_id": "THTMuvHyUAk",
+  "id": "recap-161296-d3",
+  "slot": "recap",
+  "title": "Day 3 stumps: NZ 133/3 | NZ vs India 2nd Test",
+  "uploaded_at": "2026-11-29T11:17+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 33.9,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bebas_poppins",
+   "background": "halftone_dots",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  },
+  "photo_fx": "gfx:saffron/Staatliches-Regular.ttf/segment/c",
+  "photos": [],
+  "sources": [
+   "https://www.cricbuzz.com/live-cricket-scorecard/161296",
+   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2IybGxqUzlMcHo4MUFLeUdtSG1GMGM2VTdpUEZOX1lsWkFGdjBFMzZrWkFQMzNwb3ZYMkZHQm9wWk5HQ21EbDV5WUtRakwxS21id1phNTRRSndVeEFST1RoejZyOWZ4NVJ2Q2MtYTk3Z0Y2S0dDeGI4U0tkOEFaQjQwWjhNaC1YV0xuVnMxTklEMkN0RXpfQ2FvNU45NWlzTmh1MFozMjQ?oc=5"
+  ]
  }
 ]
