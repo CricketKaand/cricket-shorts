@@ -236,5 +236,19 @@
    "layout": "centered_big",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-11-29",
+  "video": "long-rohit-kohli-2026-11-29",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bebas_poppins",
+   "background": "bokeh_drift",
+   "transition": "zoom_punch",
+   "caption": "pop_bounce",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]
