@@ -324,5 +324,44 @@
    "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick",
    "https://www.icc-cricket.com/tournaments/cricketworldcup/news/india-reach-cricket-world-cup-final-as-kohli-shami-and-iyer-star"
   ]
+ },
+ {
+  "video_id": "J_E443fBfwk",
+  "id": "long-away-kaand-2026-11-29",
+  "slot": "long-am",
+  "title": "Videsh mein India ke 8 sabse yaadgaar kaand | Top 8",
+  "uploaded_at": "2026-11-29T08:29+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 257.2,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "music": "fm_db_ab_eb_120",
+   "palette": "maroon",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Rishabh_Pant",
+   "https://www.bbc.com/sport/cricket/55716268",
+   "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
+   "https://www.icc-cricket.com/news/1983-crickets-greatest-underdog-story-scripted-by-kapils-devils",
+   "https://en.wikipedia.org/wiki/Shubman_Gill",
+   "https://www.bbc.com/sport/cricket/articles/cew04pz7kdro",
+   "https://en.wikipedia.org/wiki/Cheteshwar_Pujara",
+   "https://www.thehindu.com/sport/cricket/cheteshwar-pujara-announces-retirement-from-all-forms-of-cricket/article69970995.ece",
+   "https://en.wikipedia.org/wiki/2007_ICC_World_Twenty20_final",
+   "http://news.bbc.co.uk/sport2/hi/cricket/7009035.stm",
+   "https://www.thehindu.com/sport/cricket/bumrah-bags-hat-trick-for-india-against-west-indies/article61990705.ece",
+   "https://www.icc-cricket.com/news/bumrahs-hat-trick-puts-west-indies-on-the-ropes-after-viharis-maiden-ton",
+   "https://www.bbc.com/sport/cricket/17423138",
+   "https://www.espncricinfo.com/series/asia-cup-2011-12-524504/india-vs-pakistan-5th-match-535798/match-report",
+   "https://en.wikipedia.org/wiki/Sourav_Ganguly",
+   "http://news.bbc.co.uk/1/hi/sport/1999_cricket_world_cup/general_news/353834.stm"
+  ]
  }
 ]

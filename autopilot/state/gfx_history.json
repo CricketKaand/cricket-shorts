@@ -79,5 +79,14 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "long-away-kaand-2026-11-29",
+  "look": {
+   "palette": "maroon",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]
