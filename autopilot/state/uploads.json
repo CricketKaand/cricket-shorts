@@ -419,5 +419,33 @@
    "https://www.cricbuzz.com/live-cricket-scorecard/161296",
    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2IybGxqUzlMcHo4MUFLeUdtSG1GMGM2VTdpUEZOX1lsWkFGdjBFMzZrWkFQMzNwb3ZYMkZHQm9wWk5HQ21EbDV5WUtRakwxS21id1phNTRRSndVeEFST1RoejZyOWZ4NVJ2Q2MtYTk3Z0Y2S0dDeGI4U0tkOEFaQjQwWjhNaC1YV0xuVnMxTklEMkN0RXpfQ2FvNU45NWlzTmh1MFozMjQ?oc=5"
   ]
+ },
+ {
+  "video_id": "DYAM3Imki_c",
+  "id": "bumrahhat",
+  "slot": "facts13",
+  "title": "3 gend, 3 wicket: Bumrah bane Test hat-trick lene wale…",
+  "uploaded_at": "2026-11-29T13:59+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 32.5,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "bungee_mont",
+   "background": "pitch_stripes",
+   "transition": "flash_cut",
+   "caption": "neon_glow",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "https://www.thehindu.com/sport/cricket/bumrah-bags-hat-trick-for-india-against-west-indies/article61990705.ece",
+   "https://www.icc-cricket.com/news/bumrahs-hat-trick-puts-west-indies-on-the-ropes-after-viharis-maiden-ton"
+  ]
  }
 ]

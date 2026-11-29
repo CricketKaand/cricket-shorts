@@ -97,5 +97,14 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "bumrahhat",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

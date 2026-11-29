@@ -222,5 +222,19 @@
    "layout": "split_left",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-11-29",
+  "video": "bumrahhat",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "bungee_mont",
+   "background": "pitch_stripes",
+   "transition": "flash_cut",
+   "caption": "neon_glow",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
