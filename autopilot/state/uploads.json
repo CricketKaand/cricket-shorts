@@ -363,5 +363,33 @@
    "https://en.wikipedia.org/wiki/Sourav_Ganguly",
    "http://news.bbc.co.uk/1/hi/sport/1999_cricket_world_cup/general_news/353834.stm"
   ]
+ },
+ {
+  "video_id": "-wjPVjw6l_E",
+  "id": "ct2025",
+  "slot": "morning",
+  "title": "Rohit ke 76, NZ ko 4 wicket se haraya: Champions Trophy",
+  "uploaded_at": "2026-11-29T08:47+05:30",
+  "publish_at": "2026-12-01T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 28.0,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "righteous_bebas",
+   "background": "pitch_stripes",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2025_ICC_Champions_Trophy_final",
+   "https://www.icc-cricket.com/tournaments/champions-trophy-2025/news/live-india-and-new-zealand-on-crossroads-in-the-champions-trophy-final"
+  ]
  }
 ]
