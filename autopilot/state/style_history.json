@@ -278,5 +278,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-11-30",
+  "video": "gill208",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "righteous_bebas",
+   "background": "halftone_dots",
+   "transition": "whip_pan",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  }
  }
 ]

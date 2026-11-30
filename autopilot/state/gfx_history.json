@@ -133,5 +133,14 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "gill208",
+  "look": {
+   "palette": "copper",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]
