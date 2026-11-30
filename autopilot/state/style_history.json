@@ -306,5 +306,19 @@
    "layout": "split_left",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-11-30",
+  "video": "wc1983",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bebas_poppins",
+   "background": "bokeh_drift",
+   "transition": "whip_pan",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

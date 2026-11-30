@@ -151,5 +151,14 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "wc1983",
+  "look": {
+   "palette": "dusk",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]
