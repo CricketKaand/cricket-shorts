@@ -115,5 +115,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "long-rohit-kohli-2026-11-30",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]

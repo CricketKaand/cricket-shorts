@@ -250,5 +250,19 @@
    "layout": "split_left",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-11-30",
+  "video": "long-rohit-kohli-2026-11-30",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "righteous_bebas",
+   "background": "radial_streaks",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
