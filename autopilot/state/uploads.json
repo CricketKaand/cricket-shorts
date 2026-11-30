@@ -447,5 +447,33 @@
    "https://www.thehindu.com/sport/cricket/bumrah-bags-hat-trick-for-india-against-west-indies/article61990705.ece",
    "https://www.icc-cricket.com/news/bumrahs-hat-trick-puts-west-indies-on-the-ropes-after-viharis-maiden-ton"
   ]
+ },
+ {
+  "video_id": "deAN1A9pNhk",
+  "id": "jaiswal712",
+  "slot": "morning",
+  "title": "712 run, 2 double century: Jaiswal ki England ke khilaaf…",
+  "uploaded_at": "2026-11-30T09:01+05:30",
+  "publish_at": "2026-12-02T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 35.0,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "bebas_poppins",
+   "background": "radial_streaks",
+   "transition": "slide_wipe",
+   "caption": "neon_glow",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:ember/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://www.icc-cricket.com/tournaments/world-test-championship/news/milestones-for-anderson-aswhin-jaiswal-rewrites-history-books-key-stats-from-the-india-england-series",
+   "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-breaks-virat-kohli-record-test-series-700-runs-sunil-gavaskar-ind-vs-eng-9201294/"
+  ]
  }
 ]
