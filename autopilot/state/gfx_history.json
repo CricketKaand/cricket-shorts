@@ -142,5 +142,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "rohit5wc",
+  "look": {
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]
