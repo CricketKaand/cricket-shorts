@@ -475,5 +475,33 @@
    "https://www.icc-cricket.com/tournaments/world-test-championship/news/milestones-for-anderson-aswhin-jaiswal-rewrites-history-books-key-stats-from-the-india-england-series",
    "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-breaks-virat-kohli-record-test-series-700-runs-sunil-gavaskar-ind-vs-eng-9201294/"
   ]
+ },
+ {
+  "video_id": "hvwYAG-AHh4",
+  "id": "recap-161296-d4",
+  "slot": "recap",
+  "title": "Day 4 stumps: India 115/1 | NZ vs India 2nd Test",
+  "uploaded_at": "2026-11-30T12:17+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 32.1,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "luckiest_mont",
+   "background": "grid_scan",
+   "transition": "zoom_punch",
+   "caption": "pop_bounce",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:dusk/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://www.cricbuzz.com/live-cricket-scorecard/161296",
+   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOelpvdmNyUkNlM0ZqUnJzSDdHeWwtWEQxUTVib1pSRnNuM3FXU2w1U3IxSkMzNVVkSjUtdmhpMXQ0UTNSWEVrRFlrb2hqLXNEWFRZbGxoaHdDYVppSnBfaVliZEpGNnBjcV8wUDhSUzJzOWVFaHF0dVIzN040SnNuWnZJRXRwUzZsS3gzWUtVUWJCazFVbDRYWXV6VGRoUzJVbERpZnVrMk9WM3JzNk9WNHFienRNaGRwVnUwaTlvNTZ4cUpOLVFwV3pDNU1nRDR3cHBpMEFybHFNcjNGYTNqSdIB5wFBVV95cUxPRGMwR3BiQ0NrOWdlRnVZM2dzVEt1aXh1bThTYXFvbW5DQzFsYVJIYWNRQVhiZllIWUhyTTRsN3NkbmpKc2c0R1hULUpBanVOQm1Idkt5YVJ2RDJPdVpzLWJwek9jb3hSOWpTdktNUXZjTHNqV3Y0YnB3NXFzSm44YmE0eFVKWjBBbGplbTJQdVBCdXFWNmNZRjBKbnhORUM2QW1iLUtlRVpkWXAxWG0zdjNKSlRKWmhveWNVR0U2akdJMXhFYVpYbFJFNzlULXNMOWQxRlh0OUlDajVyT1VWbFdvWmtWcFk?oc=5"
+  ]
  }
 ]

@@ -124,5 +124,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "recap-161296-d4",
+  "look": {
+   "palette": "dusk",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]
