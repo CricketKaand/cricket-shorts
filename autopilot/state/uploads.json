@@ -587,5 +587,33 @@
    "https://www.bbc.com/sport/cricket/17423138",
    "https://www.espncricinfo.com/series/asia-cup-2011-12-524504/india-vs-pakistan-5th-match-535798/match-report"
   ]
+ },
+ {
+  "video_id": "mK9_001Fud8",
+  "id": "ashwin300",
+  "slot": "facts17",
+  "title": "Sirf 54 Test mein 300 wicket: Ashwin duniya mein sabse tez",
+  "uploaded_at": "2026-12-01T19:00+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 30.9,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "rgb_glitch",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:rust/Staatliches-Regular.ttf/segment/l",
+  "photos": [],
+  "sources": [
+   "https://www.icc-cricket.com/news/ashwin-spins-india-to-commanding-win",
+   "https://www.espncricinfo.com/story/ashwin-quickest-bowler-to-300-wickets-in-test-history-1127239"
+  ]
  }
 ]
