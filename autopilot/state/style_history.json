@@ -362,5 +362,19 @@
    "layout": "centered_big",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-01",
+  "video": "aus2019",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "bungee_mont",
+   "background": "radial_streaks",
+   "transition": "slide_wipe",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

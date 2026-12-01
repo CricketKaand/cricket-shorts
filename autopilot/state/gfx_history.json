@@ -187,5 +187,14 @@
    "bars": "sharp",
    "align": "c"
   }
+ },
+ {
+  "video": "aus2019",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

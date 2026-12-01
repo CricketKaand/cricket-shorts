@@ -93,5 +93,10 @@
   "date": "2026-12-01",
   "video": "kohli183",
   "photo_fx": "duotone_frame"
+ },
+ {
+  "date": "2026-12-01",
+  "video": "aus2019",
+  "photo_fx": "cutout_parallax"
  }
 ]

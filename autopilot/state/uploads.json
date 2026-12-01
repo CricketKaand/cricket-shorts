@@ -615,5 +615,33 @@
    "https://www.icc-cricket.com/news/ashwin-spins-india-to-commanding-win",
    "https://www.espncricinfo.com/story/ashwin-quickest-bowler-to-300-wickets-in-test-history-1127239"
   ]
+ },
+ {
+  "video_id": "GVwF86qv1RI",
+  "id": "aus2019",
+  "slot": "facts21",
+  "title": "Australia mein pehli Test series jeet: Pujara ke 521 run",
+  "uploaded_at": "2026-12-01T22:51+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 28.5,
+  "voice": "kokoro:hm_omega",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "bungee_mont",
+   "background": "radial_streaks",
+   "transition": "slide_wipe",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Cheteshwar_Pujara",
+   "https://www.thehindu.com/sport/cricket/cheteshwar-pujara-announces-retirement-from-all-forms-of-cricket/article69970995.ece"
+  ]
  }
 ]
