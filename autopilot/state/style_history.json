@@ -348,5 +348,19 @@
    "layout": "card_stack",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-01",
+  "video": "kohli183",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "righteous_bebas",
+   "background": "halftone_dots",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  }
  }
 ]

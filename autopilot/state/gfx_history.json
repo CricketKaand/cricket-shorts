@@ -178,5 +178,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "kohli183",
+  "look": {
+   "palette": "copper",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "c"
+  }
  }
 ]
