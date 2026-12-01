@@ -1,21 +1,7 @@
 {
- "updated": "2026-11-30T14:32+05:30",
+ "updated": "2026-12-01T10:00+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
-  {
-   "id": 175153,
-   "desc": "Group C",
-   "format": "T20",
-   "series": "Hong Kong Sixes 2026",
-   "start": 1793414100000,
-   "end": 1793426700000,
-   "team1": "India",
-   "team2": "United Arab Emirates",
-   "venue": "Mission Road Ground",
-   "city": "Mong Kok",
-   "state": "Complete",
-   "status": "United Arab Emirates won by 6 wkts"
-  },
   {
    "id": 175161,
    "desc": "Bowl, Semi Final 2",
@@ -153,8 +139,8 @@
    "team2": "India",
    "venue": "Hagley Oval",
    "city": "Christchurch",
-   "state": "Stumps",
-   "status": "Day 4: Stumps - India need 303 runs"
+   "state": "Complete",
+   "status": "Match drawn"
   },
   {
    "id": 151613,
