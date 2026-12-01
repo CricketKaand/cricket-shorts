@@ -531,5 +531,33 @@
    "https://en.wikipedia.org/wiki/Shubman_Gill",
    "https://timesofindia.indiatimes.com/sports/cricket/new-zealand-in-india/sublime-shubman-gill-hits-maiden-odi-double-century-becomes-youngest-to-attain-the-feat/articleshow/97092976.cms"
   ]
+ },
+ {
+  "video_id": "9PxC-_o38KE",
+  "id": "recap-161296-result",
+  "slot": "recap",
+  "title": "2nd Test draw! Jurel ke 88 run",
+  "uploaded_at": "2026-12-01T09:08+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 26.8,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:copper/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://www.cricbuzz.com/live-cricket-scorecard/161296",
+   "https://www.cricinfo.com/ci/content/story/1564867.html?ex_cid=OTC-RSS"
+  ]
  }
 ]

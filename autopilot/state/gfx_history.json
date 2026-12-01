@@ -160,5 +160,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "recap-161296-result",
+  "look": {
+   "palette": "copper",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]

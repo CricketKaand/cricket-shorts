@@ -320,5 +320,19 @@
    "layout": "card_stack",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-01",
+  "video": "recap-161296-result",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
