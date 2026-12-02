@@ -418,5 +418,19 @@
    "layout": "centered_big",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-02",
+  "video": "ganguly183",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "righteous_bebas",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "slide_mask",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]

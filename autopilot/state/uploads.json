@@ -727,5 +727,33 @@
    "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_knockout_stage",
    "https://www.bbc.com/sport/cricket/67431009"
   ]
+ },
+ {
+  "video_id": "E99PutUFI9A",
+  "id": "ganguly183",
+  "slot": "facts21",
+  "title": "Ganguly 183, Dravid 145: ODI ki pehli 300+ partnership",
+  "uploaded_at": "2026-12-02T22:59+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 28.1,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "righteous_bebas",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "slide_mask",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:ember/BebasNeue-Regular.ttf/sharp/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sourav_Ganguly",
+   "http://news.bbc.co.uk/1/hi/sport/1999_cricket_world_cup/general_news/353834.stm"
+  ]
  }
 ]

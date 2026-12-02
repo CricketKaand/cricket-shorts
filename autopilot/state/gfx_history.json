@@ -223,5 +223,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "ganguly183",
+  "look": {
+   "palette": "ember",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "c"
+  }
  }
 ]
