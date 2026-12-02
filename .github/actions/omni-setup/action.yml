@@ -1,7 +1,7 @@
 name: omni-setup
 description: >
   OmniVoice narrator voice (k2-fsa omnivoice==0.2.1, torch 2.8 CPU) in its own venv, with pip + model caches.
-  Decrypts voice/narrator_ref.wav.enc to $RUNNER_TEMP with the VOICE_KEY secret. Exports OMNI_PYTHON,
+  Decrypts the voice/narrators.json default narrator's .enc file to $RUNNER_TEMP with the VOICE_KEY secret. Exports OMNI_PYTHON,
   OMNI_REF_WAV, OMNI_HF_HOME. Callers use continue-on-error: any failure here -> Madhur voice.
 inputs:
   voice_key:
@@ -46,7 +46,9 @@ runs:
         set -euo pipefail
         [ -n "${VOICE_KEY:-}" ] || { echo "VOICE_KEY secret missing"; exit 1; }
         umask 077
-        openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in voice/narrator_ref.wav.enc \
+        ENC=$(python -c "import json,os; c=json.load(open('voice/narrators.json')); print(c['narrators'][os.environ.get('NARRATOR') or c['default']]['enc'])")
+        echo "narrator ref: $ENC"
+        openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in "$ENC" \
           -out "$RUNNER_TEMP/narrator_ref.wav" -pass env:VOICE_KEY
         echo "OMNI_REF_WAV=$RUNNER_TEMP/narrator_ref.wav" >> "$GITHUB_ENV"
         echo "narrator reference ready"

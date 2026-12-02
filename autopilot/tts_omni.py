@@ -1,9 +1,7 @@
-"""OmniVoice (k2-fsa, pip omnivoice==0.2.1) narrator voice for LONG videos only.
-
-Shorts never import this file; they stay on edge-tts hi-IN-MadhurNeural (autopilot/audio.py).
-The narrator reference voice is an OmniVoice-generated voice the owner approved for long videos.
-The reference wav is only ever in the repo encrypted (voice/narrator_ref.wav.enc, AES-256, pbkdf2);
-the workflow decrypts it to $RUNNER_TEMP with the VOICE_KEY secret at runtime.
+"""OmniVoice (k2-fsa, pip omnivoice==0.2.1) narrator voice, used via autopilot/voice_switch.py
+(LONG_TTS / SHORTS_TTS = omnivoice); edge-tts hi-IN-MadhurNeural stays the default/fallback.
+Which narrator: voice/narrators.json ('default' entry -> encrypted ref file + its exact ref_text).
+The reference wav is only ever in the repo encrypted (AES-256, pbkdf2); the workflow decrypts it to $RUNNER_TEMP with the VOICE_KEY secret at runtime.
 
 CLI (run as a subprocess so the caller can enforce a hard timeout):
     python -m autopilot.tts_omni --lines lines.json --out DIR --ref REF.wav [--steps 32]
@@ -11,8 +9,15 @@ lines.json = ["line 1", "line 2", ...]. Writes DIR/line{i}.wav (24 kHz mono) + D
 """
 import argparse, json, os, re, sys, time
 
-REF_TEXT = ("नमस्ते दोस्तों, Crikyug में आपका स्वागत है। "
-            "आज बात करेंगे DRS की, यानी अंपायर के फैसले को चुनौती देने का नियम।")
+NARRATORS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "voice", "narrators.json")
+
+
+def narrator(name=None):
+    """Active narrator entry {enc, ref_text}: env NARRATOR, else voice/narrators.json 'default'."""
+    cfg = json.load(open(NARRATORS, encoding="utf-8"))
+    name = name or os.environ.get("NARRATOR") or cfg["default"]
+    e = dict(cfg["narrators"][name]); e["name"] = name
+    return e
 
 # Latin words that can show up in Hinglish say-lines -> Devanagari (OmniVoice reads Devanagari best).
 _WORDS = {
@@ -56,7 +61,7 @@ def synth(lines, outdir, ref_wav, steps=32, log=print):
     os.makedirs(outdir, exist_ok=True)
     t0 = time.time()
     model = OmniVoice.from_pretrained("k2-fsa/OmniVoice", device_map="cpu", dtype=torch.float32)
-    prompt = model.create_voice_clone_prompt(ref_audio=ref_wav, ref_text=REF_TEXT)
+    prompt = model.create_voice_clone_prompt(ref_audio=ref_wav, ref_text=narrator()["ref_text"])
     t_load = time.time() - t0
     log(f"[omni] model+prompt ready in {t_load:.1f}s, {len(lines)} lines, steps={steps}")
     paths, audio_s = [], 0.0

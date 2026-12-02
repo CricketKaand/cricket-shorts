@@ -1,0 +1,11 @@
+{
+ "_comment": "Narrator voices for OmniVoice. 'default' names the active entry (override per run with env NARRATOR). Swap = add an AES-256 .enc file (openssl enc -aes-256-cbc -pbkdf2 -iter 200000, passphrase = secret VOICE_KEY) + one entry here, then point 'default' at it. Never commit a raw wav.",
+ "default": "narrator1",
+ "narrators": {
+  "narrator1": {
+   "enc": "voice/narrator_ref.wav.enc",
+   "ref_text": "नमस्ते दोस्तों, Crikyug में आपका स्वागत है। आज बात करेंगे DRS की, यानी अंपायर के फैसले को चुनौती देने का नियम।",
+   "note": "OmniVoice-generated narrator, owner-approved 3 Dec 2026"
+  }
+ }
+}
