@@ -404,5 +404,19 @@
    "layout": "card_stack",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-02",
+  "video": "kohli50",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "luckiest_mont",
+   "background": "radial_streaks",
+   "transition": "zoom_punch",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  }
  }
 ]

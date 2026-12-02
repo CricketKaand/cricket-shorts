@@ -699,5 +699,33 @@
    "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
    "https://www.icc-cricket.com/news/1983-crickets-greatest-underdog-story-scripted-by-kapils-devils"
   ]
+ },
+ {
+  "video_id": "K3dxpIqmGZs",
+  "id": "kohli50",
+  "slot": "facts17",
+  "title": "49 se 50: Kohli ne Sachin ka record Sachin ke saamne toda",
+  "uploaded_at": "2026-12-02T19:03+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 30.4,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "luckiest_mont",
+   "background": "radial_streaks",
+   "transition": "zoom_punch",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:maroon/Staatliches-Regular.ttf/segment/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_knockout_stage",
+   "https://www.bbc.com/sport/cricket/67431009"
+  ]
  }
 ]

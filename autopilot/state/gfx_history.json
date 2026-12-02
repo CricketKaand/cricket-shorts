@@ -214,5 +214,14 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "kohli50",
+  "look": {
+   "palette": "maroon",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]
