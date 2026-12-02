@@ -98,5 +98,10 @@
   "date": "2026-12-01",
   "video": "aus2019",
   "photo_fx": "cutout_parallax"
+ },
+ {
+  "date": "2026-12-02",
+  "video": "laxman281",
+  "photo_fx": "split_screen"
  }
 ]

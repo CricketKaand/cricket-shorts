@@ -643,5 +643,33 @@
    "https://en.wikipedia.org/wiki/Cheteshwar_Pujara",
    "https://www.thehindu.com/sport/cricket/cheteshwar-pujara-announces-retirement-from-all-forms-of-cricket/article69970995.ece"
   ]
+ },
+ {
+  "video_id": "3sYUPDaLNNk",
+  "id": "laxman281",
+  "slot": "morning",
+  "title": "Follow-on ke baad jeet: Laxman 281, Dravid 180, saath 376",
+  "uploaded_at": "2026-12-02T10:05+05:30",
+  "publish_at": "2026-12-03T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 35.1,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "bebas_poppins",
+   "background": "pitch_stripes",
+   "transition": "rgb_glitch",
+   "caption": "slide_mask",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:ember/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/VVS_Laxman",
+   "https://www.hindustantimes.com/cricket/this-day-in-2001-vvs-laxman-s-epic-stand-with-rahul-dravid-vs-australia/story-HUQxsqFpBSz46wUtjINVLJ.html"
+  ]
  }
 ]

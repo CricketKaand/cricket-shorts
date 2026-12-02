@@ -205,5 +205,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "laxman281",
+  "look": {
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]
