@@ -174,9 +174,19 @@ def fact_upload(slot):
         from . import tg
         tg.alert("facts-empty", "facts.json me unused fact nahi bacha. Naye facts add karo.")
         return None
-    f, ann = ranked[0]
-    spec = F.to_spec(f, anniversary=ann)
-    built = build(spec)
+    from .yt import GateError
+    errors = []
+    for f, ann in ranked[:3]:                  # content gate failed -> next ranked fact (max 3 per run)
+        spec = F.to_spec(f, anniversary=ann)
+        built = build(spec)
+        try:
+            P.check_content(spec, built, "facts")
+            break
+        except GateError as e:
+            log("GATE (next fact):", f["id"], e); errors.append(f"{f['id']}: {e}")
+            summary(f"- gate `{f['id']}`: {e} -> next fact")
+    else:
+        raise GateError("facts: every fact tried failed the gate: " + "; ".join(errors))
     if dry():
         log("dry-run fact built:", built["meta"]["title"]); return None
     if slot == "facts":
@@ -194,14 +204,33 @@ def mode_long():
     """Long 16:9 countdown video. AP_LONG_SLOT=am|pm (default from the hour). publishAt = 08:30 / 19:30 IST
     when that is still >= 20 min ahead after rendering, else public right away."""
     from . import longform as L, publish as P, tg
+    from .yt import GateError
     slot = os.environ.get("AP_LONG_SLOT") or ("am" if C.now_ist().hour < 13 else "pm")
-    topic = L.pick_topic()
-    if not topic:
+    tried, errors = [], []
+    for attempt in range(3):                   # content gate failed -> rotate to the next topic (max 3 per run)
+        topic = L.pick_topic(exclude=tried)
+        if not topic:
+            break
+        tried.append(topic["id"])
+        spec = L.build_spec(topic)
+        log("long topic", topic["id"], "items", len(spec["facts"]))
+        built = L.build(spec)
+        summary(f"- long `{spec['id']}` {built['duration']} s, voice {built['voice']}: **{built['meta']['title']}**")
+        try:
+            P.check_content(spec, built, "long-" + slot)
+            break
+        except GateError as e:
+            log("GATE (rotating topic):", topic["id"], e); errors.append(f"{topic['id']}: {e}")
+            summary(f"- gate `{topic['id']}`: {e} -> next topic")
+            if not dry():
+                L.mark_used(topic["id"], None)   # push it to the back of the rotation
+            built = None
+    else:
+        built = None
+    if not tried:
         tg.alert("long-no-topic", "long video: koi topic nahi (facts.json / long_topics.json)"); return None
-    spec = L.build_spec(topic)
-    log("long topic", topic["id"], "items", len(spec["facts"]))
-    built = L.build(spec)
-    summary(f"- long `{spec['id']}` {built['duration']} s, voice {built['voice']}: **{built['meta']['title']}**")
+    if built is None:
+        raise GateError("long: every topic tried failed the gate: " + "; ".join(errors))
     if dry():
         log("dry-run long built:", built["meta"]["title"], built["duration"]); return None
     pa = os.environ.get("AP_PUBLISH_AT")
@@ -363,6 +392,9 @@ def main(argv):
     if not argv:
         print(__doc__); return
     mode = argv[0]
+    if mode != "plan":
+        from . import voice_switch
+        voice_switch.apply(mode)               # LONG_TTS / SHORTS_TTS = omnivoice -> narrator voice, else no-op
     log("mode", mode, "dry-run" if dry() else "LIVE", C.now_ist().isoformat(timespec="minutes"))
     try:
         if mode == "plan":
@@ -374,10 +406,16 @@ def main(argv):
     except SystemExit:
         raise
     except Exception as e:
-        from .yt import GateError
-        if isinstance(e, GateError):
-            log("GATE:", e); summary(f"gate stopped upload: {e}")
+        from .yt import GateError, SkipGate
+        if isinstance(e, SkipGate):            # kill switch / dry-run / caps: expected, job stays green
+            log("SKIP:", e); summary(f"skipped upload: {e}")
             return
+        if isinstance(e, GateError):           # content/channel gate: nothing went out -> red job + Telegram
+            log("GATE:", e); summary(f"**gate stopped upload: {e}**")
+            if not dry():
+                from . import tg
+                tg.alert(f"{mode}-gate-{C.now_ist().date()}", f"{mode}: upload rok di gayi (gate): {str(e)[:300]}")
+            sys.exit(1)
         log(traceback.format_exc())
         if not dry():
             from . import tg

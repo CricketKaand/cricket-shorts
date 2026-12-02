@@ -10,7 +10,11 @@ from .util import log
 
 
 class GateError(RuntimeError):
-    """A safety gate refused the upload (wrong channel, cap reached, kill switch...)."""
+    """A safety gate refused the upload (wrong channel, bad duration/title/sources...). The job fails + Telegram alert."""
+
+
+class SkipGate(GateError):
+    """Expected, not a failure: kill switch, dry-run, daily caps. Logged, job stays green."""
 
 
 def _req(url, data=None, headers=None, method=None, timeout=180):

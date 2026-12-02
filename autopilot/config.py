@@ -63,7 +63,8 @@ LANG = "hi"
 TITLE_MAX = 60
 LONG_TITLE_MAX = 70
 LONG_W, LONG_H = 1920, 1080
-LONG_MIN_S, LONG_MAX_S = 240.0, 480.0
+LONG_MIN_S, LONG_MAX_S = 180.0, 600.0   # gate (3-10 min); build aims for >= LONG_TARGET_S
+LONG_TARGET_S = 250.0                    # longform.build stretches pauses / adds items to reach ~4:10
 BASE_HASHTAGS = ["#Shorts", "#TeamIndia"]
 BASE_TAGS = ["Team India", "Indian cricket", "cricket shorts hindi", "Cricket Kaand", "भारतीय क्रिकेट", "क्रिकेट"]
 

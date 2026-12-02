@@ -1,0 +1,90 @@
+"""OmniVoice (k2-fsa, pip omnivoice==0.2.1) narrator voice for LONG videos only.
+
+Shorts never import this file; they stay on edge-tts hi-IN-MadhurNeural (autopilot/audio.py).
+The narrator reference voice is an OmniVoice-generated voice the owner approved for long videos.
+The reference wav is only ever in the repo encrypted (voice/narrator_ref.wav.enc, AES-256, pbkdf2);
+the workflow decrypts it to $RUNNER_TEMP with the VOICE_KEY secret at runtime.
+
+CLI (run as a subprocess so the caller can enforce a hard timeout):
+    python -m autopilot.tts_omni --lines lines.json --out DIR --ref REF.wav [--steps 32]
+lines.json = ["line 1", "line 2", ...]. Writes DIR/line{i}.wav (24 kHz mono) + DIR/omni_stats.json.
+"""
+import argparse, json, os, re, sys, time
+
+REF_TEXT = ("नमस्ते दोस्तों, Crikyug में आपका स्वागत है। "
+            "आज बात करेंगे DRS की, यानी अंपायर के फैसले को चुनौती देने का नियम।")
+
+# Latin words that can show up in Hinglish say-lines -> Devanagari (OmniVoice reads Devanagari best).
+_WORDS = {
+    "odi": "वनडे", "odis": "वनडे", "t20": "टी-ट्वेंटी", "t20i": "टी-ट्वेंटी", "t20is": "टी-ट्वेंटी", "test": "टेस्ट",
+    "ipl": "आईपीएल", "icc": "आईसीसी", "bcci": "बीसीसीआई", "drs": "डीआरएस", "wtc": "डब्ल्यूटीसी",
+    "india": "इंडिया", "team": "टीम", "cricket": "क्रिकेट", "kaand": "कांड", "record": "रिकॉर्ड", "records": "रिकॉर्ड्स",
+    "world": "वर्ल्ड", "cup": "कप", "top": "टॉप", "number": "नंबर", "one": "वन", "subscribe": "सब्सक्राइब",
+    "comment": "कमेंट", "video": "वीडियो", "century": "सेंचुरी", "wicket": "विकेट", "wickets": "विकेट",
+    "run": "रन", "runs": "रन", "six": "सिक्स", "sixes": "सिक्सेस", "four": "फ़ोर", "over": "ओवर", "overs": "ओवर",
+    "not": "नॉट", "out": "आउट", "all": "ऑल", "hat-trick": "हैट्रिक", "vs": "वर्सेस", "and": "एंड",
+}
+_LETTERS = dict(zip("abcdefghijklmnopqrstuvwxyz",
+                    "ए बी सी डी ई एफ़ जी एच आई जे के एल एम एन ओ पी क्यू आर एस टी यू वी डब्ल्यू एक्स वाई ज़ेड".split()))
+_LAT = re.compile(r"[A-Za-z][A-Za-z0-9'\-]*")
+
+
+def _latin(m):
+    w = m.group(0); k = w.lower()
+    if k in _WORDS:
+        return _WORDS[k]
+    if w.isupper() and len(w) <= 5:                       # acronym -> letter names
+        return " ".join(_LETTERS.get(c, c) for c in k)
+    return " ".join(_LETTERS.get(c, c) for c in k) if len(w) <= 2 else w   # leave longer unknown words as-is
+
+
+def to_devanagari(text):
+    """Hinglish say-line -> Devanagari script for OmniVoice: numbers spelled out in Hindi words,
+    known Latin words/acronyms transliterated, stray template braces removed."""
+    from .hindi import speak
+    t = text.replace("{", "").replace("}", "")
+    t = _LAT.sub(_latin, t)
+    t = speak(t)
+    t = re.sub(r"(\d)", lambda m: speak(m.group(1)), t)       # any digit glued to letters
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def synth(lines, outdir, ref_wav, steps=32, log=print):
+    import numpy as np, soundfile as sf, torch
+    from omnivoice import OmniVoice
+    torch.set_num_threads(max(1, os.cpu_count() or 1))
+    os.makedirs(outdir, exist_ok=True)
+    t0 = time.time()
+    model = OmniVoice.from_pretrained("k2-fsa/OmniVoice", device_map="cpu", dtype=torch.float32)
+    prompt = model.create_voice_clone_prompt(ref_audio=ref_wav, ref_text=REF_TEXT)
+    t_load = time.time() - t0
+    log(f"[omni] model+prompt ready in {t_load:.1f}s, {len(lines)} lines, steps={steps}")
+    paths, audio_s = [], 0.0
+    for i, raw in enumerate(lines):
+        text = to_devanagari(raw)
+        t1 = time.time()
+        out = model.generate(text=text, language="hi", voice_clone_prompt=prompt, num_step=steps)
+        a = np.asarray(out[0], dtype=np.float32).reshape(-1)
+        if a.size < 2400 or not np.isfinite(a).all():
+            raise RuntimeError(f"omnivoice empty/invalid audio for line {i}")
+        p = os.path.join(outdir, f"line{i}.wav"); sf.write(p, a, 24000); paths.append(p)
+        audio_s += a.size / 24000
+        log(f"[omni] line {i + 1}/{len(lines)} {a.size / 24000:.1f}s audio in {time.time() - t1:.1f}s")
+    stats = {"lines": len(lines), "load_s": round(t_load, 1), "total_s": round(time.time() - t0, 1),
+             "audio_s": round(audio_s, 1), "steps": steps}
+    json.dump(stats, open(os.path.join(outdir, "omni_stats.json"), "w"))
+    log("[omni] done", json.dumps(stats))
+    return paths
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--lines", required=True); ap.add_argument("--out", required=True)
+    ap.add_argument("--ref", required=True); ap.add_argument("--steps", type=int, default=int(os.environ.get("OMNI_STEPS", "32")))
+    a = ap.parse_args(argv)
+    lines = json.load(open(a.lines, encoding="utf-8"))
+    synth(lines, a.out, a.ref, a.steps, log=lambda *x: print(*x, flush=True))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

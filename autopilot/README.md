@@ -24,6 +24,8 @@ liye gen_cron dobara chalana hoga, warna recap 17:00/20:00/08:00 catch-up me aay
 - Koi match footage, broadcast clip, screenshot, agency photo (Getty/AFP/PTI/Reuters), AI image ya cloned voice nahi.
 - **Photos OFF (owner 27 Nov)**: `PHOTOS_SOURCE = "none"` in config.py. Style = `autopilot/gfx.py`: dark warm gradient, bold headline, animated stat bars, boxed big stat, CRICKET KAAND footer, progress bar; palette/font/bar-style har video badalta hai. Purana photo code rakha hai (`bcci`/`commons` set karke chalu).
 - Voice: Microsoft edge-tts `hi-IN-MadhurNeural` (+12% rate, +2Hz) default; fail ho to Kokoro `hm_omega` fallback (runtime install). Kisi real insaan ki voice clone nahi. `autopilot-voiceprobe` workflow reference Short se compare karta hai.
+- **Narrator voice switch (owner 3 Dec)**: repo variables `LONG_TTS` / `SHORTS_TTS` = `omnivoice` → OmniVoice (k2-fsa `omnivoice==0.2.1`, torch 2.8 CPU) narrator voice (OmniVoice-generated reference voice, owner-approved). Anything else / unset = edge-tts Madhur. OmniVoice fail ya timeout (long 25 min, Short 8 min) → Madhur apne aap. Code: `autopilot/voice_switch.py`, `autopilot/tts_omni.py` (Devanagari converter), setup `.github/actions/omni-setup` (venv + pip/model cache). Reference sirf encrypted: `voice/narrator_ref.wav.enc` (AES-256-CBC, pbkdf2 200k), passphrase = Actions secret `VOICE_KEY`; raw wav kabhi commit nahi. Ek run ke liye: Run workflow → `tts` = `omnivoice` / `madhur`.
+- **Gates (3 Dec fix)**: content gate (sources / title / duration: Short 19.5-47 s, long 180-600 s) fail → agla topic/fact try (max 3), sab fail → job RED + Telegram alert. Kill switch / dry-run / daily cap = normal skip (green). Long build ~250 s target tak pauses stretch karta hai.
 - Telegram: har upload/schedule ka ek message + sirf failures.
 
 ## Band kaise karein (turn OFF)
@@ -33,7 +35,7 @@ Dono me se koi bhi ho to upload nahi hoga (render bhi skip). Wapas chalu: `on` /
 Pura band: Actions tab → har `autopilot-*` workflow → "Disable workflow".
 
 ## Secrets (repo Actions secrets)
-`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (Cricket Kaand channel ka token), `TG_BOT_TOKEN`, `TG_CHAT_ID`.
+`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` (Cricket Kaand channel ka token), `TG_BOT_TOKEN`, `TG_CHAT_ID`, `VOICE_KEY` (narrator reference passphrase).
 Optional: `GH_PAT` (workflow scope) agar match cron apne aap regenerate karni ho.
 
 ## Test / dry-run

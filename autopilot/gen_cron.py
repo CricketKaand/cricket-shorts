@@ -28,6 +28,9 @@ on:
 {crons}
   workflow_dispatch:
     inputs:
+      tts:
+        description: "voice override for this run: omnivoice | madhur (empty = repo variable SHORTS_TTS)"
+        default: ""
       dry_run:
         description: "render only, no upload / telegram / state commit"
         type: boolean
@@ -52,6 +55,9 @@ jobs:
       YT_REFRESH_TOKEN: ${{{{ secrets.YT_REFRESH_TOKEN }}}}
       TG_BOT_TOKEN: ${{{{ secrets.TG_BOT_TOKEN }}}}
       TG_CHAT_ID: ${{{{ secrets.TG_CHAT_ID }}}}
+      # voice switch: omnivoice = narrator (OmniVoice clone, Madhur fallback), anything else = edge-tts Madhur
+      SHORTS_TTS: ${{{{ github.event_name == 'workflow_dispatch' && inputs.tts != '' && inputs.tts || vars.SHORTS_TTS || 'madhur' }}}}
+      OMNI_TIMEOUT_SHORT: "480"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -63,6 +69,13 @@ jobs:
       - name: Install render stack
         if: steps.plan.outputs.need == '1'
         uses: ./.github/actions/ap-setup
+      - name: OmniVoice narrator setup (SHORTS_TTS=omnivoice only; failure -> Madhur)
+        if: steps.plan.outputs.need == '1' && env.SHORTS_TTS == 'omnivoice'
+        continue-on-error: true
+        timeout-minutes: 15
+        uses: ./.github/actions/omni-setup
+        with:
+          voice_key: ${{{{ secrets.VOICE_KEY }}}}
       - name: Recap
         if: steps.plan.outputs.need == '1'
         run: python -m autopilot.run match

@@ -1,0 +1,52 @@
+name: omni-setup
+description: >
+  OmniVoice narrator voice (k2-fsa omnivoice==0.2.1, torch 2.8 CPU) in its own venv, with pip + model caches.
+  Decrypts voice/narrator_ref.wav.enc to $RUNNER_TEMP with the VOICE_KEY secret. Exports OMNI_PYTHON,
+  OMNI_REF_WAV, OMNI_HF_HOME. Callers use continue-on-error: any failure here -> Madhur voice.
+inputs:
+  voice_key:
+    description: VOICE_KEY secret (passphrase for voice/narrator_ref.wav.enc)
+    required: true
+runs:
+  using: composite
+  steps:
+    - name: Restore OmniVoice caches
+      id: omni-cache
+      uses: actions/cache/restore@v4
+      with:
+        path: |
+          ~/.cache/omni-pip
+          ~/.cache/omni-hf
+        key: omni-v1-${{ runner.os }}-torch2.8.0-omnivoice0.2.1
+    - name: Install OmniVoice venv
+      shell: bash
+      run: |
+        set -euo pipefail
+        python -m venv "$HOME/.omni-venv"
+        P="$HOME/.omni-venv/bin/python"
+        $P -m pip install -q --cache-dir "$HOME/.cache/omni-pip" --upgrade pip
+        $P -m pip install -q --cache-dir "$HOME/.cache/omni-pip" torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+        $P -m pip install -q --cache-dir "$HOME/.cache/omni-pip" omnivoice==0.2.1
+        HF_HOME="$HOME/.cache/omni-hf" $P -c "from huggingface_hub import snapshot_download; snapshot_download('k2-fsa/OmniVoice'); import omnivoice, torch; print('omnivoice ok, torch', torch.__version__)"
+        echo "OMNI_PYTHON=$P" >> "$GITHUB_ENV"
+        echo "OMNI_HF_HOME=$HOME/.cache/omni-hf" >> "$GITHUB_ENV"
+    - name: Save OmniVoice caches
+      if: steps.omni-cache.outputs.cache-hit != 'true'
+      uses: actions/cache/save@v4
+      with:
+        path: |
+          ~/.cache/omni-pip
+          ~/.cache/omni-hf
+        key: omni-v1-${{ runner.os }}-torch2.8.0-omnivoice0.2.1
+    - name: Decrypt narrator reference (never logged, never committed)
+      shell: bash
+      env:
+        VOICE_KEY: ${{ inputs.voice_key }}
+      run: |
+        set -euo pipefail
+        [ -n "${VOICE_KEY:-}" ] || { echo "VOICE_KEY secret missing"; exit 1; }
+        umask 077
+        openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in voice/narrator_ref.wav.enc \
+          -out "$RUNNER_TEMP/narrator_ref.wav" -pass env:VOICE_KEY
+        echo "OMNI_REF_WAV=$RUNNER_TEMP/narrator_ref.wav" >> "$GITHUB_ENV"
+        echo "narrator reference ready"

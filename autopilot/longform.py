@@ -33,10 +33,11 @@ def topics():
     return out
 
 
-def pick_topic(today=None):
+def pick_topic(today=None, exclude=()):
+    """Least recently used topic. Topics in `exclude` (e.g. gated earlier in this run) are skipped."""
     today = today or C.now_ist().date()
     used = jload(USED, {})
-    ts = topics()
+    ts = [t for t in topics() if t["id"] not in set(exclude)]
     fresh = [t for t in ts if t["id"] not in used or
              (today - dt.date.fromisoformat(used[t["id"]]["date"])).days >= REPEAT_DAYS]
     pool = fresh or sorted(ts, key=lambda t: used.get(t["id"], {}).get("date", ""))
@@ -122,9 +123,13 @@ def build(spec, outdir=None):
     gaps = [s.get("gap", 0.45) for s in spec["scenes"]]
     wavs = audio.tts(lines, os.path.join(outdir, "tts"))
     timing = audio.build_timeline(wavs, gaps=gaps)
-    if timing["total"] < 258:                       # stretch pauses (max +0.8 s each) to clear the 4-min floor
-        extra = min(0.8, (258 - timing["total"]) / len(gaps))
+    target = getattr(C, "LONG_TARGET_S", 250.0)
+    if timing["total"] < target:                    # stretch pauses (max +1.6 s each) toward ~4:10; the last gap
+        extra = min(1.6, (target - timing["total"]) / max(1, len(gaps) - 1) + 0.02)   # is not on the timeline
         gaps = [g + extra for g in gaps]
+        timing = audio.build_timeline(wavs, gaps=gaps)
+    elif timing["total"] > C.LONG_MAX_S - 5:        # slow voice (e.g. OmniVoice) running long: tighten pauses
+        gaps = [max(0.25, g * 0.5) for g in gaps]
         timing = audio.build_timeline(wavs, gaps=gaps)
     log("long duration", round(timing["total"], 1), "s", "voice", audio.LAST_ENGINE)
     style = pick_style(spec["id"], today=C.now_ist().date().isoformat(), path=C.STYLE_HISTORY, record=True)

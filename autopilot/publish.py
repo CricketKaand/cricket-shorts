@@ -12,7 +12,7 @@ import json, os, urllib.error
 from . import config as C
 from . import tg
 from .util import log, jload, jsave, summary
-from .yt import Channel, GateError, _req
+from .yt import Channel, GateError, SkipGate, _req
 
 
 def dry():
@@ -58,9 +58,8 @@ def kind_count_today(long):
                and is_long(u.get("slot", "")) == long)
 
 
-def check_gates(spec, built, reserve=0, ch=None, slot=""):
-    if kill_switch():
-        raise GateError("autoupload is OFF (config/autoupload or repo variable AUTOUPLOAD)")
+def check_content(spec, built, slot=""):
+    """Content gates only (no network): sources, title, duration. Raises GateError. Used before upload and in dry-runs."""
     if len([s for s in spec.get("sources", []) if s and s.startswith("http")]) < C.MIN_SOURCES:
         raise GateError("fewer than 2 source URLs")
     long = is_long(slot)
@@ -68,18 +67,25 @@ def check_gates(spec, built, reserve=0, ch=None, slot=""):
         raise GateError("title too long")
     lo, hi = (C.LONG_MIN_S, C.LONG_MAX_S) if long else (C.TARGET_MIN_S - 0.5, C.TARGET_MAX_S + 2)
     if not (lo <= built["duration"] <= hi):
-        raise GateError(f"duration {built['duration']} s out of range")
+        raise GateError(f"duration {built['duration']} s out of range {lo:.0f}-{hi:.0f} s")
+
+
+def check_gates(spec, built, reserve=0, ch=None, slot=""):
+    if kill_switch():
+        raise SkipGate("autoupload is OFF (config/autoupload or repo variable AUTOUPLOAD)")
+    check_content(spec, built, slot)
+    long = is_long(slot)
     if dry():
-        raise GateError("dry-run")
+        raise SkipGate("dry-run")
     # per-kind caps (owner 27 Nov: 4 Shorts incl. recaps + 2 long = 6/day, YouTube quota)
     k = kind_count_today(long)
     cap = C.MAX_LONG_PER_DAY if long else C.MAX_SHORTS_PER_DAY
     if k + 1 > cap - (0 if long else reserve):
-        raise GateError(f"{'long' if long else 'shorts'} cap: {k} today, cap {cap}, reserve {reserve}")
+        raise SkipGate(f"{'long' if long else 'shorts'} cap: {k} today, cap {cap}, reserve {reserve}")
     ch = ch or open_channel()
     n = uploads_today_count(ch)
     if n + 1 > C.MAX_UPLOADS_PER_DAY:
-        raise GateError(f"daily cap: {n} uploads today, cap {C.MAX_UPLOADS_PER_DAY}")
+        raise SkipGate(f"daily cap: {n} uploads today, cap {C.MAX_UPLOADS_PER_DAY}")
     return ch
 
 

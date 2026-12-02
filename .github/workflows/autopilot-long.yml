@@ -7,6 +7,9 @@ on:
     - cron: "15 13 * * *"   # 18:45 IST (pm slot)
   workflow_dispatch:
     inputs:
+      tts:
+        description: "voice override for this run: omnivoice | madhur (empty = repo variable LONG_TTS)"
+        default: ""
       dry_run:
         description: "render only, no upload / telegram / state commit"
         type: boolean
@@ -28,7 +31,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 60
     env:
       AP_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
       AP_LONG_SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot || (github.event.schedule == '15 2 * * *' && 'am' || 'pm') }}
@@ -39,6 +42,9 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
       TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+      # voice switch: omnivoice = narrator (OmniVoice clone, Madhur fallback), anything else = edge-tts Madhur
+      LONG_TTS: ${{ github.event_name == 'workflow_dispatch' && inputs.tts != '' && inputs.tts || vars.LONG_TTS || 'madhur' }}
+      OMNI_TIMEOUT_LONG: "1500"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -50,6 +56,13 @@ jobs:
       - name: Install render stack
         if: steps.plan.outputs.need == '1'
         uses: ./.github/actions/ap-setup
+      - name: OmniVoice narrator setup (LONG_TTS=omnivoice only; failure -> Madhur)
+        if: steps.plan.outputs.need == '1' && env.LONG_TTS == 'omnivoice'
+        continue-on-error: true
+        timeout-minutes: 15
+        uses: ./.github/actions/omni-setup
+        with:
+          voice_key: ${{ secrets.VOICE_KEY }}
       - name: Run long
         if: steps.plan.outputs.need == '1'
         run: python -m autopilot.run long
