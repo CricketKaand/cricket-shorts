@@ -206,6 +206,11 @@ def mode_long():
     from . import longform as L, publish as P, tg
     from .yt import GateError
     slot = os.environ.get("AP_LONG_SLOT") or ("am" if C.now_ist().hour < 13 else "pm")
+    today = C.now_ist().date().isoformat()
+    if not dry() and any(u.get("slot") == "long-" + slot and u.get("video_id") and u.get("uploaded_at", "")[:10] == today
+                         for u in P.log_uploads()):
+        from .yt import SkipGate
+        raise SkipGate(f"long-{slot} already uploaded today")
     tried, errors = [], []
     for attempt in range(3):                   # content gate failed -> rotate to the next topic (max 3 per run)
         topic = L.pick_topic(exclude=tried)
