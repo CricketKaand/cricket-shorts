@@ -64,18 +64,22 @@ def synth(lines, outdir, ref_wav, steps=32, log=print):
     prompt = model.create_voice_clone_prompt(ref_audio=ref_wav, ref_text=narrator()["ref_text"])
     t_load = time.time() - t0
     log(f"[omni] model+prompt ready in {t_load:.1f}s, {len(lines)} lines, steps={steps}")
-    paths, audio_s = [], 0.0
-    for i, raw in enumerate(lines):
-        text = to_devanagari(raw)
+    paths, audio_s = [None] * len(lines), 0.0
+    texts = [to_devanagari(x) for x in lines]
+    bs = max(1, int(os.environ.get("OMNI_BATCH", "8")))      # batched decode: CPU matmuls are far better used
+    for b0 in range(0, len(texts), bs):
+        chunk = texts[b0:b0 + bs]
         t1 = time.time()
-        out = model.generate(text=text, language="hi", voice_clone_prompt=prompt, num_step=steps)
-        a = np.asarray(out[0], dtype=np.float32).reshape(-1)
-        if a.size < 2400 or not np.isfinite(a).all():
-            raise RuntimeError(f"omnivoice empty/invalid audio for line {i}")
-        p = os.path.join(outdir, f"line{i}.wav"); sf.write(p, a, 24000); paths.append(p)
-        audio_s += a.size / 24000
-        log(f"[omni] line {i + 1}/{len(lines)} {a.size / 24000:.1f}s audio in {time.time() - t1:.1f}s")
-    stats = {"lines": len(lines), "load_s": round(t_load, 1), "total_s": round(time.time() - t0, 1),
+        outs = model.generate(text=chunk, language="hi", voice_clone_prompt=prompt, num_step=steps)
+        for j, o in enumerate(outs):
+            i = b0 + j
+            a = np.asarray(o, dtype=np.float32).reshape(-1)
+            if a.size < 2400 or not np.isfinite(a).all():
+                raise RuntimeError(f"omnivoice empty/invalid audio for line {i}")
+            p = os.path.join(outdir, f"line{i}.wav"); sf.write(p, a, 24000); paths[i] = p
+            audio_s += a.size / 24000
+        log(f"[omni] lines {b0 + 1}-{b0 + len(chunk)}/{len(texts)} in {time.time() - t1:.1f}s (elapsed {time.time() - t0:.0f}s)")
+    stats = {"batch": bs, "lines": len(lines), "load_s": round(t_load, 1), "total_s": round(time.time() - t0, 1),
              "audio_s": round(audio_s, 1), "steps": steps}
     json.dump(stats, open(os.path.join(outdir, "omni_stats.json"), "w"))
     log("[omni] done", json.dumps(stats))
@@ -85,7 +89,7 @@ def synth(lines, outdir, ref_wav, steps=32, log=print):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--lines", required=True); ap.add_argument("--out", required=True)
-    ap.add_argument("--ref", required=True); ap.add_argument("--steps", type=int, default=int(os.environ.get("OMNI_STEPS", "32")))
+    ap.add_argument("--ref", required=True); ap.add_argument("--steps", type=int, default=int(os.environ.get("OMNI_STEPS", "16")))
     a = ap.parse_args(argv)
     lines = json.load(open(a.lines, encoding="utf-8"))
     synth(lines, a.out, a.ref, a.steps, log=lambda *x: print(*x, flush=True))
