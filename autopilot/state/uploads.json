@@ -671,5 +671,33 @@
    "https://en.wikipedia.org/wiki/VVS_Laxman",
    "https://www.hindustantimes.com/cricket/this-day-in-2001-vvs-laxman-s-epic-stand-with-rahul-dravid-vs-australia/story-HUQxsqFpBSz46wUtjINVLJ.html"
   ]
+ },
+ {
+  "video_id": "ytQ-39-PsLI",
+  "id": "wc1983",
+  "slot": "facts13",
+  "title": "Sirf 183 run aur World Cup jeet liya: Lord's 1983",
+  "uploaded_at": "2026-12-02T15:31+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 34.9,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bebas_poppins",
+   "background": "bokeh_drift",
+   "transition": "whip_pan",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:dusk/BebasNeue-Regular.ttf/sharp/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
+   "https://www.icc-cricket.com/news/1983-crickets-greatest-underdog-story-scripted-by-kapils-devils"
+  ]
  }
 ]
