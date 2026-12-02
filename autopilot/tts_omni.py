@@ -66,7 +66,7 @@ def synth(lines, outdir, ref_wav, steps=32, log=print):
     log(f"[omni] model+prompt ready in {t_load:.1f}s, {len(lines)} lines, steps={steps}")
     paths, audio_s = [None] * len(lines), 0.0
     texts = [to_devanagari(x) for x in lines]
-    bs = max(1, int(os.environ.get("OMNI_BATCH", "8")))      # batched decode: CPU matmuls are far better used
+    bs = max(1, int(os.environ.get("OMNI_BATCH", "1")))      # 1 = per line; batch 6 @16 steps was >8 min on a 4-vCPU runner (3 Dec)
     for b0 in range(0, len(texts), bs):
         chunk = texts[b0:b0 + bs]
         t1 = time.time()
