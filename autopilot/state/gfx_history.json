@@ -277,5 +277,14 @@
    "bars": "sharp",
    "align": "c"
   }
+ },
+ {
+  "video": "abhishek135",
+  "look": {
+   "palette": "saffron",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]

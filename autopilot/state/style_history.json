@@ -502,5 +502,19 @@
    "layout": "card_stack",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "video": "abhishek135",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "righteous_bebas",
+   "background": "diagonal_bands",
+   "transition": "whip_pan",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  }
  }
 ]
