@@ -792,5 +792,33 @@
    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2017%E2%80%9318",
    "https://timesofindia.indiatimes.com/sports/cricket/sri-lanka-in-india/live-updates-india-v-sri-lanka-2nd-t20i/articleshow/62210144.cms"
   ]
+ },
+ {
+  "video_id": "W0vGb-qmZUw",
+  "id": "siraj621",
+  "slot": "morning",
+  "title": "Ek over mein 4 wicket, Sri Lanka 50 par out: Siraj",
+  "uploaded_at": "2026-12-03T10:13+05:30",
+  "publish_at": "2026-12-04T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 28.5,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "staatliches_pop",
+   "background": "bokeh_drift",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:dusk/Staatliches-Regular.ttf/segment/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2023_Asia_Cup_final",
+   "https://www.bbc.com/sport/cricket/66837123"
+  ]
  }
 ]

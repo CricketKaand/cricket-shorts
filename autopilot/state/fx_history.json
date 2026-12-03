@@ -113,5 +113,10 @@
   "date": "2026-12-02",
   "video": "ganguly183",
   "photo_fx": "shape_mask"
+ },
+ {
+  "date": "2026-12-03",
+  "video": "siraj621",
+  "photo_fx": "cutout_parallax"
  }
 ]

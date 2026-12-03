@@ -446,5 +446,19 @@
    "layout": "split_left",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "video": "siraj621",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "staatliches_pop",
+   "background": "bokeh_drift",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

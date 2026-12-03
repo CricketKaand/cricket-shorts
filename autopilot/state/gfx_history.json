@@ -241,5 +241,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "siraj621",
+  "look": {
+   "palette": "dusk",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]
