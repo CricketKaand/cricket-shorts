@@ -432,5 +432,19 @@
    "layout": "card_stack",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "video": "long-rohit-kohli-2026-12-03",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bebas_poppins",
+   "background": "diagonal_bands",
+   "transition": "whip_pan",
+   "caption": "typewriter",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

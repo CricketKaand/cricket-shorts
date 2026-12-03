@@ -232,5 +232,14 @@
    "bars": "sharp",
    "align": "c"
   }
+ },
+ {
+  "video": "long-rohit-kohli-2026-12-03",
+  "look": {
+   "palette": "rust",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]
