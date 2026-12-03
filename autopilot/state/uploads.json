@@ -848,5 +848,33 @@
    "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_double_centuries",
    "https://www.icc-cricket.com/news/tendulkar-achieves-highest-odi-score-in-history"
   ]
+ },
+ {
+  "video_id": "c1J_UKGOFjA",
+  "id": "rohit5wc",
+  "slot": "facts17",
+  "title": "Ek World Cup, 5 shatak: Rohit Sharma ka world record",
+  "uploaded_at": "2026-12-03T19:04+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 35.5,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "anton_mont",
+   "background": "diagonal_bands",
+   "transition": "zoom_punch",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:ember/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://www.bbc.com/sport/cricket/48894355",
+   "https://www.icc-cricket.com/tournaments/cricketworldcup/news/cwc19-team-of-the-tournament"
+  ]
  }
 ]
