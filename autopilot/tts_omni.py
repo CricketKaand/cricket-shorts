@@ -54,10 +54,15 @@ def to_devanagari(text):
     return re.sub(r"\s+", " ", t).strip()
 
 
-def synth(lines, outdir, ref_wav, steps=32, log=print):
+def synth(lines, outdir, ref_wav, steps=32, log=print, names=None):
+    """names: optional output file stems (cache keys); default line{i}. Model is loaded once per process."""
     import numpy as np, soundfile as sf, torch
     from omnivoice import OmniVoice
     torch.set_num_threads(max(1, os.cpu_count() or 1))
+    try:
+        torch.set_num_interop_threads(1)
+    except RuntimeError:
+        pass
     os.makedirs(outdir, exist_ok=True)
     t0 = time.time()
     model = OmniVoice.from_pretrained("k2-fsa/OmniVoice", device_map="cpu", dtype=torch.float32)
@@ -76,7 +81,8 @@ def synth(lines, outdir, ref_wav, steps=32, log=print):
             a = np.asarray(o, dtype=np.float32).reshape(-1)
             if a.size < 2400 or not np.isfinite(a).all():
                 raise RuntimeError(f"omnivoice empty/invalid audio for line {i}")
-            p = os.path.join(outdir, f"line{i}.wav"); sf.write(p, a, 24000); paths[i] = p
+            p = os.path.join(outdir, (names[i] if names else f"line{i}") + ".wav"); sf.write(p + ".tmp.wav", a, 24000)
+            os.replace(p + ".tmp.wav", p); paths[i] = p
             audio_s += a.size / 24000
         log(f"[omni] lines {b0 + 1}-{b0 + len(chunk)}/{len(texts)} in {time.time() - t1:.1f}s (elapsed {time.time() - t0:.0f}s)")
     stats = {"batch": bs, "lines": len(lines), "load_s": round(t_load, 1), "total_s": round(time.time() - t0, 1),
@@ -90,9 +96,20 @@ def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--lines", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--ref", required=True); ap.add_argument("--steps", type=int, default=int(os.environ.get("OMNI_STEPS", "16")))
+    ap.add_argument("--cache", action="store_true", help="name outputs by cache key (autopilot/omni_lines.py), skip existing")
     a = ap.parse_args(argv)
     lines = json.load(open(a.lines, encoding="utf-8"))
-    synth(lines, a.out, a.ref, a.steps, log=lambda *x: print(*x, flush=True))
+    pr = lambda *x: print(*x, flush=True)
+    if a.cache:
+        from .omni_lines import key
+        os.environ["OMNI_STEPS"] = str(a.steps)
+        names = [key(x, n_steps=a.steps) for x in lines]
+        todo = [i for i, n in enumerate(names) if not os.path.exists(os.path.join(a.out, n + ".wav"))]
+        pr(f"[omni] cache mode: {len(lines)} lines, {len(lines) - len(todo)} already there")
+        if todo:
+            synth([lines[i] for i in todo], a.out, a.ref, a.steps, log=pr, names=[names[i] for i in todo])
+        return 0
+    synth(lines, a.out, a.ref, a.steps, log=pr)
 
 
 if __name__ == "__main__":

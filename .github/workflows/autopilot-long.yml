@@ -29,7 +29,18 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  voice:
+    # OmniVoice narrator lines in parallel (omni-matrix.yml); skipped when LONG_TTS != omnivoice
+    if: ${{ (github.event_name == 'workflow_dispatch' && inputs.tts != '' && inputs.tts || vars.LONG_TTS || 'omnivoice') == 'omnivoice' && (github.event_name == 'workflow_dispatch' || vars.AUTOUPLOAD != 'off') }}
+    uses: ./.github/workflows/omni-matrix.yml
+    with:
+      modes: "long"
+      prefix: long
+    secrets: inherit
+
   run:
+    needs: voice
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
@@ -42,9 +53,10 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
       TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
-      # voice switch: omnivoice = narrator (OmniVoice clone, Madhur fallback), anything else = edge-tts Madhur
-      LONG_TTS: ${{ github.event_name == 'workflow_dispatch' && inputs.tts != '' && inputs.tts || vars.LONG_TTS || 'madhur' }}
+      # voice switch (ON since 4 Dec 2026): unset = omnivoice narrator (Madhur fallback); repo variable = madhur -> edge-tts Madhur
+      LONG_TTS: ${{ github.event_name == 'workflow_dispatch' && inputs.tts != '' && inputs.tts || vars.LONG_TTS || 'omnivoice' }}
       OMNI_TIMEOUT_LONG: "1500"
+      OMNI_LINE_CACHE: /home/runner/omni-lines
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -56,6 +68,22 @@ jobs:
       - name: Install render stack
         if: steps.plan.outputs.need == '1'
         uses: ./.github/actions/ap-setup
+      - name: Restore pre-rendered OmniVoice lines (nightly omni-prerender)
+        if: env.LONG_TTS == 'omnivoice'
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/omni-lines
+          key: omni-lines-v1-${{ github.run_id }}
+          restore-keys: omni-lines-v1-
+      - name: Collect matrix OmniVoice lines
+        if: env.LONG_TTS == 'omnivoice'
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: omni-wav-long-*
+          merge-multiple: true
+          path: ~/omni-lines
       - name: OmniVoice narrator setup (LONG_TTS=omnivoice only; failure -> Madhur)
         if: steps.plan.outputs.need == '1' && env.LONG_TTS == 'omnivoice'
         continue-on-error: true

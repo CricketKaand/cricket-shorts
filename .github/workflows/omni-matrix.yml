@@ -1,0 +1,106 @@
+name: omni-matrix
+# Reusable (workflow_call): OmniVoice narrator lines in parallel (owner 4 Dec 2026).
+# plan (stdlib, ~30 s) -> up to 15 tts jobs, each loads the model once and synthesizes a few lines
+# -> artifacts omni-wav-<prefix>-<i> (content-addressed <key>.wav, see autopilot/omni_lines.py).
+# Lines already pre-rendered by omni-prerender.yml (actions/cache omni-lines-v1-*) are skipped.
+# Every failure here is soft: the caller's render job synthesizes what is missing, then Madhur.
+on:
+  workflow_call:
+    inputs:
+      modes:
+        description: "space separated: facts | nomiss | morning | long | prerender"
+        type: string
+        required: true
+      prefix:
+        description: artifact name prefix
+        type: string
+        required: true
+      runners:
+        type: number
+        default: 15
+      min_per:
+        type: number
+        default: 2
+      morning_max:
+        type: string
+        default: ""
+      retention_days:
+        type: number
+        default: 2
+    outputs:
+      n:
+        value: ${{ jobs.plan.outputs.n }}
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      n: ${{ steps.p.outputs.n }}
+      chunks: ${{ steps.p.outputs.chunks }}
+    env:
+      AP_MORNING_MAX: ${{ inputs.morning_max }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Restore pre-rendered lines
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/omni-lines
+          key: omni-lines-v1-${{ github.run_id }}
+          restore-keys: omni-lines-v1-
+      - name: Plan lines + chunks
+        id: p
+        run: |
+          mkdir -p ~/omni-lines
+          python -m autopilot.omni_lines plan ${{ inputs.modes }} --out /tmp/omni_plan --have ~/omni-lines \
+            --runners ${{ inputs.runners }} --min-per ${{ inputs.min_per }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: omni-plan-${{ inputs.prefix }}
+          path: /tmp/omni_plan/
+          retention-days: 1
+
+  tts:
+    needs: plan
+    if: needs.plan.outputs.n != '0' && needs.plan.outputs.n != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix:
+        chunk: ${{ fromJSON(needs.plan.outputs.chunks) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          name: omni-plan-${{ inputs.prefix }}
+          path: /tmp/omni_plan
+      - name: OmniVoice setup
+        uses: ./.github/actions/omni-setup
+        with:
+          voice_key: ${{ secrets.VOICE_KEY }}
+      - name: Synthesize chunk ${{ matrix.chunk }}
+        run: |
+          echo "nproc $(nproc)"
+          mkdir -p ~/omni-out
+          T0=$(date +%s)
+          HF_HOME="$OMNI_HF_HOME" OMP_NUM_THREADS=$(nproc) MKL_NUM_THREADS=$(nproc) \
+            "$OMNI_PYTHON" -m autopilot.tts_omni --lines /tmp/omni_plan/chunk${{ matrix.chunk }}.json \
+            --out ~/omni-out --ref "$OMNI_REF_WAV" --cache
+          echo "chunk ${{ matrix.chunk }}: $(ls ~/omni-out/*.wav | wc -l) wavs in $(( $(date +%s) - T0 )) s" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: omni-wav-${{ inputs.prefix }}-${{ matrix.chunk }}
+          path: ~/omni-out/*.wav
+          retention-days: ${{ inputs.retention_days }}
+          if-no-files-found: error

@@ -32,9 +32,10 @@ jobs:
       YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
       TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
       TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
-      # voice switch: omnivoice = narrator (OmniVoice clone, Madhur fallback), anything else = edge-tts Madhur
-      SHORTS_TTS: ${{ github.event_name == 'workflow_dispatch' && inputs.tts != '' && inputs.tts || vars.SHORTS_TTS || 'madhur' }}
+      # voice switch (ON since 4 Dec 2026): unset = omnivoice narrator (Madhur fallback); repo variable = madhur -> edge-tts Madhur
+      SHORTS_TTS: ${{ github.event_name == 'workflow_dispatch' && inputs.tts != '' && inputs.tts || vars.SHORTS_TTS || 'omnivoice' }}
       OMNI_TIMEOUT_SHORT: "480"
+      OMNI_LINE_CACHE: /home/runner/omni-lines
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -46,6 +47,14 @@ jobs:
       - name: Install render stack
         if: steps.plan.outputs.need == '1'
         uses: ./.github/actions/ap-setup
+      - name: Restore pre-rendered OmniVoice lines (nightly omni-prerender)
+        if: env.SHORTS_TTS == 'omnivoice'
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/omni-lines
+          key: omni-lines-v1-${{ github.run_id }}
+          restore-keys: omni-lines-v1-
       - name: OmniVoice narrator setup (SHORTS_TTS=omnivoice only; failure -> Madhur)
         if: steps.plan.outputs.need == '1' && env.SHORTS_TTS == 'omnivoice'
         continue-on-error: true

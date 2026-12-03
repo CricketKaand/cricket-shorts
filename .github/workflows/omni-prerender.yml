@@ -1,0 +1,68 @@
+name: omni-prerender
+# Nightly 01:00 IST (owner 4 Dec 2026): pre-render the OmniVoice narrator lines for the day's planned videos
+# (long am + pm topics, the 3 fact slots + 1 gate backup, the next morning-queue day) on up to 15 runners,
+# then store them as actions/cache "omni-lines-v1-<date>-<run>" (content-addressed <key>.wav).
+# Upload jobs restore the newest one; a miss -> their own matrix -> in-job synth -> Madhur (+ Telegram).
+on:
+  schedule:
+    - cron: "30 19 * * *"    # 01:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: omni-prerender
+  cancel-in-progress: false
+
+jobs:
+  voice:
+    if: ${{ vars.LONG_TTS != 'madhur' || vars.SHORTS_TTS != 'madhur' || github.event_name == 'workflow_dispatch' }}
+    uses: ./.github/workflows/omni-matrix.yml
+    with:
+      modes: "prerender"
+      prefix: pre
+      min_per: 4
+      retention_days: 2
+    secrets: inherit
+
+  store:
+    needs: voice
+    if: ${{ !cancelled() && needs.voice.result != 'skipped' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Previous pre-rendered lines
+        uses: actions/cache/restore@v4
+        with:
+          path: ~/omni-lines
+          key: omni-lines-v1-${{ github.run_id }}
+          restore-keys: omni-lines-v1-
+      - name: Tonight's lines
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: omni-wav-pre-*
+          merge-multiple: true
+          path: ~/omni-lines
+      - name: Prune (> 4 days) + stamp
+        id: s
+        run: |
+          mkdir -p ~/omni-lines
+          find ~/omni-lines -name '*.wav' -mtime +4 -delete
+          N=$(ls ~/omni-lines/*.wav 2>/dev/null | wc -l)
+          echo "n=$N" >> "$GITHUB_OUTPUT"
+          echo "date=$(TZ=Asia/Kolkata date +%F)" >> "$GITHUB_OUTPUT"
+          echo "pre-rendered lines in store: $N (matrix result ${{ needs.voice.result }})" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save store
+        uses: actions/cache/save@v4
+        with:
+          path: ~/omni-lines
+          key: omni-lines-v1-${{ steps.s.outputs.date }}-${{ github.run_id }}
+      - name: Telegram only if the pre-render broke
+        if: failure() || needs.voice.result == 'failure'
+        run: python -c "from autopilot import tg; tg.alert('omni-prerender-${{ steps.s.outputs.date }}', 'nightly OmniVoice pre-render fail/partial (run ${{ github.run_id }}). Upload jobs apna matrix chalayenge, warna Madhur.')"
