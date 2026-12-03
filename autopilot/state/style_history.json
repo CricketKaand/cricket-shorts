@@ -488,5 +488,19 @@
    "layout": "centered_big",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "video": "rohit35",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "bebas_poppins",
+   "background": "halftone_dots",
+   "transition": "slide_wipe",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]
