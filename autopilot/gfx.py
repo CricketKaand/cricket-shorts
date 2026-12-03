@@ -287,6 +287,13 @@ class GfxRenderer:
                 arr = np.asarray(self.scene_img(k, lt).convert("RGB")).copy()
                 if k > 0 and lt < 0.12:      # quick flash cut
                     arr = np.clip(arr.astype(np.int16) + int(90 * (1 - lt / 0.12)), 0, 255).astype(np.uint8)
+            if t < 0.45:   # brand intro sting (fx_sting plug-in); never allowed to break a render
+                try:
+                    from . import fx_sting
+                    arr = fx_sting.apply(arr, t, str(self.spec.get("id") or self.spec.get("title") or "x"), self.c["acc"], os.path.join(FONT_DIR, "Anton-Regular.ttf"))
+                    arr = np.ascontiguousarray(arr)
+                except Exception as e:
+                    log("sting skipped: %s" % e)
             x = int(self.W * min(1.0, t / self.total))
             arr[self.bar_y - 6:self.bar_y + 6, :x] = self.c["acc"]
             yield arr
