@@ -474,5 +474,19 @@
    "layout": "card_stack",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "video": "long-auto-odi-2026-12-03",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "anton_mont",
+   "background": "pitch_stripes",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
