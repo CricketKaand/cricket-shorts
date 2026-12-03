@@ -250,5 +250,14 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "sachin200",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

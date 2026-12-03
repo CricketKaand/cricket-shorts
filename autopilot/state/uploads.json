@@ -820,5 +820,33 @@
    "https://en.wikipedia.org/wiki/2023_Asia_Cup_final",
    "https://www.bbc.com/sport/cricket/66837123"
   ]
+ },
+ {
+  "video_id": "CFPyPjvRgQE",
+  "id": "sachin200",
+  "slot": "facts13",
+  "title": "ODI ka pehla 200: Sachin ne 147 gend mein itihaas likha",
+  "uploaded_at": "2026-12-03T15:40+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 36.4,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "bungee_mont",
+   "background": "diagonal_bands",
+   "transition": "zoom_punch",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_double_centuries",
+   "https://www.icc-cricket.com/news/tendulkar-achieves-highest-odi-score-in-history"
+  ]
  }
 ]

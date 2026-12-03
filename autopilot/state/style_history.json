@@ -460,5 +460,19 @@
    "layout": "centered_big",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-03",
+  "video": "sachin200",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "bungee_mont",
+   "background": "diagonal_bands",
+   "transition": "zoom_punch",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]
