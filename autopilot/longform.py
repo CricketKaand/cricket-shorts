@@ -30,6 +30,15 @@ def topics():
             out.append({"id": f"auto-{fmt.lower()}", "title": f"India ke {{n}} sabse bade {FMT_EN[fmt]} kaand | Top {{n}}",
                         "head": f"TOP {{n}} {FMT_EN[fmt]} KAAND", "intro": f"भारतीय {FMT_HI[fmt]} क्रिकेट के {{n}} सबसे बड़े कारनामे. नंबर एक तक रुकना.",
                         "facts": ids, "shuffle": True})
+    # owner 4 Dec 2026: pool must never run dry -> 2 mixed countdowns with a new id every ISO week
+    # (fresh topic ids weekly; facts re-shuffled by the seed, so the list differs from earlier weeks)
+    if len(fx) >= MIN_ITEMS * 2:
+        y, w, _ = C.now_ist().date().isocalendar()
+        for k, (t, h) in enumerate((("India ke {n} sabse bade cricket kaand | Top {n}", "TOP {n} INDIA KAAND"),
+                                    ("Team India ke {n} records jo aaj bhi zinda hain | Top {n}", "TOP {n} RECORDS"))):
+            out.append({"id": f"auto-mix{k + 1}-{y}w{w:02d}", "title": t, "head": h,
+                        "intro": "टीम इंडिया के {n} सबसे बड़े कारनामे, एक के बाद एक. नंबर एक तक रुकना.",
+                        "facts": sorted(fx), "shuffle": True})
     return out
 
 

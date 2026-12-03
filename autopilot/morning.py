@@ -60,7 +60,7 @@ def fill(build_fn, upload_fn, dry=False, direct_only=False, news=None, squad=Non
     if os.environ.get("AP_MORNING_MAX", "").isdigit():
         b = min(b, int(os.environ["AP_MORNING_MAX"]))
     log(f"morning: {len(todo)} empty days {[d.isoformat() for d in todo]}, budget {b}")
-    exclude = F.used_ids()
+    exclude = set(F.rotation_exclude())      # unused first; bank exhausted -> least recently used
     done = []
     for d in todo[:b]:
         ranked = F.rank(d, exclude, news, squad)

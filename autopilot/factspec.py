@@ -28,6 +28,34 @@ def used_ids():
     return used
 
 
+def last_used():
+    """fact id -> last date (ISO) it went out, from used.json + the morning queue."""
+    out = {}
+    for k, v in jload(C.USED, {}).items():
+        out[k] = max(out.get(k, ""), v.get("date", ""))
+    for d, v in jload(MORNING_Q, {}).get("slots", {}).items():
+        if v.get("fact_id"):
+            out[v["fact_id"]] = max(out.get(v["fact_id"], ""), d)
+    return out
+
+
+def rotation_exclude(for_date=None, min_left=4, gaps=(30, 21, 14, 10, 7, 5, 3)):
+    """Bank never runs out (owner 4 Dec 2026): unused facts first; once those are gone, facts not used in the
+    last N days, N shrinking from 30 to 3 until >= min_left facts are free (least recently used ends up first
+    because older ones are always free at the bigger gaps)."""
+    for_date = for_date or C.now_ist().date()
+    lu = last_used(); ids = [f["id"] for f in facts()]
+    if sum(1 for i in ids if i not in lu) >= min_left:
+        return used_ids()
+    for g in gaps:
+        cut = (for_date - dt.timedelta(days=g)).isoformat()
+        ex = {i for i, d in lu.items() if d > cut}
+        if len([i for i in ids if i not in ex]) >= min_left:
+            return ex
+    order = sorted(ids, key=lambda i: lu.get(i, ""))
+    return set(order[min_left:])
+
+
 def to_spec(f, anniversary=False):
     spec = {k: v for k, v in f.items() if k not in ("verify",)}
     spec["kind"] = "fact"; spec["fact_id"] = f["id"]

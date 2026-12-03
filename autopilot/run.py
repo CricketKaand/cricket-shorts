@@ -152,18 +152,15 @@ def slot_name():
 
 
 def ranked_facts():
-    """Unused facts first; when the bank is exhausted, re-use facts not used in the last 30 days."""
+    """Unused facts first; when the bank is exhausted, least recently used (factspec.rotation_exclude)."""
     from . import factspec as F
     news = F.news_text(); squad = F.current_squad()
     ranked = F.rank(C.now_ist().date(), F.used_ids(), news, squad)
     if ranked:
         return ranked
-    used = jload(C.USED, {})
-    cutoff = (C.now_ist().date() - dt.timedelta(days=30)).isoformat()
-    recent = {k for k, v in used.items() if v.get("date", "") > cutoff}
     from . import tg
-    tg.alert("facts-reuse-" + C.now_ist().strftime("%Y-%m"), "facts.json ke saare facts use ho gaye: ab 30+ din purane facts dobara (naye facts add karo).")
-    return F.rank(C.now_ist().date(), recent, news, squad)
+    tg.alert("facts-reuse-" + C.now_ist().strftime("%Y-%m"), "facts.json ke saare facts use ho gaye: ab purane facts rotation me dobara (naye facts add karo).")
+    return F.rank(C.now_ist().date(), F.rotation_exclude(), news, squad)
 
 
 def fact_upload(slot):

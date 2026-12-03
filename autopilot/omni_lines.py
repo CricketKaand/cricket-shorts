@@ -60,10 +60,7 @@ def _ranked(day, exclude, news, squad):
     from . import factspec as F
     r = F.rank(day, exclude, news, squad)
     if not r:                                   # bank exhausted: same rule as run.ranked_facts (no alert here)
-        from .util import jload as J
-        cutoff = (C.now_ist().date() - dt.timedelta(days=30)).isoformat()
-        recent = {k for k, v in J(C.USED, {}).items() if v.get("date", "") > cutoff}
-        r = F.rank(day, recent, news, squad)
+        r = F.rank(day, F.rotation_exclude(day), news, squad)
     return r
 
 
@@ -87,7 +84,7 @@ def lines_morning(news=None, squad=None, max_days=None):
     b = max_days or 1              # morning.budget() is <= 1 in steady state (4 Shorts/day - 3 fact slots)
     if os.environ.get("AP_MORNING_MAX", "").isdigit():
         b = min(b, int(os.environ["AP_MORNING_MAX"]))
-    exclude, out = set(F.used_ids()), []
+    exclude, out = set(F.rotation_exclude()), []
     for d in todo[:max(1, b)]:
         r = F.rank(d, exclude, news, squad)
         if not r:

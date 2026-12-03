@@ -1,0 +1,50 @@
+name: autopilot-selfcheck
+# 22:00 IST daily (owner 4 Dec 2026): runs on GitHub alone. YT token check, today's uploads vs 4 Shorts + 2 long
+# (top-up: dispatches autopilot-facts / autopilot-long live), cron workflows enabled + ran, fact runway. Telegram on problems.
+on:
+  schedule:
+    - cron: "30 16 * * *"   # 22:00 IST
+  workflow_dispatch:
+    inputs:
+      topup:
+        description: "dispatch top-up uploads if short of target"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: autopilot-selfcheck
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      AUTOUPLOAD: ${{ vars.AUTOUPLOAD }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Self-check
+        id: sc
+        run: python -m autopilot.selfcheck
+      - name: Top-up Short (autopilot-facts, live; caps still apply)
+        if: steps.sc.outputs.need_shorts != '0' && steps.sc.outputs.need_shorts != '' && (github.event_name == 'schedule' || inputs.topup)
+        run: gh workflow run autopilot-facts.yml -R "$GITHUB_REPOSITORY" -f dry_run=false
+      - name: Top-up long (autopilot-long, live; caps still apply)
+        if: steps.sc.outputs.need_long != '0' && steps.sc.outputs.need_long != '' && (github.event_name == 'schedule' || inputs.topup)
+        run: gh workflow run autopilot-long.yml -R "$GITHUB_REPOSITORY" -f dry_run=false -f slot=${{ steps.sc.outputs.long_slot }}
+      - name: Telegram if the self-check itself broke
+        if: failure()
+        run: python -c "from autopilot import tg; tg.alert('selfcheck-crash-${{ github.run_id }}', 'self-check workflow fail hua (run ${{ github.run_id }}). YouTube token ya GitHub API check karo.')"

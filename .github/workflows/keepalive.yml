@@ -1,0 +1,40 @@
+name: keepalive
+# GitHub disables scheduled workflows after 60 days without repository activity. Autopilot state commits
+# normally keep the repo active; this is the safety net (owner 4 Dec 2026): weekly, if the last commit on
+# main is older than 30 days, commit a timestamp to .github/keepalive, and re-enable any disabled cron workflow.
+on:
+  schedule:
+    - cron: "0 5 * * 1"     # Monday 10:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Commit if repo is quiet (> 30 days)
+        run: |
+          LAST=$(git log -1 --format=%ct); AGE=$(( ($(date +%s) - LAST) / 86400 ))
+          echo "last commit $AGE days ago"
+          if [ "$AGE" -ge 30 ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            date -u +%FT%TZ > .github/keepalive
+            git config user.name CricketKaand; git config user.email CricketKaand@users.noreply.github.com
+            git add .github/keepalive && git commit -q -m "keepalive [skip ci]" && git push -q origin HEAD:main && echo "keepalive committed"
+          fi
+      - name: Re-enable disabled cron workflows
+        run: |
+          for wf in autopilot-morning.yml autopilot-facts.yml autopilot-long.yml autopilot-nomiss.yml autopilot-guard.yml \
+                    autopilot-match.yml autopilot-selfcheck.yml omni-prerender.yml backup.yml; do
+            st=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/$wf" --jq .state 2>/dev/null || echo missing)
+            echo "$wf $st"
+            if [ "$st" != "active" ] && [ "$st" != "missing" ]; then gh workflow enable "$wf" -R "$GITHUB_REPOSITORY" && echo "  -> enabled"; fi
+          done
