@@ -27,6 +27,10 @@ on:
       retention_days:
         type: number
         default: 2
+      squad_fixture:
+        description: "dry-run tests only: data/squad_test_fixture.json for the squad plan"
+        type: string
+        default: ""
     outputs:
       n:
         value: ${{ jobs.plan.outputs.n }}
@@ -43,6 +47,7 @@ jobs:
       chunks: ${{ steps.p.outputs.chunks }}
     env:
       AP_MORNING_MAX: ${{ inputs.morning_max }}
+      AP_SQUAD_FIXTURE: ${{ inputs.squad_fixture }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

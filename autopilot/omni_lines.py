@@ -124,12 +124,21 @@ def lines_prerender():
     return out
 
 
+def lines_squad():
+    from . import squad as S
+    fx = os.environ.get("AP_SQUAD_FIXTURE")
+    found = S.jload(fx, None) if fx else (S.jload(S.OUT, None) or S.find())
+    if found and not fx:
+        json.dump(found, open(S.OUT, "w"), ensure_ascii=False)
+    return _say(S.build_spec(found)) if found else []
+
+
 def plan_lines(modes):
     out = []
     for m in modes:
         try:
             out += {"facts": lines_facts, "nomiss": lambda: lines_facts(1), "morning": lines_morning,
-                    "long": lines_long, "prerender": lines_prerender}[m]()
+                    "long": lines_long, "prerender": lines_prerender, "squad": lines_squad}[m]()
         except Exception as e:
             import traceback
             log("omni plan", m, "failed", type(e).__name__, e); log(traceback.format_exc())

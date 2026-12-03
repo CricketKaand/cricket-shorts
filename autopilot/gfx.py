@@ -259,6 +259,19 @@ class GfxRenderer:
                 d.text((cx, yc), o, font=f, fill=(24, 8, 4, int(255 * q)), anchor="mm")
                 img.alpha_composite(lay)
             self.tx(img, sc.get("footer", "COMMENT KARO"), self.head, 70, c["acc"], self.CX, Y(0.92), a=ease((lt - 1.0) / 0.3))
+        elif typ == "names":   # squad list (4 Dec 2026): 2 columns, up to 18 names, tagged (C)/(VC)/NEW
+            self.tx(img, sc.get("head", ""), self.head, 110 if not self.long else 100, c["acc"], self.CX, Y(0.05), a=a0, stroke=3)
+            names = sc.get("names", [])[:18]; hl = set(sc.get("hl", []))
+            rows = (len(names) + 1) // 2; step = min(92, (Hh * 0.86) / max(1, rows))
+            colw = (self.X1 - self.X0) / 2
+            for i, nm in enumerate(names):
+                q = ease((lt - 0.2 - i * 0.07) / 0.25)
+                if q <= 0:
+                    continue
+                col, row = i % 2, i // 2
+                x = self.X0 + col * colw + 10; y = Y(0.14) + row * step + step / 2
+                self.tx(img, str(nm).upper(), self.body, 44 if not self.long else 40, c["acc2"] if i in hl else c["text"],
+                        x, y, a=q, maxw=colw - 20, anchor="lm")
         else:   # text
             self.tx(img, sc.get("head", ""), self.head, 150 if not self.long else 140, c["acc"], self.CX, Y(0.25), a=a0, stroke=3)
             for i, line in enumerate(sc.get("body", [])[:4]):

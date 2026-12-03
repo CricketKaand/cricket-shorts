@@ -405,7 +405,8 @@ def main(argv):
         if mode == "plan":
             return mode_plan(argv[1])
         fn = {"morning": mode_morning, "morning-direct": lambda: mode_morning(direct=True), "facts": mode_facts,
-              "match": mode_match, "nomiss": mode_nomiss, "long": mode_long, "guard": mode_guard, "selftest": mode_selftest,
+              "match": mode_match, "nomiss": mode_nomiss, "long": mode_long,
+              "squad": lambda: __import__("autopilot.squad", fromlist=["x"]).run(), "guard": mode_guard, "selftest": mode_selftest,
               "fixtures": lambda: __import__("autopilot.match", fromlist=["x"]).refresh_fixtures()}[mode]
         fn()
     except SystemExit:

@@ -70,7 +70,7 @@ def check_content(spec, built, slot=""):
         raise GateError(f"duration {built['duration']} s out of range {lo:.0f}-{hi:.0f} s")
 
 
-def check_gates(spec, built, reserve=0, ch=None, slot=""):
+def check_gates(spec, built, reserve=0, ch=None, slot="", kind_cap=True):
     if kill_switch():
         raise SkipGate("autoupload is OFF (config/autoupload or repo variable AUTOUPLOAD)")
     check_content(spec, built, slot)
@@ -80,7 +80,7 @@ def check_gates(spec, built, reserve=0, ch=None, slot=""):
     # per-kind caps (owner 27 Nov: 4 Shorts incl. recaps + 2 long = 6/day, YouTube quota)
     k = kind_count_today(long)
     cap = C.MAX_LONG_PER_DAY if long else C.MAX_SHORTS_PER_DAY
-    if k + 1 > cap - (0 if long else reserve):
+    if kind_cap and k + 1 > cap - (0 if long else reserve):     # kind_cap=False: breaking news (squad), total cap only
         raise SkipGate(f"{'long' if long else 'shorts'} cap: {k} today, cap {cap}, reserve {reserve}")
     ch = ch or open_channel()
     n = uploads_today_count(ch)
@@ -127,9 +127,9 @@ def set_thumb(ch, video_id, png):
         return False, f"HTTP {e.code} {msg}"[:200]
 
 
-def upload(spec, built, slot, publish_at=None, reserve=0, ch=None):
-    """Upload one built Short. slot: facts|morning|recap|nomiss. Returns video id or raises GateError."""
-    ch = check_gates(spec, built, reserve, ch, slot)
+def upload(spec, built, slot, publish_at=None, reserve=0, ch=None, kind_cap=True):
+    """Upload one built Short. slot: facts|morning|recap|nomiss|squad-*. Returns video id or raises GateError."""
+    ch = check_gates(spec, built, reserve, ch, slot, kind_cap=kind_cap)
     meta = built["meta"]
     try:
         res = _insert(ch, built["mp4"], meta, publish_at)

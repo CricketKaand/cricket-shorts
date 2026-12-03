@@ -1,0 +1,128 @@
+name: autopilot-squad-sl
+# One-off (owner 4 Dec 2026): India senior men's ODI/T20I squad for the Sri Lanka home series (13-27 Dec).
+# Every 30 min on 4 Dec 2026 IST only: 2-source check (BCCI + Cricbuzz/ESPNcricinfo) -> one Hinglish text-graphics
+# Short (no photos/footage), OmniVoice narrator (Madhur fallback), public right away (total 6/day cap), Telegram link.
+# Disables itself after the upload or once the IST date is past 4 Dec 2026.
+on:
+  schedule:
+    - cron: "*/30 18-23 3 12 *"   # 4 Dec 00:00-05:29 IST
+    - cron: "*/30 0-19 4 12 *"    # 4 Dec 05:30 IST -> 5 Dec 01:29 IST (date check disables)
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "render only (uses data/squad_test_fixture.json when no real squad yet)"
+        type: boolean
+        default: true
+      tts:
+        description: "omnivoice | madhur (empty = repo variable SHORTS_TTS)"
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: autopilot-squad-sl
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      found: ${{ steps.c.outputs.found }}
+    env:
+      AP_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Date window (4 Dec 2026 IST only)
+        id: d
+        run: |
+          D=$(TZ=Asia/Kolkata date +%F); echo "IST date $D"
+          if [ "$D" \> "2026-12-04" ]; then
+            echo "past 4 Dec 2026 IST -> disabling this workflow"
+            gh workflow disable autopilot-squad-sl.yml -R "$GITHUB_REPOSITORY" || true
+            echo "late=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Squad announced? (2 sources)
+        id: c
+        if: steps.d.outputs.late != '1'
+        run: |
+          python -m autopilot.squad check
+          if [ "$AP_DRY_RUN" = "1" ] && ! grep -q "found=1" "$GITHUB_OUTPUT"; then echo "dry-run: test fixture"; echo "found=1" >> "$GITHUB_OUTPUT"; fi
+
+  voice:
+    needs: check
+    if: ${{ needs.check.outputs.found == '1' && (github.event_name == 'workflow_dispatch' && inputs.tts != '' && inputs.tts || vars.SHORTS_TTS || 'omnivoice') == 'omnivoice' }}
+    uses: ./.github/workflows/omni-matrix.yml
+    with:
+      modes: "squad"
+      prefix: squad
+      min_per: 1
+      squad_fixture: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'data/squad_test_fixture.json' || '' }}
+    secrets: inherit
+
+  run:
+    needs: [check, voice]
+    if: ${{ !cancelled() && needs.check.outputs.found == '1' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      AP_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
+      AP_SQUAD_FIXTURE: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && 'data/squad_test_fixture.json' || '' }}
+      AUTOUPLOAD: ${{ vars.AUTOUPLOAD }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+      SHORTS_TTS: ${{ github.event_name == 'workflow_dispatch' && inputs.tts != '' && inputs.tts || vars.SHORTS_TTS || 'omnivoice' }}
+      OMNI_TIMEOUT_SHORT: "900"
+      OMNI_LINE_CACHE: /home/runner/omni-lines
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install render stack
+        uses: ./.github/actions/ap-setup
+      - name: Collect matrix OmniVoice lines
+        if: env.SHORTS_TTS == 'omnivoice'
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: omni-wav-squad-*
+          merge-multiple: true
+          path: ~/omni-lines
+      - name: OmniVoice narrator setup (failure -> Madhur)
+        if: env.SHORTS_TTS == 'omnivoice'
+        continue-on-error: true
+        timeout-minutes: 15
+        uses: ./.github/actions/omni-setup
+        with:
+          voice_key: ${{ secrets.VOICE_KEY }}
+      - name: Build + upload squad Short
+        id: up
+        run: python -m autopilot.run squad
+      - name: Keep dry-run output
+        if: always() && env.AP_DRY_RUN == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: dry-run-squad
+          path: |
+            /tmp/ck_out/**/*.mp4
+            /tmp/ck_out/**/*.png
+            /tmp/ck_out/**/meta.json
+          retention-days: 3
+          if-no-files-found: ignore
+      - name: Save state
+        if: always() && env.AP_DRY_RUN != '1'
+        run: bash .github/actions/ap-setup/commit_state.sh squad
+      - name: Done -> disable this one-off workflow
+        if: success() && env.AP_DRY_RUN != '1' && steps.up.outputs.video_id != ''
+        run: gh workflow disable autopilot-squad-sl.yml -R "$GITHUB_REPOSITORY" || true

@@ -1,0 +1,15 @@
+{
+ "_comment": "India's previous senior men's squads before the Sri Lanka home series (Dec 2026), for NEW / DROPPED in autopilot/squad.py. main = the last full squad (dropped is counted against it); also = other recent squad members (a player in main or also is not 'new').",
+ "ODI": {
+  "series": "India tour of New Zealand, ODIs Nov 2026",
+  "main": ["Shubman Gill", "Rohit Sharma", "Virat Kohli", "Shreyas Iyer", "KL Rahul", "Axar Patel", "Naman Dhir", "Anshul Kamboj", "Gurnoor Brar", "Ruturaj Gaikwad", "Arshdeep Singh", "Ishan Kishan", "Mohammed Siraj", "Kuldeep Yadav", "Nitish Kumar Reddy"],
+  "also": ["Tilak Varma", "Auqib Nabi", "Kumar Kushagra", "Yash Thakur", "Prasidh Krishna"],
+  "sources": ["https://www.bcci.tv/news/article/india-and-india-a-squad-updates-for-new-zealand-tour", "http://sports.ndtv.com/cricket/indias-odi-and-test-squads-for-new-zealand-tour-who-is-in-who-is-out-12197620"]
+ },
+ "T20I": {
+  "series": "India tour of New Zealand, T20Is Oct-Nov 2026",
+  "main": ["Shreyas Iyer", "Abhishek Sharma", "Sanju Samson", "Vaibhav Sooryavanshi", "Ishan Kishan", "Tilak Varma", "Axar Patel", "Shivam Dube", "Nitish Kumar Reddy", "Naman Dhir", "Prince Yadav", "Mayank Yadav", "Arshdeep Singh", "Bhuvneshwar Kumar", "Varun Chakaravarthy", "Kuldeep Yadav"],
+  "also": [],
+  "sources": ["https://www.icc-cricket.com/news/fast-bowler-returns-as-india-name-new-zealand-t20i-squad", "https://www.sportingnews.com/in/cricket/news/india-tour-new-zealand-schedule-results-squads-live-stream-tv-channel/02c82d8dd12da8a7016ecfaf"]
+ }
+}

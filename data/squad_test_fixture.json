@@ -1,0 +1,195 @@
+{
+ "_comment": "DRY-RUN TEST ONLY (AP_SQUAD_FIXTURE with AP_DRY_RUN=1): predicted squads from khelnow.com, never uploaded",
+ "squads": {
+  "ODI": [
+   {
+    "name": "Shubman Gill",
+    "c": true,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Shreyas Iyer",
+    "c": false,
+    "vc": true,
+    "wk": false
+   },
+   {
+    "name": "Rohit Sharma",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Virat Kohli",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Yashasvi Jaiswal",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "KL Rahul",
+    "c": false,
+    "vc": false,
+    "wk": true
+   },
+   {
+    "name": "Ishan Kishan",
+    "c": false,
+    "vc": false,
+    "wk": true
+   },
+   {
+    "name": "Nitish Kumar Reddy",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Axar Patel",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Washington Sundar",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Jasprit Bumrah",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Mohammed Siraj",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Arshdeep Singh",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Harshit Rana",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Kuldeep Yadav",
+    "c": false,
+    "vc": false,
+    "wk": false
+   }
+  ],
+  "T20I": [
+   {
+    "name": "Shreyas Iyer",
+    "c": true,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Tilak Varma",
+    "c": false,
+    "vc": true,
+    "wk": false
+   },
+   {
+    "name": "Abhishek Sharma",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Vaibhav Sooryavanshi",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Naman Dhir",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Sanju Samson",
+    "c": false,
+    "vc": false,
+    "wk": true
+   },
+   {
+    "name": "Ishan Kishan",
+    "c": false,
+    "vc": false,
+    "wk": true
+   },
+   {
+    "name": "Axar Patel",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Shivam Dube",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Nitish Kumar Reddy",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Arshdeep Singh",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Bhuvneshwar Kumar",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Prince Yadav",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Kuldeep Yadav",
+    "c": false,
+    "vc": false,
+    "wk": false
+   },
+   {
+    "name": "Varun Chakaravarthy",
+    "c": false,
+    "vc": false,
+    "wk": false
+   }
+  ]
+ },
+ "sources": [
+  "https://khelnow.com/cricket/india-predicted-squad-sri-lanka-odis-202612",
+  "https://khelnow.com/cricket/india-predicted-squad-sri-lanka-t20is-202612"
+ ],
+ "primary": "TEST",
+ "confirm": "TEST"
+}
