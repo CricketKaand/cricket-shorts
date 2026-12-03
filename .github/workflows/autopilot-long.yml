@@ -3,8 +3,8 @@ name: autopilot-long
 # rendered ~18:45 IST -> publishAt 19:30 IST (private + scheduled; public right away if the slot is too close).
 on:
   schedule:
-    - cron: "15 2 * * *"    # 07:45 IST (am slot)
-    - cron: "15 13 * * *"   # 18:45 IST (pm slot)
+    - cron: "0 2 * * *"     # 07:30 IST (am slot; earlier for the OmniVoice matrix, 4 Dec)
+    - cron: "0 13 * * *"    # 18:30 IST (pm slot)
   workflow_dispatch:
     inputs:
       tts:
@@ -45,7 +45,7 @@ jobs:
     timeout-minutes: 60
     env:
       AP_DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '0' }}
-      AP_LONG_SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot || (github.event.schedule == '15 2 * * *' && 'am' || 'pm') }}
+      AP_LONG_SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot || (github.event.schedule == '0 2 * * *' && 'am' || 'pm') }}
       AP_PUBLISH_AT: ${{ github.event_name == 'workflow_dispatch' && inputs.publish_at || '' }}
       AUTOUPLOAD: ${{ vars.AUTOUPLOAD }}
       YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

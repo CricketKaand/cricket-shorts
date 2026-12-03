@@ -203,8 +203,13 @@ def build_spec(found):
                        "hl": [i for i, p in enumerate(lst) if p["c"] or p["vc"] or p["name"] in new],
                        "say": f"ये रहा पूरा {FMT_HI[f]} स्क्वॉड, स्क्रीन पर." + (" नाम देखो, किसकी जगह पक्की हुई." if not new else "")})
         if prev_main:
-            body = ([f"NAYE: {', '.join(_short(n) for n in new[:4])}"] if new else ["NAYA NAAM: KOI NAHI"]) + \
-                   ([f"BAHAR: {', '.join(_short(n) for n in dropped[:4])}"] if dropped else ["BAHAR: KOI NAHI"])
+            def two(lbl, ns):
+                ns = [n if n.split()[-1].lower() in ("yadav", "sharma", "singh", "kumar", "patel", "reddy", "iyer") else n.split()[-1]
+                      for n in ns[:4]]
+                if not ns:
+                    return [f"{lbl}: KOI NAHI"]
+                return [f"{lbl}: {', '.join(ns[:2])}"] + ([f"+ {', '.join(ns[2:4])}"] if ns[2:] else [])
+            body = two("IN", new) + two("OUT", dropped)
             say = (f"{FMT_HI[f]} में नए नाम: " + ", ".join(_hi(n) for n in new[:4]) + ". " if new else f"{FMT_HI[f]} में कोई नया नाम नहीं. ") + \
                   ("बाहर हुए: " + ", ".join(_hi(n) for n in dropped[:4]) + "." if dropped else "पिछली टीम से कोई बाहर नहीं.")
             scenes.append({"type": "text", "head": "IN / OUT", "body": body, "say": say})
