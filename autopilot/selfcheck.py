@@ -65,6 +65,8 @@ def main():
     gh_out("need_shorts", str(need_s)); gh_out("need_long", str(need_l))
     done_slots = {u.get("slot") for u in P.log_uploads() if u.get("uploaded_at", "")[:10] == today and u.get("video_id")}
     gh_out("long_slot", "am" if "long-am" not in done_slots else "pm")
+    if C.now_ist().hour < 21:              # manual/early run: day not over, no upload alarm
+        log("before 21:00 IST: upload shortfall not alarmed"); need_s = need_l = 0
     if need_s or need_l:
         probs.append(f"aaj sirf {s_today} Shorts + {l_today} long gaye -> top-up chalu (facts x{min(need_s, 1)}, long x{min(need_l, 1)})")
 
@@ -102,7 +104,9 @@ def main():
                  f"fact bank: sirf {len(unused)} naye facts bache (~{runway:.0f} din). Uske baad purane facts rotation me (LRU) dobara aayenge. data/facts.json me naye facts add karo.")
 
     if probs:
-        tg.alert(f"selfcheck-{today}", "22:00 self-check:\n- " + "\n- ".join(probs), once=True)
+        for p_ in probs:
+            log("PROBLEM:", p_)
+        tg.alert(f"selfcheck-{today}-{C.now_ist().hour}", "self-check:\n- " + "\n- ".join(probs), once=True)
         summary("**self-check problems:**\n" + "\n".join("- " + p for p in probs))
     else:
         summary("self-check: all OK")
