@@ -64,7 +64,7 @@ def _ranked(day, exclude, news, squad):
     return r
 
 
-def lines_facts(n=2, news=None, squad=None):
+def lines_facts(n=3, news=None, squad=None):
     """facts / nomiss: the top ranked fact + (n-1) gate backups."""
     from . import factspec as F
     if news is None:
@@ -89,8 +89,9 @@ def lines_morning(news=None, squad=None, max_days=None):
         r = F.rank(d, exclude, news, squad)
         if not r:
             break
-        f, ann = r[0]
-        out += _say(F.to_spec(f, anniversary=ann)); exclude.add(f["id"])
+        for f, ann in r[:2]:                    # top pick + runner-up (news can shift the ranking between plan and run)
+            out += _say(F.to_spec(f, anniversary=ann))
+        exclude.add(r[0][0]["id"])
     log("omni plan morning: days", [d.isoformat() for d in missing[:max(1, b)]])
     return out
 
@@ -132,6 +133,12 @@ def lines_squad():
 
 def plan_lines(modes):
     out = []
+    if set(modes) & {"facts", "nomiss", "morning", "prerender"}:
+        try:                                    # same fixtures the run will see (current-squad ranking bonus)
+            from .run import fixtures_fresh
+            fixtures_fresh(12)
+        except Exception as e:
+            log("omni plan: fixtures refresh failed", type(e).__name__)
     for m in modes:
         try:
             out += {"facts": lines_facts, "nomiss": lambda: lines_facts(1), "morning": lines_morning,
