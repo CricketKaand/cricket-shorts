@@ -990,5 +990,33 @@
    "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1970%E2%80%9371"
   ]
+ },
+ {
+  "video_id": "R2KIKFR3tGs",
+  "id": "rohit35",
+  "slot": "facts17",
+  "title": "35 gend mein century: Rohit Sharma ka Indore toofan",
+  "uploaded_at": "2026-12-04T18:14+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 20.4,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "bebas_poppins",
+   "background": "halftone_dots",
+   "transition": "slide_wipe",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:copper/BebasNeue-Regular.ttf/sharp/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2017%E2%80%9318",
+   "https://timesofindia.indiatimes.com/sports/cricket/sri-lanka-in-india/live-updates-india-v-sri-lanka-2nd-t20i/articleshow/62210144.cms"
+  ]
  }
 ]
