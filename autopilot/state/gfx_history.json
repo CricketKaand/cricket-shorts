@@ -286,5 +286,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "long-auto-test-2026-12-04",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

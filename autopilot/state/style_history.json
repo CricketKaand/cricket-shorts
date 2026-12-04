@@ -516,5 +516,19 @@
    "layout": "centered_big",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "video": "long-auto-test-2026-12-04",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "anton_mont",
+   "background": "pitch_stripes",
+   "transition": "zoom_punch",
+   "caption": "neon_glow",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
