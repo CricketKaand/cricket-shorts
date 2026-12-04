@@ -1061,5 +1061,33 @@
    "https://www.icc-cricket.com/news/rohits-third-double-ton-powers-india-to-victory",
    "https://www.espncricinfo.com/series/sl-in-india-2017-18-1122718/india-vs-sri-lanka-2nd-odi-1122727/match-report"
   ]
+ },
+ {
+  "video_id": "n-5oEIXpzP8",
+  "id": "squad-sl-2026-12-04",
+  "slot": "squad-sl",
+  "title": "IND vs SL squad aa gaya! ODI: Gill (C), T20I: Iyer (C)",
+  "uploaded_at": "2026-12-04T20:45+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 41.8,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "slide_wipe",
+   "caption": "pop_bounce",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "am_f_c_g_100"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://www.bcci.tv/news/article/indias-squads-for-muthoot-fincorp-white-ball-series-against-sl-announced",
+   "https://www.cricbuzz.com/cricket-news/141163/bumrah-jadeja-return-for-sri-lanka-odis"
+  ]
  }
 ]

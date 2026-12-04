@@ -558,5 +558,19 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "video": "squad-sl-2026-12-04",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "slide_wipe",
+   "caption": "pop_bounce",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

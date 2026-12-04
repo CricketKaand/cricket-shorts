@@ -304,5 +304,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "squad-sl-2026-12-04",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]
