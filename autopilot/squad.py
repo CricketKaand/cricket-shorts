@@ -43,8 +43,8 @@ def _is_target(s, strict=True):
     if BAD.search(s.replace(" ", "-")) or BAD.search(s):
         return False
     if strict:
-        return "squad" in s and "sri lanka" in s
-    return bool(re.search(r"squad|named|picked|select|announc|to lead|captain|recall|call up|retained|axed|dropped", s)) and \
+        return "squad" in s and ("sri lanka" in s or bool(re.search(r"\bsl\b", s)))
+    return bool(re.search(r"squad|named|picked|select|announc|to lead|captain|recall|call up|retained|axed|dropped|return|comeback|snubbed|left out", s)) and \
         bool(re.search(r"sri lanka|\bsl\b|india", s))
 
 
