@@ -14,7 +14,11 @@ CHANNEL_ID = "UCyRNiP_aQwCi_6WPwYZ4Ouw"      # Cricket Kaand. NEVER CrikYug.
 CHANNEL_NAME_MUST_CONTAIN = "kaand"           # second guard on the channel title (lowercase match)
 MAX_UPLOADS_PER_DAY = 6                       # counted on the channel itself, IST day (quota 10k / ~1,600 per upload)
 MAX_SHORTS_PER_DAY = 4                        # fact Shorts + match recaps (a recap replaces a fact Short)
-MAX_LONG_PER_DAY = 2                          # long 16:9 videos (08:30 + 19:30 IST)
+MAX_LONG_PER_DAY = 2
+# Owner 4 Dec 2026: koi fact repeat NAHI (no rotation). Fact bank 18 Dec tak chale isliye fact Shorts max 2/day tab tak.
+NO_REUSE = True
+FACT_DAILY_CAP = 2
+FACT_CAP_UNTIL = "2026-12-18"                          # long 16:9 videos (08:30 + 19:30 IST)
 MIN_SOURCES = 2                               # every upload needs >= 2 source URLs
 KILL_SWITCH_FILE = os.path.join(ROOT, "config", "autoupload")   # file content "off" stops all uploads
 # A repo variable AUTOUPLOAD=off (Settings > Variables) also stops uploads (passed in as env AUTOUPLOAD).

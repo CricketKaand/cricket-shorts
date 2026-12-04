@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-04",
  "note": "Every fact double-sourced; numbers checked on both pages (see verify).",
  "facts": [
   {
@@ -4595,6 +4595,794 @@
       "NAHI"
      ],
      "say": "तुम्हें कोहली की कौन सी टेस्ट पारी सबसे अच्छी लगी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "kumble619",
+   "topic": "Kumble 619 Test wickets",
+   "date": "2008-11-02",
+   "format": "TEST",
+   "players": [
+    "Anil Kumble"
+   ],
+   "keywords": [
+    "Kumble",
+    "Test wickets"
+   ],
+   "title": "619 Test wicket: Kumble ka record aaj bhi India mein No.1",
+   "summary": "Anil Kumble ne 132 Test mein 619 wicket liye, kisi bhi Indian ke sabse zyada. Nov 2008 mein retire hue.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anil_Kumble",
+    "https://en.wikipedia.org/wiki/List_of_India_Test_cricket_records"
+   ],
+   "verify": {
+    "both": [
+     "619"
+    ]
+   },
+   "tags": [
+    "Anil Kumble",
+    "Kumble 619",
+    "most Test wickets India",
+    "Jumbo",
+    "अनिल कुंबले",
+    "टेस्ट विकेट"
+   ],
+   "hashtags": [
+    "#AnilKumble",
+    "#TestCricket"
+   ],
+   "badge": "JUMBO 619",
+   "thumb": {
+    "top": "KUMBLE",
+    "big": "619",
+    "bottom": "TEST WICKET"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "INDIA KA NO.1 WICKET TAKER",
+     "big": "619",
+     "sub": "ANIL KUMBLE",
+     "say": "टेस्ट में भारत के लिए सबसे ज़्यादा विकेट. 619. अनिल कुंबले.",
+     "cap": "*619* wicket",
+     "caption": "hook",
+     "stamp": "RECORD"
+    },
+    {
+     "type": "text",
+     "head": "JUMBO",
+     "body": [
+      "LEG-SPIN, PAR TEZ",
+      "18 SAAL KA CAREER"
+     ],
+     "say": "तेज़ लेग स्पिन, और अठारह साल का करियर."
+    },
+    {
+     "type": "stat",
+     "kicker": "ANIL KUMBLE",
+     "big": "619",
+     "unit": "WICKET",
+     "sub": "Test cricket",
+     "say": "कुंबले ने टेस्ट में 619 विकेट लिए.",
+     "cap": "*619* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "NOV 2008",
+     "body": [
+      "DELHI MEIN ALVIDA"
+     ],
+     "say": "नवंबर 2008 में उन्होंने टेस्ट क्रिकेट को अलविदा कहा."
+    },
+    {
+     "type": "cta",
+     "question": "KAUN TODEGA?",
+     "options": [
+      "BUMRAH",
+      "KOI NAHI"
+     ],
+     "say": "क्या कोई भारतीय ये रिकॉर्ड तोड़ पाएगा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "ashwin537",
+   "topic": "Ashwin 537 Test wickets",
+   "date": "2024-12-18",
+   "format": "TEST",
+   "players": [
+    "Ravichandran Ashwin"
+   ],
+   "keywords": [
+    "Ashwin",
+    "Test wickets"
+   ],
+   "title": "537 wicket ke baad Ashwin ka achanak alvida",
+   "summary": "R Ashwin ne 537 Test wicket ke saath Dec 2024 mein international cricket chhoda. India mein sirf Kumble (619) aage.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ravichandran_Ashwin",
+    "https://en.wikipedia.org/wiki/List_of_India_Test_cricket_records"
+   ],
+   "verify": {
+    "both": [
+     "537"
+    ]
+   },
+   "tags": [
+    "Ravichandran Ashwin",
+    "Ashwin 537",
+    "Ashwin retirement",
+    "Test wickets India",
+    "अश्विन",
+    "टेस्ट विकेट"
+   ],
+   "hashtags": [
+    "#Ashwin",
+    "#TestCricket"
+   ],
+   "badge": "ASH 537",
+   "thumb": {
+    "top": "ASHWIN",
+    "big": "537",
+    "bottom": "TEST WICKET"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ACHANAK ALVIDA",
+     "big": "537",
+     "sub": "R ASHWIN • 2024",
+     "say": "537 टेस्ट विकेट, और फिर अचानक अलविदा. आर अश्विन.",
+     "cap": "*537* wicket",
+     "caption": "hook",
+     "stamp": "LEGEND"
+    },
+    {
+     "type": "text",
+     "head": "DEC 2024",
+     "body": [
+      "AUSTRALIA SERIES KE BEECH",
+      "RETIREMENT"
+     ],
+     "say": "दिसंबर 2024, ऑस्ट्रेलिया सीरीज़ के बीच में ही रिटायरमेंट."
+    },
+    {
+     "type": "versus",
+     "left": [
+      "KUMBLE",
+      "619"
+     ],
+     "right": [
+      "ASHWIN",
+      "537"
+     ],
+     "note": "India ke top 2",
+     "say": "भारत में उनसे आगे सिर्फ़ कुंबले हैं, 619 के साथ."
+    },
+    {
+     "type": "stat",
+     "kicker": "R ASHWIN",
+     "big": "537",
+     "unit": "WICKET",
+     "sub": "Test career",
+     "say": "अश्विन के टेस्ट में 537 विकेट.",
+     "cap": "*537* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "BEST OFF-SPINNER?",
+     "options": [
+      "ASHWIN",
+      "HARBHAJAN"
+     ],
+     "say": "भारत का बेस्ट ऑफ स्पिनर कौन? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "gavaskar10k",
+   "topic": "Gavaskar first to 10000 Test runs",
+   "date": "1987-03-07",
+   "format": "TEST",
+   "players": [
+    "Sunil Gavaskar"
+   ],
+   "keywords": [
+    "Gavaskar",
+    "10000"
+   ],
+   "title": "Duniya ka pehla 10,000 Test run: Sunny Gavaskar",
+   "summary": "March 1987, Ahmedabad. Sunil Gavaskar Pakistan ke khilaaf 10,000 Test run tak pahunchne wale duniya ke pehle batter bane.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+    "https://en.wikipedia.org/wiki/List_of_Test_cricket_records"
+   ],
+   "verify": {
+    "both": [
+     "Gavaskar"
+    ],
+    "wiki": [
+     "10,000",
+     "1987"
+    ]
+   },
+   "tags": [
+    "Sunil Gavaskar",
+    "Gavaskar 10000",
+    "first 10000 Test runs",
+    "Little Master",
+    "सुनील गावस्कर",
+    "10000 रन"
+   ],
+   "hashtags": [
+    "#SunilGavaskar",
+    "#TestCricket"
+   ],
+   "badge": "SUNNY",
+   "thumb": {
+    "top": "GAVASKAR",
+    "big": "10,000",
+    "bottom": "PEHLI BAAR"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "DUNIYA MEIN PEHLI BAAR",
+     "big": "10,000",
+     "sub": "SUNIL GAVASKAR",
+     "say": "टेस्ट क्रिकेट में दस हज़ार रन. दुनिया में सबसे पहले एक भारतीय.",
+     "cap": "*10,000* run",
+     "caption": "hook",
+     "stamp": "HISTORY"
+    },
+    {
+     "type": "text",
+     "head": "MARCH 1987",
+     "body": [
+      "AHMEDABAD",
+      "INDIA vs PAKISTAN"
+     ],
+     "say": "मार्च 1987, अहमदाबाद. सामने पाकिस्तान."
+    },
+    {
+     "type": "text",
+     "head": "BINA HELMET",
+     "body": [
+      "WEST INDIES KE TEZ GENDBAAZ",
+      "LITTLE MASTER"
+     ],
+     "say": "उस दौर के सबसे तेज़ गेंदबाज़, और सामने लिटिल मास्टर."
+    },
+    {
+     "type": "stat",
+     "kicker": "SUNIL GAVASKAR",
+     "big": "10,000",
+     "unit": "TEST RUN",
+     "sub": "sabse pehle",
+     "say": "गावस्कर दस हज़ार टेस्ट रन बनाने वाले पहले बल्लेबाज़ बने.",
+     "cap": "*Pehle* batter",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "BEST OPENER?",
+     "options": [
+      "GAVASKAR",
+      "SEHWAG"
+     ],
+     "say": "भारत का बेस्ट टेस्ट ओपनर कौन? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "gavaskar774",
+   "topic": "Gavaskar 774 debut series",
+   "date": "1971-04-18",
+   "format": "TEST",
+   "players": [
+    "Sunil Gavaskar"
+   ],
+   "keywords": [
+    "West Indies",
+    "Gavaskar"
+   ],
+   "title": "Pehli series, 774 run: Gavaskar ka dhamakedar debut",
+   "summary": "1971, West Indies. Sunil Gavaskar ne apni pehli Test series mein 774 run banaye, India ne West Indies mein pehli series jeeti.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1970%E2%80%9371"
+   ],
+   "verify": {
+    "both": [
+     "774"
+    ],
+    "wiki": [
+     "1971"
+    ]
+   },
+   "tags": [
+    "Sunil Gavaskar",
+    "Gavaskar 774",
+    "debut series record",
+    "India in West Indies 1971",
+    "सुनील गावस्कर"
+   ],
+   "hashtags": [
+    "#SunilGavaskar",
+    "#WIvIND"
+   ],
+   "badge": "DEBUT 774",
+   "thumb": {
+    "top": "GAVASKAR",
+    "big": "774",
+    "bottom": "PEHLI SERIES"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "PEHLI HI SERIES MEIN",
+     "big": "774",
+     "sub": "SUNIL GAVASKAR • 1971",
+     "say": "पहली ही टेस्ट सीरीज़ में 774 रन. सुनील गावस्कर.",
+     "cap": "*774* run",
+     "caption": "hook",
+     "stamp": "DEBUT"
+    },
+    {
+     "type": "text",
+     "head": "1971",
+     "body": [
+      "WEST INDIES",
+      "4 TEST"
+     ],
+     "say": "1971, वेस्ट इंडीज़ का दौरा."
+    },
+    {
+     "type": "stat",
+     "kicker": "SUNIL GAVASKAR",
+     "big": "774",
+     "unit": "RUN",
+     "sub": "debut series",
+     "say": "गावस्कर ने उस सीरीज़ में 774 रन ठोके.",
+     "cap": "*774* run",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "SERIES JEET",
+     "body": [
+      "WEST INDIES MEIN PEHLI BAAR"
+     ],
+     "say": "और भारत ने वेस्ट इंडीज़ में पहली बार सीरीज़ जीती."
+    },
+    {
+     "type": "cta",
+     "question": "BEST DEBUT?",
+     "options": [
+      "GAVASKAR",
+      "AUR KOI"
+     ],
+     "say": "भारत का बेस्ट डेब्यू किसका? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "sachindebut",
+   "topic": "Sachin Test debut Karachi 1989",
+   "date": "1989-11-15",
+   "format": "TEST",
+   "players": [
+    "Sachin Tendulkar"
+   ],
+   "keywords": [
+    "Pakistan",
+    "Sachin",
+    "Karachi"
+   ],
+   "title": "16 saal ka Sachin, Karachi 1989: jahan se sab shuru hua",
+   "summary": "15 Nov 1989, Karachi. 16 saal ke Sachin Tendulkar ne Pakistan ke khilaaf Test debut kiya. Saamne Imran, Wasim, Waqar.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Pakistan_in_1989%E2%80%9390"
+   ],
+   "verify": {
+    "both": [
+     "Karachi",
+     "Tendulkar"
+    ],
+    "wiki": [
+     "1989"
+    ]
+   },
+   "tags": [
+    "Sachin Tendulkar",
+    "Sachin debut",
+    "Karachi 1989",
+    "India vs Pakistan 1989",
+    "सचिन तेंदुलकर",
+    "सचिन डेब्यू"
+   ],
+   "hashtags": [
+    "#SachinTendulkar",
+    "#INDvPAK"
+   ],
+   "badge": "DEBUT 1989",
+   "thumb": {
+    "top": "SACHIN",
+    "big": "16",
+    "bottom": "SAAL KI UMAR"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SIRF 16 SAAL",
+     "big": "16",
+     "sub": "SACHIN • KARACHI 1989",
+     "say": "सोलह साल का लड़का, और सामने पाकिस्तान का पेस अटैक.",
+     "cap": "*16* saal",
+     "caption": "hook",
+     "stamp": "DEBUT"
+    },
+    {
+     "type": "text",
+     "head": "15 NOV 1989",
+     "body": [
+      "KARACHI",
+      "PAKISTAN vs INDIA"
+     ],
+     "say": "15 नवंबर 1989, कराची."
+    },
+    {
+     "type": "text",
+     "head": "SAAMNE KAUN?",
+     "body": [
+      "IMRAN KHAN",
+      "WASIM AKRAM",
+      "WAQAR YOUNIS"
+     ],
+     "say": "सामने इमरान, वसीम और वक़ार."
+    },
+    {
+     "type": "text",
+     "head": "24 SAAL",
+     "body": [
+      "2013 TAK",
+      "GOD OF CRICKET"
+     ],
+     "say": "यहीं से शुरू हुआ चौबीस साल का सफ़र."
+    },
+    {
+     "type": "cta",
+     "question": "SACHIN KA BEST?",
+     "options": [
+      "SHARJAH 1998",
+      "200* 2010"
+     ],
+     "say": "सचिन की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "natwest2002",
+   "topic": "NatWest final 2002 Lord's chase",
+   "date": "2002-07-13",
+   "format": "ODI",
+   "players": [
+    "Mohammad Kaif",
+    "Yuvraj Singh",
+    "Sourav Ganguly"
+   ],
+   "keywords": [
+    "England",
+    "Lord's",
+    "NatWest"
+   ],
+   "title": "326 ka chase, Lord's 2002: Kaif ki pari, Dada ki shirt",
+   "summary": "13 Jul 2002, Lord's. NatWest final mein India ne England ke 326 chase kiye. Mohammad Kaif 87*, phir Ganguly ne balcony par shirt lehrayi.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2002_NatWest_Series",
+    "https://en.wikipedia.org/wiki/Mohammad_Kaif"
+   ],
+   "verify": {
+    "both": [
+     "NatWest"
+    ],
+    "wiki": [
+     "326",
+     "87"
+    ]
+   },
+   "tags": [
+    "NatWest final 2002",
+    "Lord's 2002",
+    "Mohammad Kaif 87",
+    "Ganguly shirt",
+    "India vs England 2002",
+    "नेटवेस्ट फाइनल",
+    "मोहम्मद कैफ"
+   ],
+   "hashtags": [
+    "#NatWest2002",
+    "#ENGvIND"
+   ],
+   "badge": "LORD'S 2002",
+   "thumb": {
+    "top": "LORD'S",
+    "big": "326",
+    "bottom": "CHASE"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "LORD'S PAR CHASE",
+     "big": "326",
+     "sub": "NATWEST FINAL • 2002",
+     "say": "लॉर्ड्स पर 326 का पीछा. और भारत जीत गया.",
+     "cap": "*326* chase",
+     "caption": "hook",
+     "stamp": "CLASSIC"
+    },
+    {
+     "type": "text",
+     "head": "13 JULY 2002",
+     "body": [
+      "LORD'S, LONDON",
+      "ENGLAND vs INDIA"
+     ],
+     "say": "13 जुलाई 2002, लॉर्ड्स. नेटवेस्ट फ़ाइनल."
+    },
+    {
+     "type": "stat",
+     "kicker": "MOHAMMAD KAIF",
+     "big": "87*",
+     "unit": "NOT OUT",
+     "sub": "match winner",
+     "say": "मोहम्मद कैफ़ नाबाद 87.",
+     "cap": "*87* not out",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "BALCONY",
+     "body": [
+      "DADA NE SHIRT LEHRAYI"
+     ],
+     "say": "और फिर गांगुली ने बालकनी पर शर्ट लहरा दी."
+    },
+    {
+     "type": "cta",
+     "question": "BEST CHASE?",
+     "options": [
+      "LORD'S 2002",
+      "AUR KOI"
+     ],
+     "say": "भारत का सबसे यादगार चेज़ कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "dhoni3icc",
+   "topic": "Dhoni three ICC trophies",
+   "date": "2013-06-23",
+   "format": "ODI",
+   "players": [
+    "MS Dhoni"
+   ],
+   "keywords": [
+    "Dhoni",
+    "ICC trophy"
+   ],
+   "title": "Teen ICC trophy, ek captain: Dhoni ka record",
+   "summary": "MS Dhoni ki captaincy mein India ne 2007 T20 World Cup, 2011 World Cup aur 2013 Champions Trophy jeeti.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/MS_Dhoni",
+    "https://en.wikipedia.org/wiki/List_of_India_national_cricket_captains"
+   ],
+   "verify": {
+    "both": [
+     "Dhoni"
+    ],
+    "wiki": [
+     "2007",
+     "2011",
+     "2013"
+    ]
+   },
+   "tags": [
+    "MS Dhoni",
+    "Dhoni captain",
+    "ICC trophies",
+    "Captain Cool",
+    "Champions Trophy 2013",
+    "धोनी कप्तान"
+   ],
+   "hashtags": [
+    "#MSDhoni",
+    "#CaptainCool"
+   ],
+   "badge": "CAPTAIN COOL",
+   "thumb": {
+    "top": "DHONI",
+    "big": "3",
+    "bottom": "ICC TROPHY"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "TEEN ICC TROPHY",
+     "big": "3",
+     "sub": "MS DHONI • CAPTAIN",
+     "say": "एक कप्तान, तीन आईसीसी ट्रॉफ़ी. एमएस धोनी.",
+     "cap": "*3* trophy",
+     "caption": "hook",
+     "stamp": "CAPTAIN"
+    },
+    {
+     "type": "rows",
+     "title": "DHONI KI TROPHY",
+     "rows": [
+      [
+       "2007",
+       "T20 WC"
+      ],
+      [
+       "2011",
+       "WORLD CUP"
+      ],
+      [
+       "2013",
+       "CHAMPIONS TROPHY"
+      ]
+     ],
+     "hl": 2,
+     "say": "2007 टी20 वर्ल्ड कप, 2011 वर्ल्ड कप, 2013 चैंपियंस ट्रॉफ़ी."
+    },
+    {
+     "type": "text",
+     "head": "2011",
+     "body": [
+      "WANKHEDE",
+      "WOH CHHAKKA"
+     ],
+     "say": "और 2011 का वो छक्का, वानखेड़े में."
+    },
+    {
+     "type": "stat",
+     "kicker": "CAPTAIN COOL",
+     "big": "3",
+     "unit": "ICC TITLE",
+     "sub": "teeno format",
+     "say": "तीनों बड़े आईसीसी टाइटल धोनी की कप्तानी में.",
+     "cap": "*Captain* Cool",
+     "caption": "stat"
+    },
+    {
+     "type": "cta",
+     "question": "BEST CAPTAIN?",
+     "options": [
+      "DHONI",
+      "ROHIT"
+     ],
+     "say": "भारत का बेस्ट कप्तान कौन? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": null
+  },
+  {
+   "id": "india1952",
+   "topic": "India first Test win 1952 Madras",
+   "date": "1952-02-10",
+   "format": "TEST",
+   "players": [
+    "Vinoo Mankad"
+   ],
+   "keywords": [
+    "England",
+    "Madras",
+    "first win"
+   ],
+   "title": "1952, Madras: India ki pehli Test jeet ki kahani",
+   "summary": "Feb 1952, Madras. India ne England ko haraakar apni pehli Test jeet darj ki. Vinoo Mankad ki spin ne kamaal kiya.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vinoo_Mankad",
+    "https://en.wikipedia.org/wiki/India_national_cricket_team"
+   ],
+   "verify": {
+    "both": [
+     "1952",
+     "Madras"
+    ]
+   },
+   "tags": [
+    "India first Test win",
+    "1952 Madras",
+    "Vinoo Mankad",
+    "India vs England 1952",
+    "भारत की पहली टेस्ट जीत",
+    "वीनू मांकड़"
+   ],
+   "hashtags": [
+    "#TeamIndia",
+    "#INDvENG"
+   ],
+   "badge": "1952",
+   "thumb": {
+    "top": "PEHLI",
+    "big": "JEET",
+    "bottom": "MADRAS 1952"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "PEHLI TEST JEET",
+     "big": "1952",
+     "sub": "MADRAS • INDIA vs ENGLAND",
+     "say": "भारत की पहली टेस्ट जीत. 1952, मद्रास.",
+     "cap": "*Pehli* jeet",
+     "caption": "hook",
+     "stamp": "HISTORY"
+    },
+    {
+     "type": "text",
+     "head": "20 SAAL KA INTEZAAR",
+     "body": [
+      "1932 SE TEST",
+      "1952 MEIN JEET"
+     ],
+     "say": "1932 से टेस्ट खेल रहे थे, जीत 1952 में मिली."
+    },
+    {
+     "type": "text",
+     "head": "HERO",
+     "body": [
+      "VINOO MANKAD",
+      "LEFT-ARM SPIN"
+     ],
+     "say": "हीरो थे वीनू मांकड़, लेफ़्ट आर्म स्पिन."
+    },
+    {
+     "type": "text",
+     "head": "SAAMNE ENGLAND",
+     "body": [
+      "CHENNAI (TAB MADRAS)"
+     ],
+     "say": "सामने इंग्लैंड, मैदान मद्रास, आज का चेन्नई."
+    },
+    {
+     "type": "cta",
+     "question": "BEST TEST JEET?",
+     "options": [
+      "1952",
+      "GABBA 2021"
+     ],
+     "say": "भारत की सबसे बड़ी टेस्ट जीत कौन सी? कमेंट करो.",
      "cap": "*Comment* karo",
      "caption": "punchline"
     }

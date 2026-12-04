@@ -43,6 +43,8 @@ def rotation_exclude(for_date=None, min_left=4, gaps=(30, 21, 14, 10, 7, 5, 3)):
     """Bank never runs out (owner 4 Dec 2026): unused facts first; once those are gone, facts not used in the
     last N days, N shrinking from 30 to 3 until >= min_left facts are free (least recently used ends up first
     because older ones are always free at the bigger gaps)."""
+    if getattr(C, "NO_REUSE", False):          # owner 4 Dec 2026: never repeat a fact
+        return used_ids()
     for_date = for_date or C.now_ist().date()
     lu = last_used(); ids = [f["id"] for f in facts()]
     if sum(1 for i in ids if i not in lu) >= min_left:

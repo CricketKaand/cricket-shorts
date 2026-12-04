@@ -159,12 +159,21 @@ def ranked_facts():
     if ranked:
         return ranked
     from . import tg
+    if getattr(C, "NO_REUSE", False):          # owner 4 Dec 2026: no repeats; skip the slot instead
+        tg.alert("facts-out-" + C.now_ist().strftime("%Y-%m-%d"), "facts.json ke naye facts khatam: fact Short skip (repeat nahi karte). Naye facts add karo.")
+        return []
     tg.alert("facts-reuse-" + C.now_ist().strftime("%Y-%m"), "facts.json ke saare facts use ho gaye: ab purane facts rotation me dobara (naye facts add karo).")
     return F.rank(C.now_ist().date(), F.rotation_exclude(), news, squad)
 
 
 def fact_upload(slot):
     from . import factspec as F, publish as P
+    today = C.now_ist().date().isoformat()
+    if not dry() and today <= getattr(C, "FACT_CAP_UNTIL", ""):   # stretch the fact bank (owner 4 Dec 2026)
+        from .util import jload
+        n = sum(1 for v in jload(C.USED, {}).values() if v.get("date") == today)
+        if n >= C.FACT_DAILY_CAP:
+            log(f"fact cap: {n} fact Shorts today >= {C.FACT_DAILY_CAP} (until {C.FACT_CAP_UNTIL}), skip"); return None
     ch = None if dry() else P.open_channel()
     ranked = ranked_facts()
     if not ranked:

@@ -15,6 +15,9 @@ from . import config as C
 from .util import log, gh_out, summary
 
 TARGET_SHORTS, TARGET_LONG = 4, 2
+import datetime as _dt
+if _dt.datetime.utcnow().date().isoformat() <= "2026-12-18":
+    TARGET_SHORTS = 2                      # fact cap till 18 Dec (owner 4 Dec 2026: no repeats)
 CRON_WF = ["autopilot-morning.yml", "autopilot-facts.yml", "autopilot-long.yml", "autopilot-nomiss.yml",
            "autopilot-guard.yml", "autopilot-match.yml", "omni-prerender.yml", "autopilot-selfcheck.yml",
            "keepalive.yml"]
