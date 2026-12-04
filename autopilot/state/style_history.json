@@ -530,5 +530,19 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-04",
+  "video": "sachindebut",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bungee_mont",
+   "background": "diagonal_bands",
+   "transition": "whip_pan",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "am_f_c_g_100"
+  }
  }
 ]
