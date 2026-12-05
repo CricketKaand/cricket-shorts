@@ -572,5 +572,19 @@
    "layout": "card_stack",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-05",
+  "video": "long-auto-mix2-2026w49-2026-12-05",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "righteous_bebas",
+   "background": "bokeh_drift",
+   "transition": "whip_pan",
+   "caption": "slide_mask",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]
