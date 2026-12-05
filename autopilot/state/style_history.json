@@ -600,5 +600,19 @@
    "layout": "split_left",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-05",
+  "video": "long-odi-big-scores-2026-12-05",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "righteous_bebas",
+   "background": "radial_streaks",
+   "transition": "rgb_glitch",
+   "caption": "slide_mask",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
  }
 ]

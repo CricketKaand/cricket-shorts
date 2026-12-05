@@ -331,5 +331,14 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "long-odi-big-scores-2026-12-05",
+  "look": {
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]
