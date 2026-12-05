@@ -322,5 +322,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "sachin15921",
+  "look": {
+   "palette": "maroon",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]
