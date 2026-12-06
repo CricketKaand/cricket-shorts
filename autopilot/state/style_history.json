@@ -656,5 +656,19 @@
    "layout": "centered_big",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "video": "long-world-cup-kaand-2026-12-06",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bebas_poppins",
+   "background": "diagonal_bands",
+   "transition": "flash_cut",
+   "caption": "neon_glow",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]
