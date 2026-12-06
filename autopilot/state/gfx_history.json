@@ -340,5 +340,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "long-bowling-kaand-2026-12-06",
+  "look": {
+   "palette": "maroon",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]

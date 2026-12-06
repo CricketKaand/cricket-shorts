@@ -614,5 +614,19 @@
    "layout": "card_stack",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "video": "long-bowling-kaand-2026-12-06",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "staatliches_pop",
+   "background": "pitch_stripes",
+   "transition": "whip_pan",
+   "caption": "pop_bounce",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]
