@@ -1267,5 +1267,33 @@
    "https://en.wikipedia.org/wiki/Yuvraj_Singh",
    "http://news.bbc.co.uk/sport2/hi/cricket/7001054.stm"
   ]
+ },
+ {
+  "video_id": "boeZjEPRLZA",
+  "id": "chetanhat",
+  "slot": "facts13",
+  "title": "World Cup ki pehli hat-trick India ke Chetan Sharma ke naam",
+  "uploaded_at": "2026-12-06T13:59+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 22.6,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "staatliches_pop",
+   "background": "grid_scan",
+   "transition": "whip_pan",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:rust/Staatliches-Regular.ttf/segment/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Chetan_Sharma",
+   "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick"
+  ]
  }
 ]

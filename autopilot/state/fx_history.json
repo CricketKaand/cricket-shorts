@@ -153,5 +153,10 @@
   "date": "2026-12-06",
   "video": "yuvi6",
   "photo_fx": "shape_mask"
+ },
+ {
+  "date": "2026-12-06",
+  "video": "chetanhat",
+  "photo_fx": "cutout_parallax"
  }
 ]

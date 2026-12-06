@@ -358,5 +358,14 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "chetanhat",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]
