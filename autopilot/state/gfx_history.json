@@ -349,5 +349,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "yuvi6",
+  "look": {
+   "palette": "copper",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]

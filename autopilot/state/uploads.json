@@ -1239,5 +1239,33 @@
    "https://en.wikipedia.org/wiki/Chetan_Sharma",
    "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick"
   ]
+ },
+ {
+  "video_id": "KrSgSyXXKrc",
+  "id": "yuvi6",
+  "slot": "morning",
+  "title": "6 gend, 6 chhakke, 12 gend mein 50: Yuvraj vs Broad",
+  "uploaded_at": "2026-12-06T08:52+05:30",
+  "publish_at": "2026-12-07T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 27.6,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bungee_mont",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "underline_sweep",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:copper/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Yuvraj_Singh",
+   "http://news.bbc.co.uk/sport2/hi/cricket/7001054.stm"
+  ]
  }
 ]

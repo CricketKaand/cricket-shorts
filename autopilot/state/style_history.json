@@ -628,5 +628,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-06",
+  "video": "yuvi6",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bungee_mont",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "underline_sweep",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]
