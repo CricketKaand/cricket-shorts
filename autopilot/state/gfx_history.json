@@ -385,5 +385,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "sehwag219",
+  "look": {
+   "palette": "saffron",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]

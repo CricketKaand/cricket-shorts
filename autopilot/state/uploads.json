@@ -1380,5 +1380,33 @@
    "https://en.wikipedia.org/wiki/2025_ICC_Champions_Trophy_final",
    "https://www.icc-cricket.com/tournaments/champions-trophy-2025/news/live-india-and-new-zealand-on-crossroads-in-the-champions-trophy-final"
   ]
+ },
+ {
+  "video_id": "nM2CtPWiQtA",
+  "id": "sehwag219",
+  "slot": "morning",
+  "title": "219 run, 149 gend: jab Sehwag ne Sachin ka record toda",
+  "uploaded_at": "2026-12-07T09:01+05:30",
+  "publish_at": "2026-12-08T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 30.6,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bungee_mont",
+   "background": "halftone_dots",
+   "transition": "flash_cut",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:saffron/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://www.bbc.com/sport/cricket/16090375",
+   "https://www.icc-cricket.com/news/sehwag-breaks-odi-batting-record"
+  ]
  }
 ]

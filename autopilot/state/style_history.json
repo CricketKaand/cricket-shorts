@@ -684,5 +684,19 @@
    "layout": "centered_big",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-07",
+  "video": "sehwag219",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bungee_mont",
+   "background": "halftone_dots",
+   "transition": "flash_cut",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
