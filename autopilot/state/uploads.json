@@ -1337,5 +1337,48 @@
    "https://en.wikipedia.org/wiki/Kapil_Dev",
    "https://www.thehindu.com/sport/cricket/kapils-masterpiece-a-tipping-point-in-indias-sporting-history/article28089383.ece"
   ]
+ },
+ {
+  "video_id": "DcV59PWAyX0",
+  "id": "long-auto-mix1-2026w50-2026-12-07",
+  "slot": "long-am",
+  "title": "India ke 10 sabse bade cricket kaand | Top 10",
+  "uploaded_at": "2026-12-07T08:26+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 251.1,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "music": "am_f_c_g_100",
+   "palette": "maroon",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_NatWest_Series",
+   "https://en.wikipedia.org/wiki/Mohammad_Kaif",
+   "https://en.wikipedia.org/wiki/VVS_Laxman",
+   "https://www.hindustantimes.com/cricket/this-day-in-2001-vvs-laxman-s-epic-stand-with-rahul-dravid-vs-australia/story-HUQxsqFpBSz46wUtjINVLJ.html",
+   "https://en.wikipedia.org/wiki/Irfan_Pathan",
+   "https://www.rediff.com/cricket/interview/how-i-took-that-special-hat-trick-against-pakistan/20200623.htm",
+   "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_knockout_stage",
+   "https://www.icc-cricket.com/tournaments/cricketworldcup/news/india-reach-cricket-world-cup-final-as-kohli-shami-and-iyer-star",
+   "https://en.wikipedia.org/wiki/Ravichandran_Ashwin",
+   "https://en.wikipedia.org/wiki/List_of_India_Test_cricket_records",
+   "https://en.wikipedia.org/wiki/MS_Dhoni",
+   "https://en.wikipedia.org/wiki/List_of_India_national_cricket_captains",
+   "https://en.wikipedia.org/wiki/Karun_Nair",
+   "https://www.indiatoday.in/sports/cricket/story/karun-nair-triple-hundred-india-ve-england-chennai-test-358405-2016-12-19",
+   "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+   "https://en.wikipedia.org/wiki/List_of_Test_cricket_records",
+   "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+   "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Pakistan_in_1989%E2%80%9390",
+   "https://en.wikipedia.org/wiki/2025_ICC_Champions_Trophy_final",
+   "https://www.icc-cricket.com/tournaments/champions-trophy-2025/news/live-india-and-new-zealand-on-crossroads-in-the-champions-trophy-final"
+  ]
  }
 ]

@@ -670,5 +670,19 @@
    "layout": "card_stack",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-07",
+  "video": "long-auto-mix1-2026w50-2026-12-07",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "luckiest_mont",
+   "background": "pitch_stripes",
+   "transition": "rgb_glitch",
+   "caption": "underline_sweep",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

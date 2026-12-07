@@ -376,5 +376,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "long-auto-mix1-2026w50-2026-12-07",
+  "look": {
+   "palette": "maroon",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]
