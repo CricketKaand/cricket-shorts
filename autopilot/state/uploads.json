@@ -1436,5 +1436,47 @@
    "https://www.bbc.com/sport/cricket/50012360",
    "https://www.icc-cricket.com/news/kohli-showcases-brilliance-before-seamers-dent-south-africa-further"
   ]
+ },
+ {
+  "video_id": "WnN0396uVAE",
+  "id": "long-auto-mix2-2026w50-2026-12-07",
+  "slot": "long-pm",
+  "title": "Team India ke 10 records jo aaj bhi zinda hain | Top 10",
+  "uploaded_at": "2026-12-07T20:02+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 251.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "music": "fm_db_ab_eb_120",
+   "palette": "rust",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Shubman_Gill",
+   "https://timesofindia.indiatimes.com/sports/cricket/new-zealand-in-india/sublime-shubman-gill-hits-maiden-odi-double-century-becomes-youngest-to-attain-the-feat/articleshow/97092976.cms",
+   "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+   "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Pakistan_in_1989%E2%80%9390",
+   "https://en.wikipedia.org/wiki/VVS_Laxman",
+   "https://www.hindustantimes.com/cricket/this-day-in-2001-vvs-laxman-s-epic-stand-with-rahul-dravid-vs-australia/story-HUQxsqFpBSz46wUtjINVLJ.html",
+   "https://www.icc-cricket.com/tournaments/world-test-championship/news/milestones-for-anderson-aswhin-jaiswal-rewrites-history-books-key-stats-from-the-india-england-series",
+   "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-breaks-virat-kohli-record-test-series-700-runs-sunil-gavaskar-ind-vs-eng-9201294/",
+   "https://www.bbc.com/sport/cricket/48894355",
+   "https://www.icc-cricket.com/tournaments/cricketworldcup/news/cwc19-team-of-the-tournament",
+   "https://en.wikipedia.org/wiki/MS_Dhoni",
+   "https://sportstar.thehindu.com/magazine/i-have-not-forgotten-my-roots/article29646705.ece",
+   "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_final",
+   "https://www.bbc.com/sport/cricket/articles/cye0g5l2d5xo",
+   "https://en.wikipedia.org/wiki/English_cricket_team_in_India_in_2024%E2%80%9325",
+   "https://sportstar.thehindu.com/cricket/abhishek-sharma-registers-highest-individual-score-by-an-indian-t20is-shubman-gill-india-vs-england-5th-t20i/article69173229.ece",
+   "https://www.bbc.com/sport/cricket/articles/cew04pz7kdro",
+   "https://www.icc-cricket.com/news/rohits-third-double-ton-powers-india-to-victory",
+   "https://www.espncricinfo.com/series/sl-in-india-2017-18-1122718/india-vs-sri-lanka-2nd-odi-1122727/match-report"
+  ]
  }
 ]

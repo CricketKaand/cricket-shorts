@@ -726,5 +726,19 @@
    "layout": "card_stack",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-07",
+  "video": "long-auto-mix2-2026w50-2026-12-07",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "zoom_punch",
+   "caption": "underline_sweep",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]
