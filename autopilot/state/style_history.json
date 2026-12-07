@@ -698,5 +698,33 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-07",
+  "video": "natwest2002",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "staatliches_pop",
+   "background": "grid_scan",
+   "transition": "slide_wipe",
+   "caption": "pop_bounce",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  }
+ },
+ {
+  "date": "2026-12-07",
+  "video": "kohli254",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "bungee_mont",
+   "background": "radial_streaks",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
  }
 ]

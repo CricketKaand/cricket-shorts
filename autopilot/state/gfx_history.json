@@ -394,5 +394,23 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "natwest2002",
+  "look": {
+   "palette": "copper",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
+ },
+ {
+  "video": "kohli254",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]
