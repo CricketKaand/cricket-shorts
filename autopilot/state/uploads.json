@@ -1573,5 +1573,42 @@
    "http://news.bbc.co.uk/sport2/hi/cricket/other_international/india/7318463.stm",
    "https://www.rediff.com/cricket/report/stats1/20080329.htm"
   ]
+ },
+ {
+  "video_id": "VFU7TQd7APs",
+  "id": "long-rohit-kohli-2026-12-08",
+  "slot": "long-pm",
+  "title": "Rohit aur Kohli ke 7 sabse bade record | Top 7",
+  "uploaded_at": "2026-12-08T19:46+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 231.7,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "music": "fm_db_ab_eb_120",
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_double_centuries",
+   "https://www.bbc.com/sport/cricket/30038630",
+   "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_knockout_stage",
+   "https://www.bbc.com/sport/cricket/67431009",
+   "https://www.bbc.com/sport/cricket/48894355",
+   "https://www.icc-cricket.com/tournaments/cricketworldcup/news/cwc19-team-of-the-tournament",
+   "https://www.bbc.com/sport/cricket/17423138",
+   "https://www.espncricinfo.com/series/asia-cup-2011-12-524504/india-vs-pakistan-5th-match-535798/match-report",
+   "https://www.icc-cricket.com/news/rohits-third-double-ton-powers-india-to-victory",
+   "https://www.espncricinfo.com/series/sl-in-india-2017-18-1122718/india-vs-sri-lanka-2nd-odi-1122727/match-report",
+   "https://www.bbc.com/sport/cricket/50012360",
+   "https://www.icc-cricket.com/news/kohli-showcases-brilliance-before-seamers-dent-south-africa-further",
+   "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2017%E2%80%9318",
+   "https://timesofindia.indiatimes.com/sports/cricket/sri-lanka-in-india/live-updates-india-v-sri-lanka-2nd-t20i/articleshow/62210144.cms"
+  ]
  }
 ]

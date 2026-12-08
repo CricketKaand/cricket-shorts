@@ -782,5 +782,19 @@
    "layout": "centered_big",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "video": "long-rohit-kohli-2026-12-08",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]
