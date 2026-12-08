@@ -430,5 +430,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "rohit208",
+  "look": {
+   "palette": "copper",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "c"
+  }
  }
 ]

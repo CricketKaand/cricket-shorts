@@ -1517,5 +1517,33 @@
    "https://en.wikipedia.org/wiki/Sourav_Ganguly",
    "http://news.bbc.co.uk/1/hi/sport/1999_cricket_world_cup/general_news/353834.stm"
   ]
+ },
+ {
+  "video_id": "B2S_7Vkk98Q",
+  "id": "rohit208",
+  "slot": "facts13",
+  "title": "Teesra ODI double: Rohit ke 208*, sirf 153 gend",
+  "uploaded_at": "2026-12-08T14:15+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 28.5,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "bungee_mont",
+   "background": "diagonal_bands",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:copper/BebasNeue-Regular.ttf/sharp/c",
+  "photos": [],
+  "sources": [
+   "https://www.icc-cricket.com/news/rohits-third-double-ton-powers-india-to-victory",
+   "https://www.espncricinfo.com/series/sl-in-india-2017-18-1122718/india-vs-sri-lanka-2nd-odi-1122727/match-report"
+  ]
  }
 ]
