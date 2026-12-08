@@ -439,5 +439,14 @@
    "bars": "sharp",
    "align": "c"
   }
+ },
+ {
+  "video": "sehwag319",
+  "look": {
+   "palette": "saffron",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

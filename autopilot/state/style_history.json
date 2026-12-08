@@ -768,5 +768,19 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "video": "sehwag319",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "luckiest_mont",
+   "background": "radial_streaks",
+   "transition": "zoom_punch",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

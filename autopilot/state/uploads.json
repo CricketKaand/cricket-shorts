@@ -1545,5 +1545,33 @@
    "https://www.icc-cricket.com/news/rohits-third-double-ton-powers-india-to-victory",
    "https://www.espncricinfo.com/series/sl-in-india-2017-18-1122718/india-vs-sri-lanka-2nd-odi-1122727/match-report"
   ]
+ },
+ {
+  "video_id": "WiGU-USOrio",
+  "id": "sehwag319",
+  "slot": "facts17",
+  "title": "278 gend mein 300: Sehwag ka sabse tez Test triple",
+  "uploaded_at": "2026-12-08T18:06+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 31.5,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "luckiest_mont",
+   "background": "radial_streaks",
+   "transition": "zoom_punch",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  },
+  "photo_fx": "gfx:saffron/Anton-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "http://news.bbc.co.uk/sport2/hi/cricket/other_international/india/7318463.stm",
+   "https://www.rediff.com/cricket/report/stats1/20080329.htm"
+  ]
  }
 ]
