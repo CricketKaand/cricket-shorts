@@ -421,5 +421,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "long-away-kaand-2026-12-08",
+  "look": {
+   "palette": "dusk",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]

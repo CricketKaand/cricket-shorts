@@ -740,5 +740,19 @@
    "layout": "centered_big",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-08",
+  "video": "long-away-kaand-2026-12-08",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "luckiest_mont",
+   "background": "grid_scan",
+   "transition": "rgb_glitch",
+   "caption": "pop_bounce",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "am_f_c_g_100"
+  }
  }
 ]
