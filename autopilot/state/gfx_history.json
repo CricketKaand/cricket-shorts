@@ -457,5 +457,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "long-auto-odi-2026-12-09",
+  "look": {
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

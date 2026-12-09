@@ -1610,5 +1610,47 @@
    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2017%E2%80%9318",
    "https://timesofindia.indiatimes.com/sports/cricket/sri-lanka-in-india/live-updates-india-v-sri-lanka-2nd-t20i/articleshow/62210144.cms"
   ]
+ },
+ {
+  "video_id": "zdMIiDwVNrw",
+  "id": "long-auto-odi-2026-12-09",
+  "slot": "long-am",
+  "title": "India ke 10 sabse bade ODI kaand | Top 10",
+  "uploaded_at": "2026-12-09T08:32+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 251.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "music": "dm_bb_f_c_92",
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_NatWest_Series",
+   "https://en.wikipedia.org/wiki/Mohammad_Kaif",
+   "https://en.wikipedia.org/wiki/Chetan_Sharma",
+   "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick",
+   "https://en.wikipedia.org/wiki/Shubman_Gill",
+   "https://timesofindia.indiatimes.com/sports/cricket/new-zealand-in-india/sublime-shubman-gill-hits-maiden-odi-double-century-becomes-youngest-to-attain-the-feat/articleshow/97092976.cms",
+   "https://www.icc-cricket.com/news/rohits-third-double-ton-powers-india-to-victory",
+   "https://www.espncricinfo.com/series/sl-in-india-2017-18-1122718/india-vs-sri-lanka-2nd-odi-1122727/match-report",
+   "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final",
+   "https://www.hindustantimes.com/cricket/yuvraj-player-of-the-tournament-dhoni-man-of-the-match-of-wc-final/story-8ll0UfgXUaIUtVeIrJMOIM.html",
+   "https://en.wikipedia.org/wiki/2023_Cricket_World_Cup_knockout_stage",
+   "https://www.bbc.com/sport/cricket/67431009",
+   "https://en.wikipedia.org/wiki/2023_Asia_Cup_final",
+   "https://www.bbc.com/sport/cricket/66837123",
+   "https://en.wikipedia.org/wiki/MS_Dhoni",
+   "https://en.wikipedia.org/wiki/List_of_India_national_cricket_captains",
+   "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2022%E2%80%9323",
+   "https://www.bbc.co.uk/sport/cricket/64282780",
+   "https://www.icc-cricket.com/tournaments/cricketworldcup/news/india-reach-cricket-world-cup-final-as-kohli-shami-and-iyer-star"
+  ]
  }
 ]

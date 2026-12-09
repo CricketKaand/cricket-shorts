@@ -796,5 +796,19 @@
    "layout": "split_left",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "video": "long-auto-odi-2026-12-09",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "staatliches_pop",
+   "background": "pitch_stripes",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]
