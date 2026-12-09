@@ -1652,5 +1652,48 @@
    "https://www.bbc.co.uk/sport/cricket/64282780",
    "https://www.icc-cricket.com/tournaments/cricketworldcup/news/india-reach-cricket-world-cup-final-as-kohli-shami-and-iyer-star"
   ]
+ },
+ {
+  "video_id": "Z9eVCyj4bo0",
+  "id": "long-auto-test-2026-12-09",
+  "slot": "long-pm",
+  "title": "India ke 10 sabse bade TEST kaand | Top 10",
+  "uploaded_at": "2026-12-09T20:24+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 251.1,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "music": "cm_ab_eb_bb_86",
+   "palette": "rust",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "https://www.thehindu.com/sport/cricket/bumrah-bags-hat-trick-for-india-against-west-indies/article61990705.ece",
+   "https://www.icc-cricket.com/news/bumrahs-hat-trick-puts-west-indies-on-the-ropes-after-viharis-maiden-ton",
+   "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+   "https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1970%E2%80%9371",
+   "https://en.wikipedia.org/wiki/Irfan_Pathan",
+   "https://www.rediff.com/cricket/interview/how-i-took-that-special-hat-trick-against-pakistan/20200623.htm",
+   "https://en.wikipedia.org/wiki/Cheteshwar_Pujara",
+   "https://www.thehindu.com/sport/cricket/cheteshwar-pujara-announces-retirement-from-all-forms-of-cricket/article69970995.ece",
+   "https://en.wikipedia.org/wiki/Ravichandran_Ashwin",
+   "https://en.wikipedia.org/wiki/List_of_India_Test_cricket_records",
+   "https://en.wikipedia.org/wiki/VVS_Laxman",
+   "https://www.hindustantimes.com/cricket/this-day-in-2001-vvs-laxman-s-epic-stand-with-rahul-dravid-vs-australia/story-HUQxsqFpBSz46wUtjINVLJ.html",
+   "https://en.wikipedia.org/wiki/Vinoo_Mankad",
+   "https://en.wikipedia.org/wiki/India_national_cricket_team",
+   "https://en.wikipedia.org/wiki/Karun_Nair",
+   "https://www.indiatoday.in/sports/cricket/story/karun-nair-triple-hundred-india-ve-england-chennai-test-358405-2016-12-19",
+   "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+   "https://www.indiatoday.in/sports/story/sachin-tendulkar-birthday-turns-46-1508795-2019-04-24",
+   "https://www.icc-cricket.com/tournaments/world-test-championship/news/milestones-for-anderson-aswhin-jaiswal-rewrites-history-books-key-stats-from-the-india-england-series",
+   "https://indianexpress.com/article/sports/cricket/yashasvi-jaiswal-breaks-virat-kohli-record-test-series-700-runs-sunil-gavaskar-ind-vs-eng-9201294/"
+  ]
  }
 ]

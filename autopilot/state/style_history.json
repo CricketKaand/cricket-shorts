@@ -810,5 +810,19 @@
    "layout": "card_stack",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-09",
+  "video": "long-auto-test-2026-12-09",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "anton_mont",
+   "background": "radial_streaks",
+   "transition": "rgb_glitch",
+   "caption": "typewriter",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]
