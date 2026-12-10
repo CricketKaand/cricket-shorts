@@ -824,5 +824,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "video": "long-odi-big-scores-2026-12-10",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "righteous_bebas",
+   "background": "diagonal_bands",
+   "transition": "zoom_punch",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "am_f_c_g_100"
+  }
  }
 ]
