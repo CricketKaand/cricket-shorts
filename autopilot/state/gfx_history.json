@@ -502,5 +502,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "sachin100",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]

@@ -866,5 +866,19 @@
    "layout": "card_stack",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "video": "sachin100",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "anton_mont",
+   "background": "radial_streaks",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  }
  }
 ]
