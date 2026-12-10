@@ -484,5 +484,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "rohit264",
+  "look": {
+   "palette": "maroon",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]

@@ -838,5 +838,19 @@
    "layout": "card_stack",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-10",
+  "video": "rohit264",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bebas_poppins",
+   "background": "pitch_stripes",
+   "transition": "slide_wipe",
+   "caption": "neon_glow",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
