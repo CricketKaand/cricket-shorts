@@ -511,5 +511,14 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "long-world-cup-kaand-2026-12-11",
+  "look": {
+   "palette": "copper",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]
