@@ -520,5 +520,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "long-auto-mix1-2026w50-2026-12-11",
+  "look": {
+   "palette": "dusk",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

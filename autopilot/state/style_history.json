@@ -894,5 +894,19 @@
    "layout": "centered_big",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-11",
+  "video": "long-auto-mix1-2026w50-2026-12-11",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bebas_poppins",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "pop_bounce",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
