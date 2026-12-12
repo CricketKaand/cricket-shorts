@@ -556,5 +556,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "long-away-kaand-2026-12-12",
+  "look": {
+   "palette": "saffron",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]
