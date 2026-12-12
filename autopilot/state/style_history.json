@@ -908,5 +908,19 @@
    "layout": "card_stack",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "video": "long-auto-mix2-2026w50-2026-12-12",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "anton_mont",
+   "background": "radial_streaks",
+   "transition": "slide_wipe",
+   "caption": "underline_sweep",
+   "caption_pos": "top_band",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

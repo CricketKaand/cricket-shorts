@@ -1914,5 +1914,48 @@
    "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
    "https://www.icc-cricket.com/news/tendulkar-ton-overshadows-bangladesh-win"
   ]
+ },
+ {
+  "video_id": "36alvZHxQ5g",
+  "id": "long-auto-mix2-2026w50-2026-12-12",
+  "slot": "long-am",
+  "title": "Team India ke 10 records jo aaj bhi zinda hain | Top 10",
+  "uploaded_at": "2026-12-12T08:51+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 251.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "music": "cm_ab_eb_bb_86",
+   "palette": "rust",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "https://www.icc-cricket.com/news/rohits-third-double-ton-powers-india-to-victory",
+   "https://www.espncricinfo.com/series/sl-in-india-2017-18-1122718/india-vs-sri-lanka-2nd-odi-1122727/match-report",
+   "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+   "https://www.icc-cricket.com/news/tendulkar-ton-overshadows-bangladesh-win",
+   "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_double_centuries",
+   "https://www.icc-cricket.com/news/tendulkar-achieves-highest-odi-score-in-history",
+   "https://en.wikipedia.org/wiki/Rishabh_Pant",
+   "https://www.bbc.com/sport/cricket/55716268",
+   "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
+   "https://www.icc-cricket.com/news/1983-crickets-greatest-underdog-story-scripted-by-kapils-devils",
+   "https://en.wikipedia.org/wiki/2007_ICC_World_Twenty20_final",
+   "http://news.bbc.co.uk/sport2/hi/cricket/7009035.stm",
+   "https://en.wikipedia.org/wiki/MS_Dhoni",
+   "https://sportstar.thehindu.com/magazine/i-have-not-forgotten-my-roots/article29646705.ece",
+   "https://en.wikipedia.org/wiki/Chetan_Sharma",
+   "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick",
+   "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final",
+   "https://www.hindustantimes.com/cricket/yuvraj-player-of-the-tournament-dhoni-man-of-the-match-of-wc-final/story-8ll0UfgXUaIUtVeIrJMOIM.html",
+   "https://en.wikipedia.org/wiki/Bangladeshi_cricket_team_in_India_in_2024",
+   "https://www.cricbuzz.com/cricket-news/131989/samsons-maiden-t20i-ton-powers-indias-series-sweeping-win"
+  ]
  }
 ]
