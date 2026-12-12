@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:27+05:30",
+ "updated": "2026-12-12T22:12+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -146,14 +146,14 @@
    "id": 151613,
    "desc": "1st ODI",
    "format": "ODI",
-   "series": "Sri Lanka tour of India, 2026",
+   "series": "India v Sri Lanka",
    "start": 1797150600000,
    "end": 1797179400000,
    "team1": "India",
    "team2": "Sri Lanka",
    "venue": "ACA-VDCA Cricket Stadium",
    "city": "Visakhapatnam",
-   "state": "Upcoming",
+   "state": "Preview",
    "status": "Match starts at Dec 13, 08:30 GMT"
   },
   {
