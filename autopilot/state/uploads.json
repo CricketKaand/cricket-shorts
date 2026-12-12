@@ -1985,5 +1985,33 @@
    "https://en.wikipedia.org/wiki/2007_ICC_World_Twenty20_final",
    "http://news.bbc.co.uk/sport2/hi/cricket/7009035.stm"
   ]
+ },
+ {
+  "video_id": "s6zpAlteddY",
+  "id": "wc2011",
+  "slot": "facts13",
+  "title": "Dhoni 91*, Gambhir 97: 28 saal baad World Cup ghar aaya",
+  "uploaded_at": "2026-12-12T14:35+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 25.7,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "anton_mont",
+   "background": "diagonal_bands",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:ember/Anton-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final",
+   "https://www.hindustantimes.com/cricket/yuvraj-player-of-the-tournament-dhoni-man-of-the-match-of-wc-final/story-8ll0UfgXUaIUtVeIrJMOIM.html"
+  ]
  }
 ]

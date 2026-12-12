@@ -936,5 +936,19 @@
    "layout": "split_left",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "video": "wc2011",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "anton_mont",
+   "background": "diagonal_bands",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

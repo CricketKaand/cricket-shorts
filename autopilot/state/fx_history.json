@@ -198,5 +198,10 @@
   "date": "2026-12-12",
   "video": "t20wc2007",
   "photo_fx": "split_screen"
+ },
+ {
+  "date": "2026-12-12",
+  "video": "wc2011",
+  "photo_fx": "duotone_frame"
  }
 ]

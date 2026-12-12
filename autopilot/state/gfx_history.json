@@ -547,5 +547,14 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "wc2011",
+  "look": {
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]
