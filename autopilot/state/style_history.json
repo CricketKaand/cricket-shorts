@@ -922,5 +922,19 @@
    "layout": "centered_big",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-12",
+  "video": "t20wc2007",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "staatliches_pop",
+   "background": "bokeh_drift",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

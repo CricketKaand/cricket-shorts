@@ -538,5 +538,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "t20wc2007",
+  "look": {
+   "palette": "copper",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]

@@ -1957,5 +1957,33 @@
    "https://en.wikipedia.org/wiki/Bangladeshi_cricket_team_in_India_in_2024",
    "https://www.cricbuzz.com/cricket-news/131989/samsons-maiden-t20i-ton-powers-indias-series-sweeping-win"
   ]
+ },
+ {
+  "video_id": "urBmzcT295A",
+  "id": "t20wc2007",
+  "slot": "morning",
+  "title": "Aakhri over, 13 chahiye: 2007 T20 World Cup final",
+  "uploaded_at": "2026-12-12T09:27+05:30",
+  "publish_at": "2026-12-12T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 29.9,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "staatliches_pop",
+   "background": "bokeh_drift",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:copper/Staatliches-Regular.ttf/segment/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2007_ICC_World_Twenty20_final",
+   "http://news.bbc.co.uk/sport2/hi/cricket/7009035.stm"
+  ]
  }
 ]
