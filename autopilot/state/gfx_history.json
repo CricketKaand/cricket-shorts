@@ -592,5 +592,32 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "recap-151613-result",
+  "look": {
+   "palette": "saffron",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
+ },
+ {
+  "video": "sachindebut",
+  "look": {
+   "palette": "maroon",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
+ },
+ {
+  "video": "ashwin537",
+  "look": {
+   "palette": "ember",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]

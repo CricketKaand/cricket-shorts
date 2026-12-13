@@ -1006,5 +1006,33 @@
    "layout": "card_stack",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "video": "recap-151613-result",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "righteous_bebas",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "dm_bb_f_c_92"
+  }
+ },
+ {
+  "date": "2026-12-13",
+  "video": "ashwin537",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "staatliches_pop",
+   "background": "halftone_dots",
+   "transition": "zoom_punch",
+   "caption": "pop_bounce",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]
