@@ -978,5 +978,19 @@
    "layout": "card_stack",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "video": "long-auto-odi-2026-12-13",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bebas_poppins",
+   "background": "grid_scan",
+   "transition": "whip_pan",
+   "caption": "slide_mask",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  }
  }
 ]

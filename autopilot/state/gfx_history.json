@@ -574,5 +574,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "long-auto-odi-2026-12-13",
+  "look": {
+   "palette": "copper",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]

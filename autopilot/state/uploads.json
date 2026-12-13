@@ -2089,5 +2089,47 @@
    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2017%E2%80%9318",
    "https://timesofindia.indiatimes.com/sports/cricket/sri-lanka-in-india/live-updates-india-v-sri-lanka-2nd-t20i/articleshow/62210144.cms"
   ]
+ },
+ {
+  "video_id": "CpLo49NAUF8",
+  "id": "long-auto-odi-2026-12-13",
+  "slot": "long-pm",
+  "title": "India ke 10 sabse bade ODI kaand | Top 10",
+  "uploaded_at": "2026-12-13T19:57+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 251.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "music": "em_c_g_d_110",
+   "palette": "copper",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "https://www.bbc.com/sport/cricket/16090375",
+   "https://www.icc-cricket.com/news/sehwag-breaks-odi-batting-record",
+   "https://en.wikipedia.org/wiki/Kapil_Dev",
+   "https://www.thehindu.com/sport/cricket/kapils-masterpiece-a-tipping-point-in-indias-sporting-history/article28089383.ece",
+   "https://en.wikipedia.org/wiki/Chetan_Sharma",
+   "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick",
+   "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
+   "https://www.icc-cricket.com/news/1983-crickets-greatest-underdog-story-scripted-by-kapils-devils",
+   "https://www.bbc.com/sport/cricket/48894355",
+   "https://www.icc-cricket.com/tournaments/cricketworldcup/news/cwc19-team-of-the-tournament",
+   "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+   "https://www.icc-cricket.com/news/tendulkar-ton-overshadows-bangladesh-win",
+   "https://en.wikipedia.org/wiki/List_of_One_Day_International_cricket_double_centuries",
+   "https://www.bbc.com/sport/cricket/30038630",
+   "https://www.icc-cricket.com/news/tendulkar-achieves-highest-odi-score-in-history",
+   "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final",
+   "https://www.hindustantimes.com/cricket/yuvraj-player-of-the-tournament-dhoni-man-of-the-match-of-wc-final/story-8ll0UfgXUaIUtVeIrJMOIM.html",
+   "https://www.bbc.com/sport/cricket/17423138",
+   "https://www.espncricinfo.com/series/asia-cup-2011-12-524504/india-vs-pakistan-5th-match-535798/match-report"
+  ]
  }
 ]
