@@ -583,5 +583,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "dhoni183",
+  "look": {
+   "palette": "maroon",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]

@@ -992,5 +992,19 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "video": "dhoni183",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "luckiest_mont",
+   "background": "pitch_stripes",
+   "transition": "zoom_punch",
+   "caption": "neon_glow",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

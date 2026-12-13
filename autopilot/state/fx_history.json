@@ -203,5 +203,10 @@
   "date": "2026-12-12",
   "video": "wc2011",
   "photo_fx": "duotone_frame"
+ },
+ {
+  "date": "2026-12-13",
+  "video": "dhoni183",
+  "photo_fx": "cutout_parallax"
  }
 ]
