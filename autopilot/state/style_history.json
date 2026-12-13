@@ -964,5 +964,19 @@
    "layout": "centered_big",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-13",
+  "video": "long-rohit-kohli-2026-12-13",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "staatliches_pop",
+   "background": "diagonal_bands",
+   "transition": "flash_cut",
+   "caption": "neon_glow",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]
