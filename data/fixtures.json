@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-13T14:52+05:30",
+ "updated": "2026-12-14T09:45+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
-  {
-   "id": 175161,
-   "desc": "Bowl, Semi Final 2",
-   "format": "T20",
-   "series": "Hong Kong Sixes 2026",
-   "start": 1793420700000,
-   "end": 1793433300000,
-   "team1": "England",
-   "team2": "India",
-   "venue": "Mission Road Ground",
-   "city": "Mong Kok",
-   "state": "Complete",
-   "status": "England won by 3 runs"
-  },
   {
    "id": 175190,
    "desc": "11th/12th Bowl, Play-off",
@@ -146,15 +132,15 @@
    "id": 151613,
    "desc": "1st ODI",
    "format": "ODI",
-   "series": "India v Sri Lanka",
+   "series": "Sri Lanka tour of India, 2026",
    "start": 1797150600000,
    "end": 1797179400000,
    "team1": "India",
    "team2": "Sri Lanka",
    "venue": "ACA-VDCA Cricket Stadium",
    "city": "Visakhapatnam",
-   "state": "In Progress",
-   "status": "Sri Lanka opt to bowl"
+   "state": "Complete",
+   "status": "Sri Lanka won by 6 wkts"
   },
   {
    "id": 151624,
@@ -165,7 +151,7 @@
    "end": 1797438600000,
    "team1": "India",
    "team2": "Sri Lanka",
-   "venue": "M.Chinnaswamy Stadium",
+   "venue": "M. Chinnaswamy Stadium",
    "city": "Bengaluru",
    "state": "Upcoming",
    "status": "Match starts at Dec 16, 08:30 GMT"
