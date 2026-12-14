@@ -637,5 +637,23 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "gavaskar774",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
+ },
+ {
+  "video": "gavaskar10k",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

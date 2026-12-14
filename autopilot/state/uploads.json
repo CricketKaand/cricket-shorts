@@ -2301,5 +2301,33 @@
    "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
    "https://en.wikipedia.org/wiki/List_of_Test_cricket_records"
   ]
+ },
+ {
+  "video_id": "2-UfLYue8pQ",
+  "id": "gavaskar10k",
+  "slot": "facts21",
+  "title": "Duniya ka pehla 10,000 Test run: Sunny Gavaskar",
+  "uploaded_at": "2026-12-14T23:40+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 21.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "staatliches_pop",
+   "background": "pitch_stripes",
+   "transition": "whip_pan",
+   "caption": "slide_mask",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+   "https://en.wikipedia.org/wiki/List_of_Test_cricket_records"
+  ]
  }
 ]
