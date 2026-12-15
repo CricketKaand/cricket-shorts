@@ -1104,5 +1104,19 @@
    "layout": "split_left",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "video": "harbhajanhat",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "anton_mont",
+   "background": "diagonal_bands",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

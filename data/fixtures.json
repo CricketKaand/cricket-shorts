@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:45+05:30",
+ "updated": "2026-12-15T15:06+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -134,7 +134,7 @@
    "format": "ODI",
    "series": "Sri Lanka tour of India, 2026",
    "start": 1797150600000,
-   "end": 1797179150724,
+   "end": 1797179400000,
    "team1": "India",
    "team2": "Sri Lanka",
    "venue": "ACA-VDCA Cricket Stadium",
@@ -146,14 +146,14 @@
    "id": 151624,
    "desc": "2nd ODI",
    "format": "ODI",
-   "series": "Sri Lanka tour of India, 2026",
+   "series": "India v Sri Lanka",
    "start": 1797409800000,
    "end": 1797438600000,
    "team1": "India",
    "team2": "Sri Lanka",
    "venue": "M. Chinnaswamy Stadium",
    "city": "Bengaluru",
-   "state": "Upcoming",
+   "state": "Preview",
    "status": "Match starts at Dec 16, 08:30 GMT"
   },
   {

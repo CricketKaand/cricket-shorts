@@ -2372,5 +2372,33 @@
    "https://www.icc-cricket.com/news/ashwin-spins-india-to-commanding-win",
    "https://www.espncricinfo.com/story/ashwin-quickest-bowler-to-300-wickets-in-test-history-1127239"
   ]
+ },
+ {
+  "video_id": "lupsByDRg0w",
+  "id": "harbhajanhat",
+  "slot": "facts13",
+  "title": "Ponting, Gilchrist, Warne: Bhajji ki historic hat-trick",
+  "uploaded_at": "2026-12-15T15:06+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 22.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "anton_mont",
+   "background": "diagonal_bands",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:saffron/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+   "http://news.bbc.co.uk/sport2/hi/in_depth/2001/india_v_australia/1214424.stm"
+  ]
  }
 ]

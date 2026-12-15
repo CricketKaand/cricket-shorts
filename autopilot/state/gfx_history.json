@@ -664,5 +664,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "harbhajanhat",
+  "look": {
+   "palette": "saffron",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]
