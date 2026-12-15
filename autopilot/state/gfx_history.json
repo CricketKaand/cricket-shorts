@@ -673,5 +673,14 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "long-odi-big-scores-2026-12-15",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]

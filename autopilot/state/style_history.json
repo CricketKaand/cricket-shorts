@@ -1118,5 +1118,19 @@
    "layout": "centered_big",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "video": "long-odi-big-scores-2026-12-15",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "luckiest_mont",
+   "background": "halftone_dots",
+   "transition": "slide_wipe",
+   "caption": "neon_glow",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]
