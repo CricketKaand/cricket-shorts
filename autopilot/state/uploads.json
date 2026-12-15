@@ -2438,5 +2438,33 @@
    "https://en.wikipedia.org/wiki/MS_Dhoni",
    "https://sportstar.thehindu.com/magazine/i-have-not-forgotten-my-roots/article29646705.ece"
   ]
+ },
+ {
+  "video_id": "eBiYKmMQ7gw",
+  "id": "kumble10",
+  "slot": "facts21",
+  "title": "10 wicket, ek pari: Kumble ka perfect 10 Pakistan ke khilaaf",
+  "uploaded_at": "2026-12-15T23:32+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 31.8,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "rgb_glitch",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "http://news.bbc.co.uk/1/hi/sport/cricket/274227.stm",
+   "https://www.icc-cricket.com/news/laker-kumble-patel-how-the-trio-claimed-all-ten"
+  ]
  }
 ]

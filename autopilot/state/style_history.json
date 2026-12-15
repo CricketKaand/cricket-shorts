@@ -1132,5 +1132,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-15",
+  "video": "kumble10",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "rgb_glitch",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

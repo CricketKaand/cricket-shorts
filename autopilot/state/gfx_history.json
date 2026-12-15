@@ -682,5 +682,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "kumble10",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]
