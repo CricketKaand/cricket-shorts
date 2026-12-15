@@ -655,5 +655,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "long-auto-test-2026-12-15",
+  "look": {
+   "palette": "rust",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]
