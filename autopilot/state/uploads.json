@@ -2549,5 +2549,33 @@
    "https://en.wikipedia.org/wiki/2025_ICC_Champions_Trophy_final",
    "https://www.icc-cricket.com/tournaments/champions-trophy-2025/news/live-india-and-new-zealand-on-crossroads-in-the-champions-trophy-final"
   ]
+ },
+ {
+  "video_id": "pFFcnBnBI60",
+  "id": "recap-151624-result",
+  "slot": "recap",
+  "title": "India ne SL ko 96 run se haraya! 2nd ODI",
+  "uploaded_at": "2026-12-16T22:36+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 24.5,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "righteous_bebas",
+   "background": "grid_scan",
+   "transition": "flash_cut",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:copper/Staatliches-Regular.ttf/segment/c",
+  "photos": [],
+  "sources": [
+   "https://www.cricbuzz.com/live-cricket-scorecard/151624",
+   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOUWpTTENPWHdpNXV2Z2RyUFFkT2h0RkoyalNfNXpscWpRZUVkWTNHVW9tQUI5YXkyWmR2OUp3SmFYZE50RGxmVFpVZWtaeHNOQlZXR2xCYTR6RUZQM2dVV21Jc19lQnJyOXNkTnJkNG8taTA0RW53YUwzTkxwa1lhM3BIYk5qRFJTc19kbGFuNnNaTi1yTFVpWDdaaExydk42MThNTXpTTEpZM1JqbE1hNXdKRFRvb1pwTFpLMmdMUENiNjhISUk5NUwzU2hZcHV2R3RIcmdNT3dsT1FsRzdFNmRuYzZlVDNnOGQ1V3dJUHYxTTh4Qm5kTXFR?oc=5"
+  ]
  }
 ]

@@ -709,5 +709,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "recap-151624-result",
+  "look": {
+   "palette": "copper",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]
