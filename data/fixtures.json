@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:34+05:30",
+ "updated": "2026-12-16T20:40+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -153,8 +153,8 @@
    "team2": "Sri Lanka",
    "venue": "M. Chinnaswamy Stadium",
    "city": "Bengaluru",
-   "state": "Preview",
-   "status": "Match starts at Dec 16, 08:30 GMT"
+   "state": "In Progress",
+   "status": "Sri Lanka need 228 runs"
   },
   {
    "id": 151635,
