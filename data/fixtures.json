@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:40+05:30",
+ "updated": "2026-12-17T08:44+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -15,20 +15,6 @@
    "city": "Mong Kok",
    "state": "Complete",
    "status": "India won by 5 wkts"
-  },
-  {
-   "id": 161234,
-   "desc": "5th T20I",
-   "format": "T20",
-   "series": "India tour of New Zealand 2026",
-   "start": 1793516400000,
-   "end": 1793529000000,
-   "team1": "India",
-   "team2": "New Zealand",
-   "venue": "Seddon Park",
-   "city": "Hamilton",
-   "state": "Complete",
-   "status": "New Zealand won by 7 wkts"
   },
   {
    "id": 161245,
@@ -153,8 +139,8 @@
    "team2": "Sri Lanka",
    "venue": "M. Chinnaswamy Stadium",
    "city": "Bengaluru",
-   "state": "In Progress",
-   "status": "Sri Lanka need 228 runs"
+   "state": "Complete",
+   "status": "India won by 96 runs"
   },
   {
    "id": 151635,
