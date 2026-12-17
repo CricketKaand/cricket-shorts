@@ -718,5 +718,14 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "long-away-kaand-2026-12-17",
+  "look": {
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]
