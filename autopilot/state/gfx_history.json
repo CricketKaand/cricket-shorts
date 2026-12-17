@@ -727,5 +727,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "long-rohit-kohli-2026-12-17",
+  "look": {
+   "palette": "dusk",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]
