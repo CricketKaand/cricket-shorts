@@ -1216,5 +1216,19 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-18",
+  "video": "long-auto-odi-2026-12-18",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "anton_mont",
+   "background": "radial_streaks",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

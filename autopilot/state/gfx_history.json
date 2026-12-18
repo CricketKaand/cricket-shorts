@@ -736,5 +736,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "long-auto-odi-2026-12-18",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]
