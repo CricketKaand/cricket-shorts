@@ -1244,5 +1244,19 @@
    "layout": "split_left",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-18",
+  "video": "long-auto-mix1-2026w51-2026-12-18",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "anton_mont",
+   "background": "grid_scan",
+   "transition": "whip_pan",
+   "caption": "typewriter",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
