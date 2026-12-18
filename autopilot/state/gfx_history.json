@@ -745,5 +745,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "dhoni3icc",
+  "look": {
+   "palette": "dusk",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "c"
+  }
  }
 ]
