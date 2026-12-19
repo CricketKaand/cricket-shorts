@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T00:44+00:00",
+ "updated": "2026-12-19T01:44+00:00",
  "videos": 78,
  "shorts": {
-  "mean_log_views": 4.695,
+  "mean_log_views": 4.694,
   "n": 45,
   "median_views": 221,
   "players": {
@@ -12,7 +12,7 @@
    },
    "Shubman Gill": {
     "n": 4,
-    "lift": -0.109
+    "lift": -0.108
    },
    "Virat Kohli": {
     "n": 5,
@@ -44,7 +44,7 @@
    },
    "Jasprit Bumrah": {
     "n": 2,
-    "lift": -0.147
+    "lift": -0.146
    },
    "Yashasvi Jaiswal": {
     "n": 1,
@@ -88,7 +88,7 @@
    },
    "Abhishek Sharma": {
     "n": 1,
-    "lift": -0.121
+    "lift": -0.12
    },
    "Yuvraj Singh": {
     "n": 1,
@@ -104,7 +104,7 @@
    },
    "MS Dhoni": {
     "n": 3,
-    "lift": 0.155
+    "lift": 0.154
    },
    "Gautam Gambhir": {
     "n": 2,
@@ -112,15 +112,15 @@
    },
    "Sunil Gavaskar": {
     "n": 1,
-    "lift": -0.081
+    "lift": -0.082
    },
    "Harbhajan Singh": {
     "n": 1,
-    "lift": -0.048
+    "lift": -0.049
    },
    "Anil Kumble": {
     "n": 1,
-    "lift": 0.081
+    "lift": 0.08
    }
   },
   "format": {
@@ -140,7 +140,7 @@
   "title_style": {
    "number-first": {
     "n": 21,
-    "lift": 0.029
+    "lift": 0.03
    },
    "name-first": {
     "n": 24,
@@ -178,7 +178,7 @@
   ]
  },
  "long": {
-  "mean_log_views": 3.222,
+  "mean_log_views": 3.22,
   "n": 33,
   "median_views": 45,
   "players": {},
@@ -200,11 +200,11 @@
    },
    "saffron": {
     "n": 3,
-    "lift": -0.055
+    "lift": -0.054
    },
    "maroon": {
     "n": 6,
-    "lift": -0.082
+    "lift": -0.083
    },
    "rust": {
     "n": 7,
@@ -212,7 +212,7 @@
    },
    "ember": {
     "n": 4,
-    "lift": 0.307
+    "lift": 0.308
    }
   },
   "font": {
@@ -222,11 +222,11 @@
    },
    "Staatliches-Regular.ttf": {
     "n": 10,
-    "lift": 0.086
+    "lift": 0.087
    },
    "Anton-Regular.ttf": {
     "n": 11,
-    "lift": -0.059
+    "lift": -0.06
    }
   },
   "top": [
