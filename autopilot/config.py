@@ -96,6 +96,7 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 # "bcci": bcci.tv official match galleries first (owner decision 26 Nov 2026), Commons fallback.
 # "commons": Wikimedia Commons CC0/PD/CC BY/CC BY-SA only. The copyright guard switches to
 # commons automatically (state/runtime.json) and turns autoupload off if a claim/takedown shows up.
+CUTOUTS = True                # owner 19 Dec 2026: player cut-outs (Commons free licence only), see cutouts.py
 PHOTOS_SOURCE = "none"        # owner 27 Nov: no photos, stat-graphics only ("bcci"/"commons" still work)
 MAX_PHOTOS = 3
 

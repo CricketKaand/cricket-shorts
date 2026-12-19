@@ -93,6 +93,57 @@ class GfxRenderer:
             self.foot_y, self.bar_y = 1500, 1545
         self.CX = (self.X0 + self.X1) // 2
         self.bg = self._background()
+        self.cut = self._load_cutout()
+
+    # ------------------------------------------------------------ player cut-out (owner 19 Dec 2026)
+    def _load_cutout(self):
+        """Free-licence Commons cut-out of the fact's player (autopilot/cutouts.py), graded to the palette,
+        with an accent rim light and a soft bottom fade. None when there is no cut-out or it is switched off."""
+        try:
+            from . import cutouts
+            if self.long:
+                return None
+            c = cutouts.for_spec(self.spec)
+            if not c:
+                return None
+            im = Image.open(c["path"]).convert("RGBA")
+            hgt = int((self.Y1 - self.Y0) * 0.70)
+            im = im.resize((max(1, int(im.width * hgt / im.height)), hgt), Image.LANCZOS)
+            a = np.asarray(im).astype(np.float32)
+            rgb, al = a[..., :3], a[..., 3:4]
+            grey = rgb.mean(axis=2, keepdims=True)
+            tint = np.array(self.c["bg0"], np.float32) * 0.35 + np.array(self.c["acc"], np.float32) * 0.15
+            rgb = (rgb * 0.62 + grey * 0.18 + tint * 0.4) * 0.82          # graded + darker so text stays on top
+            fade = np.clip((np.linspace(1, 0, im.height)[:, None, None] - 0.0) / 0.22, 0, 1)   # bottom 22% fades out
+            al = al * fade
+            body = Image.fromarray(np.clip(np.concatenate([rgb, al], 2), 0, 255).astype(np.uint8), "RGBA")
+            pad = 40
+            rim = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad))
+            m = Image.new("L", rim.size); m.paste(body.split()[3], (pad, pad))
+            m = m.filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.GaussianBlur(14))
+            glow = Image.new("RGBA", rim.size, tuple(self.c["acc"]) + (0,)); glow.putalpha(m.point(lambda v: int(v * 0.75)))
+            rim.alpha_composite(glow); rim.alpha_composite(body, (pad, pad))
+            log("cutout on:", self.spec.get("players", ["?"])[0])
+            return rim
+        except Exception as e:
+            log("cutout skipped:", type(e).__name__, str(e)[:80])
+            return None
+
+    def draw_cutout(self, img, k, lt):
+        sc = self.scenes[k]
+        if self.cut is None or sc.get("type") not in ("hook", "stat") or k == len(self.scenes) - 1:
+            return
+        e = ease((lt - 0.05) / 0.55)
+        if e <= 0:
+            return
+        w, h = self.cut.size
+        drift = int(18 * min(1.0, lt / 4.0))                              # slow parallax after the slide-in
+        x = self.W - int(w * 0.80) + int(220 * (1 - e)) - drift
+        y = self.foot_y - 70 - h
+        lay = self.cut if e >= 1 else self.cut.copy()
+        if e < 1:
+            lay.putalpha(lay.split()[3].point(lambda v: int(v * e)))
+        img.alpha_composite(lay, (x, y))
 
     # ------------------------------------------------------------ assets
     def font(self, name, size):
@@ -293,6 +344,7 @@ class GfxRenderer:
 
     def scene_img(self, k, lt):
         img = self.bg.copy()
+        self.draw_cutout(img, k, lt)
         # entry slide: whole content layer slides 60 px and fades in
         self.draw_scene(img, k, lt)
         return img
@@ -318,9 +370,27 @@ class GfxRenderer:
                     arr = np.ascontiguousarray(arr)
                 except Exception as e:
                     log("sting skipped: %s" % e)
+            arr = self._motion(arr, k, lt)
             x = int(self.W * min(1.0, t / self.total))
             arr[self.bar_y - 6:self.bar_y + 6, :x] = self.c["acc"]
             yield arr
+
+    def _motion(self, arr, k, lt):
+        """Camera motion (owner 19 Dec 2026, motion-graphics upgrade): slow push-in on every scene plus a short
+        punch-in when a hook/stat number lands. Off with env AP_MOTION=off."""
+        if os.environ.get("AP_MOTION", "").lower() == "off":
+            return arr
+        dur = max(0.5, self.sc1[k] - self.sc0[k])
+        z = 1.0 + 0.035 * min(1.0, lt / dur)
+        if self.scenes[k].get("type") in ("hook", "stat") and 0.1 < lt < 0.45:
+            z += 0.025 * math.sin(math.pi * (lt - 0.1) / 0.35)
+        if z <= 1.001:
+            return arr
+        W, H = self.W, self.H
+        cw, ch = W / z, H / z
+        x0, y0 = (W - cw) / 2, (H - ch) * 0.45
+        im = Image.fromarray(arr).resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
+        return np.array(im)
 
     def events(self):
         ev = [("impact", 0.0), ("subdrop", 0.0)]

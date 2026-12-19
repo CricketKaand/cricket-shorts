@@ -1,0 +1,18 @@
+{
+ "Virat Kohli": {
+  "status": "ok",
+  "file": "virat-kohli.png",
+  "author": "Anand Anil",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_portrait.jpg",
+  "title": "File:Virat Kohli portrait.jpg"
+ },
+ "Rohit Sharma": {
+  "status": "ok",
+  "file": "rohit-sharma.png",
+  "author": "Mike Prince",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma_bowling_2014.jpg",
+  "title": "File:Rohit Sharma bowling 2014.jpg"
+ }
+}

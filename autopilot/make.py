@@ -112,8 +112,17 @@ def build(spec, outdir=None, procs=None):
         mp4 = gfx.render_video(r, wav, os.path.join(outdir, f"{spec['id']}.mp4"))
         theme = next(p for p in gfx.PALETTES if p["name"] == look["palette"])
         fx = "gfx:" + "/".join(look.values())
-    png = thumb.make(spec["thumb"], theme, os.path.join(outdir, f"{spec['id']}_thumb.png"))
+    cut = None
+    if not photo_list:
+        try:
+            from . import cutouts
+            cut = cutouts.for_spec(spec)
+        except Exception:
+            cut = None
+    png = thumb.make(spec["thumb"], theme, os.path.join(outdir, f"{spec['id']}_thumb.png"), cutout=cut)
     meta = metadata(spec, photo_list)
+    if cut:                                    # CC BY / BY-SA credit for the cut-out (video + thumbnail)
+        meta["description"] = meta["description"].replace("\n\nGraphics aur voice-over", "\n\n" + cut["credit"] + "\n\nGraphics aur voice-over", 1)
     with open(os.path.join(outdir, "meta.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=1)
     # frame-0 still for review
