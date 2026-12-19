@@ -1300,5 +1300,19 @@
    "layout": "card_stack",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "video": "auto-kohli-test-254-20191010",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "righteous_bebas",
+   "background": "diagonal_bands",
+   "transition": "whip_pan",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

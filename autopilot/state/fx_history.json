@@ -258,5 +258,10 @@
   "date": "2026-12-19",
   "video": "auto-kohli-test-243-20171202",
   "photo_fx": "cutout_parallax"
+ },
+ {
+  "date": "2026-12-19",
+  "video": "auto-kohli-test-254-20191010",
+  "photo_fx": "shape_mask"
  }
 ]

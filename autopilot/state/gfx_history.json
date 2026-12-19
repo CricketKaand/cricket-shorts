@@ -790,5 +790,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-kohli-test-254-20191010",
+  "look": {
+   "palette": "saffron",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]
