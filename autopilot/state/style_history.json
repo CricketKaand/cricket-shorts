@@ -1314,5 +1314,19 @@
    "layout": "centered_big",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "video": "long-odi-big-scores-2026-12-19",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bungee_mont",
+   "background": "radial_streaks",
+   "transition": "zoom_punch",
+   "caption": "neon_glow",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

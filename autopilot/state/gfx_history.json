@@ -799,5 +799,14 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "long-odi-big-scores-2026-12-19",
+  "look": {
+   "palette": "copper",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]
