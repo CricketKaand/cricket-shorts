@@ -1,0 +1,45 @@
+name: autopilot-factfinder
+# Owner 19 Dec 2026: keeps the fact bank full with no Hark tokens. Daily 06:30 IST; adds facts only when
+# unused < target. Every fact = Wikipedia list row + match/tour scorecard match (2 pages). No repeats.
+on:
+  schedule:
+    - cron: "0 1 * * *"     # 06:30 IST
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "keep at least this many unused facts"
+        default: "30"
+      max_add:
+        description: "max facts to add this run"
+        default: "12"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopilot-factfinder
+  cancel-in-progress: false
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Find + verify facts (stdlib only)
+        run: python -m autopilot.factfinder --target "${{ inputs.target || '30' }}" --max-add "${{ inputs.max_add || '12' }}" --max-try 80
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "CricketKaand"; git config user.email "CricketKaand@users.noreply.github.com"
+          git add data/facts_auto.json autopilot/state/factfinder_tried.json 2>/dev/null || true
+          git diff --cached --quiet && { echo "no change"; exit 0; }
+          git commit -q -m "factfinder: new verified facts [skip ci]"
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; sleep $((5 + RANDOM % 15)); done
+          echo "::warning::push failed"

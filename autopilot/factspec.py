@@ -18,7 +18,10 @@ MORNING_Q = os.path.join(C.ROOT, "data", "morning_queue.json")
 
 
 def facts():
-    return jload(C.FACTS, {"facts": []}).get("facts", [])
+    base = jload(C.FACTS, {"facts": []}).get("facts", [])
+    ids = {f["id"] for f in base}
+    auto = jload(os.path.join(C.ROOT, "data", "facts_auto.json"), {"facts": []}).get("facts", [])   # factfinder.py
+    return base + [f for f in auto if f["id"] not in ids]
 
 
 def used_ids():
