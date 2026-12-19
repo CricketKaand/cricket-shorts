@@ -817,5 +817,14 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "recap-151635-result",
+  "look": {
+   "palette": "saffron",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]
