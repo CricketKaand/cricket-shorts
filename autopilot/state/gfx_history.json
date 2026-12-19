@@ -808,5 +808,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-sharma-odi-209-20131102",
+  "look": {
+   "palette": "dusk",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]

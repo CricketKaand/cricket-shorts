@@ -1328,5 +1328,19 @@
    "layout": "card_stack",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "video": "auto-sharma-odi-209-20131102",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "slide_wipe",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]
