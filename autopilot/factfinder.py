@@ -32,7 +32,9 @@ EXTRA_HI = {"Virender Sehwag": "वीरेंद्र सहवाग", "Shik
             "Umesh Yadav": "उमेश यादव", "Bhuvneshwar Kumar": "भुवनेश्वर कुमार", "Venkatesh Prasad": "वेंकटेश प्रसाद",
             "Ajit Agarkar": "अजीत अगरकर", "Dilip Vengsarkar": "दिलीप वेंगसरकर", "Gundappa Viswanath": "गुंडप्पा विश्वनाथ",
             "Yuvraj Singh": "युवराज सिंह"}
-SURNAME = {"VVS Laxman": "Laxman", "MS Dhoni": "Dhoni", "KL Rahul": "Rahul", "Bishan Singh Bedi": "Bedi",
+SURNAME = {"Kapil Dev": "Kapil", "Harbhajan Singh": "Harbhajan", "Rohit Sharma": "Rohit", "Ishant Sharma": "Ishant",
+           "Yuvraj Singh": "Yuvraj", "Kuldeep Yadav": "Kuldeep", "Umesh Yadav": "Umesh", "Suryakumar Yadav": "Surya",
+           "Bhuvneshwar Kumar": "Bhuvneshwar", "Zaheer Khan": "Zaheer", "Axar Patel": "Axar", "VVS Laxman": "Laxman", "MS Dhoni": "Dhoni", "KL Rahul": "Rahul", "Bishan Singh Bedi": "Bedi",
            "Ravichandran Ashwin": "Ashwin", "Bhagwath Chandrasekhar": "Chandrasekhar", "Erapalli Prasanna": "Prasanna"}
 DEM = {"Australia": "Australian", "England": "English", "South Africa": "South African", "New Zealand": "New Zealand",
        "Pakistan": "Pakistani", "Sri Lanka": "Sri Lankan", "West Indies": "West Indian", "Bangladesh": "Bangladeshi",
