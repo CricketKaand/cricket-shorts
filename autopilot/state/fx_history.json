@@ -253,5 +253,10 @@
   "date": "2026-12-19",
   "video": "karun303",
   "photo_fx": "shape_mask"
+ },
+ {
+  "date": "2026-12-19",
+  "video": "auto-kohli-test-243-20171202",
+  "photo_fx": "cutout_parallax"
  }
 ]

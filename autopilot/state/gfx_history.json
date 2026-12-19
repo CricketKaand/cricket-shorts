@@ -781,5 +781,14 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "auto-kohli-test-243-20171202",
+  "look": {
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]

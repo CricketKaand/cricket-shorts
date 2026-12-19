@@ -1286,5 +1286,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "video": "auto-kohli-test-243-20171202",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "staatliches_pop",
+   "background": "radial_streaks",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]
