@@ -1258,5 +1258,19 @@
    "layout": "centered_big",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "video": "long-auto-mix2-2026w51-2026-12-19",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "staatliches_pop",
+   "background": "pitch_stripes",
+   "transition": "flash_cut",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "am_f_c_g_100"
+  }
  }
 ]
