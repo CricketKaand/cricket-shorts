@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:52+05:30",
+ "updated": "2026-12-19T08:42+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -146,14 +146,14 @@
    "id": 151635,
    "desc": "3rd ODI",
    "format": "ODI",
-   "series": "Sri Lanka tour of India, 2026",
+   "series": "India v Sri Lanka",
    "start": 1797669000000,
    "end": 1797697800000,
    "team1": "India",
    "team2": "Sri Lanka",
    "venue": "Narendra Modi Stadium",
    "city": "Ahmedabad",
-   "state": "Upcoming",
+   "state": "Preview",
    "status": "Match starts at Dec 19, 08:30 GMT"
   },
   {

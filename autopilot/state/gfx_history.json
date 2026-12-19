@@ -772,5 +772,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "karun303",
+  "look": {
+   "palette": "dusk",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]

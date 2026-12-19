@@ -1272,5 +1272,19 @@
    "layout": "card_stack",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-19",
+  "video": "karun303",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "righteous_bebas",
+   "background": "halftone_dots",
+   "transition": "zoom_punch",
+   "caption": "slide_mask",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

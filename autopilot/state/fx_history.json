@@ -248,5 +248,10 @@
   "date": "2026-12-18",
   "video": "dhoni3icc",
   "photo_fx": "cutout_parallax"
+ },
+ {
+  "date": "2026-12-19",
+  "video": "karun303",
+  "photo_fx": "shape_mask"
  }
 ]
