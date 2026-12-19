@@ -341,6 +341,14 @@ def build(c, src2, ex):
         scenes.append(res_scene)
         summary += f" Natija: {res_txt}."
     scenes.append(cta)
+    try:                                       # views feedback: prefer the title style that gets more views
+        from . import perf
+        best = sorted(titles, key=lambda t: -perf.lift("title_style", perf.title_style(t)))
+        if perf.lift("title_style", perf.title_style(best[0])) > 0.05:
+            titles = best
+            seed = 0
+    except Exception:
+        pass
     title = next((t for t in titles[seed % len(titles):] + titles if len(t) <= C.TITLE_MAX), None)
     if not title:
         return None

@@ -49,6 +49,17 @@ def pick_look(vid, record=True):
     rnd = zlib.crc32(vid.encode()) % 9973
     def choose(opts, key):
         ok = [o for o in opts if o != last.get(key)]
+        try:                                   # views feedback (perf.py): better looks come up more often
+            from . import perf
+            if key in ("palette", "font"):
+                w = [max(0.25, 1 + perf.lift(key, o, "long" if "long" in vid else "shorts")) for o in ok]
+                x = (rnd % 1000) / 1000 * sum(w)
+                for o, wi in zip(ok, w):
+                    x -= wi
+                    if x <= 0:
+                        return o
+        except Exception:
+            pass
         return ok[rnd % len(ok)]
     look = {"palette": choose([p["name"] for p in PALETTES], "palette"), "font": choose(HEAD_FONTS, "font"),
             "bars": choose(BAR_STYLES, "bars"), "align": choose(["c", "l"], "align") if "long" not in vid else "l"}

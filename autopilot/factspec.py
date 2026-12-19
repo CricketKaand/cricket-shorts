@@ -125,6 +125,18 @@ def current_squad():
     return names
 
 
+def _perf_bonus(f):
+    """Up to about +-30: players / format / title style that got more views than the channel average."""
+    try:
+        from . import perf
+        pl = [perf.lift("players", p) for p in f.get("players", [])]
+        b = (max(pl) if pl else 0) * 25 + perf.lift("format", f.get("format", "")) * 10 \
+            + perf.lift("title_style", perf.title_style(f.get("title"))) * 8
+        return max(-30.0, min(30.0, b))
+    except Exception:
+        return 0.0
+
+
 def rank(for_date, exclude=(), news=None, squad=None, seed=None):
     """Facts ordered best-first for a publish date: anniversary > in the news > current squad > rest."""
     news = news if news is not None else ""
@@ -151,6 +163,7 @@ def rank(for_date, exclude=(), news=None, squad=None, seed=None):
         for kw in f.get("keywords", []):
             if kw.lower() in news:
                 s += 10
+        s += _perf_bonus(f)                    # views feedback (perf.py, owner 19 Dec 2026)
         scored.append((s, ann, f))
     scored.sort(key=lambda x: -x[0])
     return [(f, ann) for s, ann, f in scored]
