@@ -10,5 +10,20 @@
  "auto-dev-test-9w83-19831112": "ok",
  "auto-singh-test-8w84-20010318": "ok",
  "auto-kohli-test-235-20161208": "ok",
- "auto-sharma-odi-209-20131102": "ok"
+ "auto-sharma-odi-209-20131102": "ok",
+ "auto-dravid-test-233-20031208": "nomatch",
+ "auto-sehwag-test-254-20060116": "ok",
+ "auto-tendulkar-test-241-20040102": "nomatch",
+ "auto-tendulkar-odi-186-19991108": "nomatch",
+ "auto-gavaskar-test-236-19831228": "ok",
+ "auto-kohli-test-243-20171202": "ok",
+ "auto-harbhajan-test-7w48-20021009": "ok",
+ "auto-jadeja-test-7w48-20161216": "ok",
+ "auto-pujara-test-206-20121115": "ok",
+ "auto-kapil-test-7w56-19800115": "ok",
+ "auto-kumble-test-7w59-19940118": "ok",
+ "auto-ashwin-test-7w59-20161008": "ok",
+ "auto-harbhajan-test-7w62-20051218": "ok",
+ "auto-kumble-test-7w63-20050316": "ok",
+ "auto-tendulkar-test-214-20101009": "ok"
 }
