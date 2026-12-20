@@ -1,86 +1,86 @@
 {
- "updated": "2026-12-19T01:44+00:00",
- "videos": 78,
+ "updated": "2026-12-20T01:39+00:00",
+ "videos": 80,
  "shorts": {
-  "mean_log_views": 4.694,
+  "mean_log_views": 4.664,
   "n": 45,
   "median_views": 221,
   "players": {
    "Rishabh Pant": {
     "n": 1,
-    "lift": -0.499
+    "lift": -0.495
    },
    "Shubman Gill": {
     "n": 4,
-    "lift": -0.108
+    "lift": -0.101
    },
    "Virat Kohli": {
     "n": 5,
-    "lift": 0.244
+    "lift": 0.251
    },
    "Hardik Pandya": {
     "n": 1,
-    "lift": -0.074
+    "lift": -0.071
    },
    "Suryakumar Yadav": {
     "n": 2,
-    "lift": -0.28
+    "lift": -0.275
    },
    "Akash Deep": {
     "n": 1,
-    "lift": 0.025
+    "lift": 0.028
    },
    "Sanju Samson": {
     "n": 1,
-    "lift": -0.276
+    "lift": -0.273
    },
    "Rohit Sharma": {
     "n": 5,
-    "lift": -0.012
+    "lift": -0.009
    },
    "Shreyas Iyer": {
     "n": 1,
-    "lift": -0.311
+    "lift": -0.308
    },
    "Jasprit Bumrah": {
     "n": 2,
-    "lift": -0.146
+    "lift": -0.142
    },
    "Yashasvi Jaiswal": {
     "n": 1,
-    "lift": 0.335
+    "lift": 0.337
    },
    "Ravichandran Ashwin": {
     "n": 2,
-    "lift": -0.051
+    "lift": -0.055
    },
    "Cheteshwar Pujara": {
     "n": 1,
-    "lift": 0.013
+    "lift": 0.016
    },
    "VVS Laxman": {
     "n": 1,
-    "lift": -0.247
+    "lift": -0.245
    },
    "Rahul Dravid": {
     "n": 2,
-    "lift": 0.002
+    "lift": 0.006
    },
    "Kapil Dev": {
     "n": 1,
-    "lift": 0.224
+    "lift": 0.227
    },
    "Mohinder Amarnath": {
     "n": 1,
-    "lift": 0.224
+    "lift": 0.227
    },
    "Sourav Ganguly": {
     "n": 1,
-    "lift": 0.249
+    "lift": 0.252
    },
    "Mohammed Siraj": {
     "n": 1,
-    "lift": -0.613
+    "lift": -0.611
    },
    "Sachin Tendulkar": {
     "n": 3,
@@ -88,7 +88,7 @@
    },
    "Abhishek Sharma": {
     "n": 1,
-    "lift": -0.12
+    "lift": -0.119
    },
    "Yuvraj Singh": {
     "n": 1,
@@ -96,7 +96,7 @@
    },
    "Chetan Sharma": {
     "n": 1,
-    "lift": -0.17
+    "lift": -0.169
    },
    "Virender Sehwag": {
     "n": 2,
@@ -104,11 +104,11 @@
    },
    "MS Dhoni": {
     "n": 3,
-    "lift": 0.154
+    "lift": 0.146
    },
    "Gautam Gambhir": {
     "n": 2,
-    "lift": 0.106
+    "lift": 0.101
    },
    "Sunil Gavaskar": {
     "n": 1,
@@ -116,35 +116,35 @@
    },
    "Harbhajan Singh": {
     "n": 1,
-    "lift": -0.049
+    "lift": -0.062
    },
    "Anil Kumble": {
     "n": 1,
-    "lift": 0.08
+    "lift": 0.066
    }
   },
   "format": {
    "TEST": {
     "n": 14,
-    "lift": -0.012
+    "lift": -0.015
    },
    "T20": {
     "n": 6,
-    "lift": -0.544
+    "lift": -0.54
    },
    "ODI": {
     "n": 17,
-    "lift": 0.236
+    "lift": 0.238
    }
   },
   "title_style": {
    "number-first": {
     "n": 21,
-    "lift": 0.03
+    "lift": 0.031
    },
    "name-first": {
     "n": 24,
-    "lift": -0.026
+    "lift": -0.028
    }
   },
   "palette": {},
@@ -157,79 +157,84 @@
    },
    {
     "vid": "HCALWQu-aV4",
-    "views": 1070,
+    "views": 1071,
     "title": "254* Kohli ka sabse bada Test score, 7 double century ka…"
    },
    {
-    "vid": "pFFcnBnBI60",
-    "views": 525,
-    "title": "India ne SL ko 96 run se haraya! 2nd ODI"
-   },
-   {
     "vid": "K3dxpIqmGZs",
-    "views": 1026,
+    "views": 1028,
     "title": "49 se 50: Kohli ne Sachin ka record Sachin ke saamne toda"
    },
    {
-    "vid": "s6zpAlteddY",
-    "views": 719,
-    "title": "Dhoni 91*, Gambhir 97: 28 saal baad World Cup ghar aaya"
+    "vid": "pFFcnBnBI60",
+    "views": 541,
+    "title": "India ne SL ko 96 run se haraya! 2nd ODI"
+   },
+   {
+    "vid": "deAN1A9pNhk",
+    "views": 972,
+    "title": "712 run, 2 double century: Jaiswal ki England ke khilaaf…"
    }
   ]
  },
  "long": {
-  "mean_log_views": 3.22,
-  "n": 33,
-  "median_views": 45,
+  "mean_log_views": 3.196,
+  "n": 35,
+  "median_views": 43,
   "players": {},
   "format": {},
   "title_style": {
    "name-first": {
-    "n": 33,
+    "n": 35,
     "lift": 0.0
    }
   },
   "palette": {
    "dusk": {
-    "n": 7,
-    "lift": -0.087
+    "n": 8,
+    "lift": -0.122
    },
    "copper": {
     "n": 6,
-    "lift": 0.364
+    "lift": 0.358
    },
    "saffron": {
     "n": 3,
-    "lift": -0.054
+    "lift": -0.056
    },
    "maroon": {
-    "n": 6,
-    "lift": -0.083
+    "n": 7,
+    "lift": -0.073
    },
    "rust": {
     "n": 7,
-    "lift": -0.349
+    "lift": -0.366
    },
    "ember": {
     "n": 4,
-    "lift": 0.308
+    "lift": 0.404
    }
   },
   "font": {
    "BebasNeue-Regular.ttf": {
     "n": 12,
-    "lift": -0.019
+    "lift": -0.033
    },
    "Staatliches-Regular.ttf": {
-    "n": 10,
-    "lift": 0.087
+    "n": 11,
+    "lift": 0.106
    },
    "Anton-Regular.ttf": {
-    "n": 11,
-    "lift": -0.06
+    "n": 12,
+    "lift": -0.067
    }
   },
   "top": [
+   {
+    "vid": "TMKXYlwc4kk",
+    "views": 149,
+    "title": "India ke 9 sabse khatarnak bowling kaand | Top 9"
+   },
    {
     "vid": "44uAsLUSh9E",
     "views": 197,
@@ -249,11 +254,6 @@
     "vid": "zdMIiDwVNrw",
     "views": 159,
     "title": "India ke 10 sabse bade ODI kaand | Top 10"
-   },
-   {
-    "vid": "Z9eVCyj4bo0",
-    "views": 126,
-    "title": "India ke 10 sabse bade TEST kaand | Top 10"
    }
   ]
  }
