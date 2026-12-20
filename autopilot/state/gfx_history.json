@@ -835,5 +835,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-gill-odi-223-20260930",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]

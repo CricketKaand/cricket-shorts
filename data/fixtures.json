@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-19T21:35+05:30",
+ "updated": "2026-12-20T13:39+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
-  {
-   "id": 175190,
-   "desc": "11th/12th Bowl, Play-off",
-   "format": "T20",
-   "series": "Hong Kong Sixes 2026",
-   "start": 1793497200000,
-   "end": 1793509800000,
-   "team1": "Bangladesh",
-   "team2": "India",
-   "venue": "Mission Road Ground",
-   "city": "Mong Kok",
-   "state": "Complete",
-   "status": "India won by 5 wkts"
-  },
   {
    "id": 161245,
    "desc": "1st ODI",

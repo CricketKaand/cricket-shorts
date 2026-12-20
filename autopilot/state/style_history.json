@@ -1370,5 +1370,19 @@
    "layout": "card_stack",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "video": "auto-gill-odi-223-20260930",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "bungee_mont",
+   "background": "radial_streaks",
+   "transition": "flash_cut",
+   "caption": "neon_glow",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]
