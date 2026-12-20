@@ -3,7 +3,7 @@
   python -m autopilot.selfcheck            (workflow autopilot-selfcheck.yml)
 
 1. YouTube refresh token works and belongs to Cricket Kaand (else Telegram: token dead -> re-auth needed).
-2. Today's uploads (IST, by upload time, same count the caps use): target 4 Shorts + 2 long.
+2. Today's uploads (IST, by upload time, same count the caps use): target 5 Shorts + 1 long.
    Short of target -> dispatches autopilot-facts / autopilot-long (live) once each, caps still apply there.
 3. Every autopilot cron workflow is enabled (re-enables a disabled one) and ran in the last 26 h.
 4. Fact bank / long topic pool runway (Telegram when < 7 days of fresh facts left).
@@ -14,13 +14,13 @@ import json, os, sys, urllib.request
 from . import config as C
 from .util import log, gh_out, summary
 
-TARGET_SHORTS, TARGET_LONG = 4, 2
+TARGET_SHORTS, TARGET_LONG = 5, 1          # owner 20 Dec 2026: more Shorts, 1 long
 import datetime as _dt
 if _dt.datetime.utcnow().date().isoformat() <= "2026-12-18":
     TARGET_SHORTS = 2                      # fact cap till 18 Dec (owner 4 Dec 2026: no repeats)
 CRON_WF = ["autopilot-morning.yml", "autopilot-facts.yml", "autopilot-long.yml", "autopilot-nomiss.yml",
            "autopilot-guard.yml", "autopilot-match.yml", "omni-prerender.yml", "autopilot-selfcheck.yml",
-           "keepalive.yml"]
+           "keepalive.yml", "autopilot-live.yml", "autopilot-retry.yml", "autopilot-factfinder.yml"]
 DAILY = {"autopilot-morning.yml", "autopilot-facts.yml", "autopilot-long.yml", "autopilot-nomiss.yml",
          "autopilot-guard.yml"}
 

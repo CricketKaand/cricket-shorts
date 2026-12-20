@@ -4,7 +4,7 @@ name: autopilot-long
 on:
   schedule:
     - cron: "0 2 * * *"     # 07:30 IST (am slot; earlier for the OmniVoice matrix, 4 Dec)
-    - cron: "0 13 * * *"    # 18:30 IST (pm slot)
+    # pm slot (18:30 IST) off since 20 Dec 2026: owner wants more Shorts, long 1/day (dispatch slot=pm still works)
   workflow_dispatch:
     inputs:
       tts:

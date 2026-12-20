@@ -6,6 +6,7 @@
   python -m autopilot.run facts           17:00 IST classic-record Short (+ catch-up recap first)
   python -m autopilot.run match           recap a finished match / Test stumps (match-window crons)
   python -m autopilot.run nomiss          20:00 IST: if nothing went public today, upload a fact
+  python -m autopilot.run live            match preview / innings-break Short (autopilot/live.py)
   python -m autopilot.run guard           daily copyright guard
   python -m autopilot.run selftest        checks everything except uploading
   python -m autopilot.run fixtures        refresh data/fixtures.json
@@ -130,6 +131,21 @@ def catch_up_recap(ch=None):
     return None
 
 
+def match_reserve():
+    """Shorts kept free for match content today: limited-overs = innings break + result (2), Test = stumps/result (1)."""
+    from . import match as M
+    now = dt.datetime.now(dt.timezone.utc); today = C.now_ist().date()
+    try:
+        for m in M.fixtures():
+            st = dt.datetime.fromtimestamp(m["start"] / 1000, dt.timezone.utc)
+            en = dt.datetime.fromtimestamp(max(m["end"], m["start"]) / 1000, dt.timezone.utc)
+            if st.astimezone(C.IST).date() == today or st <= now <= en + dt.timedelta(hours=6):
+                return 1 if m["format"] == "TEST" else 2
+    except Exception as e:
+        log("match_reserve check failed", type(e).__name__)
+    return 0
+
+
 def match_today():
     """India match starting today (IST) or in progress: a recap may need one Short slot."""
     from . import match as M
@@ -148,7 +164,7 @@ def match_today():
 def slot_name():
     """facts13 / facts17 / facts21 from the IST hour the run started."""
     h = C.now_ist().hour
-    return "facts" + str(min((13, 17, 21), key=lambda x: abs(x - h)))
+    return "facts" + str(min((13, 15, 17, 21), key=lambda x: abs(x - h)))
 
 
 def ranked_facts():
@@ -197,7 +213,7 @@ def fact_upload(slot):
         log("dry-run fact built:", built["meta"]["title"]); return None
     if slot == "facts":
         slot = slot_name()
-    vid, _ = P.upload(spec, built, slot, ch=ch, reserve=1 if match_today() else 0)
+    vid, _ = P.upload(spec, built, slot, ch=ch, reserve=match_reserve())
     return vid
 
 
@@ -412,7 +428,8 @@ def main(argv):
             return mode_plan(argv[1])
         fn = {"morning": mode_morning, "morning-direct": lambda: mode_morning(direct=True), "facts": mode_facts,
               "match": mode_match, "nomiss": mode_nomiss, "long": mode_long,
-              "squad": lambda: __import__("autopilot.squad", fromlist=["x"]).run(), "guard": mode_guard, "selftest": mode_selftest,
+              "squad": lambda: __import__("autopilot.squad", fromlist=["x"]).run(),
+              "live": lambda: __import__("autopilot.live", fromlist=["x"]).run(), "guard": mode_guard, "selftest": mode_selftest,
               "fixtures": lambda: __import__("autopilot.match", fromlist=["x"]).refresh_fixtures()}[mode]
         fn()
     except SystemExit:

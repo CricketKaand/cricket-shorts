@@ -1,0 +1,33 @@
+name: autopilot-retry
+# Owner 20 Dec 2026: a run that failed today is retried automatically (max 2 per workflow per day), Telegram if it still fails.
+on:
+  schedule:
+    - cron: "45 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: autopilot-retry
+  cancel-in-progress: false
+
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    if: ${{ github.event_name == 'workflow_dispatch' || vars.AUTOUPLOAD != 'off' }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+      TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m autopilot.retry
+      - name: Save state
+        if: always()
+        run: bash .github/actions/ap-setup/commit_state.sh retry

@@ -13,8 +13,8 @@ AP = os.path.join(ROOT, "autopilot")
 CHANNEL_ID = "UCyRNiP_aQwCi_6WPwYZ4Ouw"      # Cricket Kaand. NEVER CrikYug.
 CHANNEL_NAME_MUST_CONTAIN = "kaand"           # second guard on the channel title (lowercase match)
 MAX_UPLOADS_PER_DAY = 6                       # counted on the channel itself, IST day (quota 10k / ~1,600 per upload)
-MAX_SHORTS_PER_DAY = 4                        # fact Shorts + match recaps (a recap replaces a fact Short)
-MAX_LONG_PER_DAY = 2
+MAX_SHORTS_PER_DAY = 5                        # owner 20 Dec 2026 "shorts jayda": 5 Shorts + 1 long (was 4 + 2); total 6 = quota
+MAX_LONG_PER_DAY = 1                          # owner 20 Dec 2026: long median 45 views vs Shorts 221 -> 1/day (08:30 IST)
 # Owner 4 Dec 2026: koi fact repeat NAHI (no rotation). Fact bank 18 Dec tak chale isliye fact Shorts max 2/day tab tak.
 NO_REUSE = True
 FACT_DAILY_CAP = 2

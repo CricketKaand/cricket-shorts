@@ -40,7 +40,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python -m autopilot.perf
       - name: Find + verify facts (stdlib only)
-        run: python -m autopilot.factfinder --target "${{ inputs.target || '30' }}" --max-add "${{ inputs.max_add || '12' }}" --max-try 80
+        run: python -m autopilot.factfinder --target "${{ inputs.target || '45' }}" --max-add "${{ inputs.max_add || '15' }}" --max-try 80
       - name: Commit
         if: always()
         run: |

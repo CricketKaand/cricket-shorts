@@ -24,23 +24,42 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
-def get(player):
-    """{path, credit} for a player whose cut-out exists, else None."""
+HIST = os.path.join(C.STATE_DIR, "cutout_history.json")      # file -> last IST date used (photo rotation)
+MAX_VARIANTS = 5                                               # owner 20 Dec 2026: "ek hi photo bar bar mat use karna"
+
+
+def variants(e):
+    """All cut-outs of one index entry: the first one (old schema) + e['more']."""
+    out = []
+    if e.get("status") == "ok" and e.get("file"):
+        out.append({k: e.get(k) for k in ("file", "author", "license", "page", "title")})
+    out += [v for v in e.get("more", []) if v.get("file")]
+    return [v for v in out if os.path.exists(os.path.join(DIR, v["file"]))]
+
+
+def get(player, mark=False):
+    """{path, credit} for a player's least recently used cut-out, else None. mark=True records the use."""
     if not enabled() or not player:
         return None
-    e = jload(INDEX, {}).get(player)
-    if not e or e.get("status") != "ok":
+    vs = variants(jload(INDEX, {}).get(player) or {})
+    if not vs:
         return None
-    path = os.path.join(DIR, e["file"])
-    if not os.path.exists(path):
-        return None
-    return {"path": path, "credit": f"Photo (cut-out): {e['author']} / {e['license']} via Wikimedia Commons ({e['page']})"}
+    hist = jload(HIST, {})
+    v = min(vs, key=lambda x: (hist.get(x["file"], ""), vs.index(x)))      # never used first, then oldest
+    if mark:
+        hist[v["file"]] = C.now_ist().isoformat(timespec="minutes"); jsave(HIST, hist)
+    return {"path": os.path.join(DIR, v["file"]), "file": v["file"],
+            "credit": f"Photo (cut-out): {v['author']} / {v['license']} via Wikimedia Commons ({v['page']})"}
 
 
 def for_spec(spec):
     """Cut-out for a Short's main player (facts with exactly one India player listed first)."""
     pl = spec.get("players") or []
-    return get(pl[0]) if pl else None
+    if not pl:
+        return None
+    if "_cutout" not in spec:                 # one pick per video (render + thumb + credit agree), rotation recorded
+        spec["_cutout"] = get(pl[0], mark=os.environ.get("AP_DRY_RUN") != "1")
+    return spec["_cutout"]
 
 
 def credit_lines(spec):
@@ -65,39 +84,86 @@ def _players():
     return seen
 
 
-def build(max_new=25):
+def _candidates(p, limit=MAX_VARIANTS + 3):
+    """Free-licence Commons photos of one player from several searches (title must name the player)."""
     from . import photos as P
-    from PIL import Image
+    import re as _re
+    sur = p.split()[-1].lower(); first = p.split()[0].lower()
+    seen, out = set(), []
+    for q in (f"{p} cricket", p, f"{p} batting", f"{p} bowling", f"{p} India", f"{sur} cricketer"):
+        try:
+            d = P._api({"action": "query", "list": "search", "srsearch": f"{q} filetype:bitmap", "srnamespace": 6, "srlimit": 20})
+        except Exception as e:
+            log("commons search failed:", type(e).__name__); continue
+        for hit in d.get("query", {}).get("search", []):
+            t = hit["title"]; tl = t.lower()
+            if t in seen or sur not in tl or not (first in tl or "cricket" in tl):
+                continue
+            seen.add(t)
+            if _re.search(r"logo|signature|autograph|map|flag|crest|\.svg|statue|poster|stamp|jersey|kit|museum|wax|\bwith\b|consulate|president|award|trophy", tl):
+                continue
+            ph = P.fetch(t)
+            if ph and ph.get("w", 0) >= 500 and ph.get("h", 0) >= 0.55 * ph.get("w", 1):
+                out.append(ph)
+            if len(out) >= limit:
+                return out
+    return out
+
+
+def _make(ph, fn):
+    from . import photos as P
+    cut = P.cutout(ph)
+    if cut is None:
+        return None
+    bb = cut.split()[3].getbbox()
+    if bb:
+        cut = cut.crop(bb)
+    if cut.height < 420:
+        return None
+    cut.thumbnail((900, 1150))
+    cut.save(os.path.join(DIR, fn), optimize=True)
+    return {"file": fn, "author": ph.get("author", "?"), "license": ph.get("license", "?"),
+            "page": ph.get("page", ""), "title": ph.get("title", "")}
+
+
+def build(max_new=25):
+    """Top up every player to MAX_VARIANTS different cut-outs (players with none are retried weekly)."""
+    import datetime as _dt
     os.makedirs(DIR, exist_ok=True)
     idx = jload(INDEX, {})
     done = 0
+    today = _dt.date.today().isoformat()
     for p in _players():
         if done >= max_new:
             break
-        if p in idx and idx[p].get("status") in ("ok", "none"):
+        e = idx.get(p) or {}
+        have = variants(e)
+        if len(have) >= MAX_VARIANTS:
             continue
-        sur = p.split()[-1]
-        ph = P.search(f"{p} cricket", need_words=[sur.lower()]) or P.search(p, need_words=[sur.lower()])
+        if e.get("checked") and (_dt.date.fromisoformat(today) - _dt.date.fromisoformat(e["checked"])).days < 7:
+            continue
         done += 1
-        if not ph:
-            idx[p] = {"status": "none"}; log("no free photo:", p); continue
-        cut = P.cutout(ph)
-        if cut is None:
-            idx[p] = {"status": "none", "page": ph.get("page")}; log("cutout failed:", p); continue
-        bb = cut.split()[3].getbbox()
-        if bb:
-            cut = cut.crop(bb)
-        if cut.height < 420:
-            idx[p] = {"status": "none", "page": ph.get("page")}; log("cutout too small:", p); continue
-        cut.thumbnail((900, 1150))
-        fn = slug(p) + ".png"
-        cut.save(os.path.join(DIR, fn), optimize=True)
-        idx[p] = {"status": "ok", "file": fn, "author": ph.get("author", "?"), "license": ph.get("license", "?"),
-                  "page": ph.get("page", ""), "title": ph.get("title", "")}
-        log("cutout ok:", p, ph.get("license"))
-    jsave(INDEX, idx)
+        used_titles = {v.get("title") for v in have}
+        for ph in _candidates(p):
+            if len(have) >= MAX_VARIANTS:
+                break
+            if ph.get("title") in used_titles:
+                continue
+            v = _make(ph, f"{slug(p)}-{len(have) + 1}.png" if have else slug(p) + ".png")
+            if not v:
+                continue
+            used_titles.add(v["title"]); have.append(v)
+            log("cutout ok:", p, len(have), v["license"])
+        if have:
+            e = dict(have[0], status="ok", more=have[1:])
+        else:
+            e = {"status": "none"}
+        e["checked"] = today
+        idx[p] = e
+        jsave(INDEX, idx)
     ok = sum(1 for v in idx.values() if v.get("status") == "ok")
-    log(f"cutouts: {ok} players ready, {len(idx)} checked")
+    nv = sum(len(variants(v)) for v in idx.values())
+    log(f"cutouts: {ok} players ready, {nv} cut-outs total, {len(idx)} checked")
     return ok
 
 
