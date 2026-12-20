@@ -853,5 +853,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-jadeja-test-7w48-20161216",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "sharp",
+   "align": "c"
+  }
  }
 ]

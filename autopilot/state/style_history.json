@@ -1398,5 +1398,19 @@
    "layout": "card_stack",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "video": "auto-jadeja-test-7w48-20161216",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "luckiest_mont",
+   "background": "diagonal_bands",
+   "transition": "whip_pan",
+   "caption": "pop_bounce",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

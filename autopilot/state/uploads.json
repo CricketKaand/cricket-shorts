@@ -3059,5 +3059,33 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
    "https://en.wikipedia.org/wiki/English_cricket_team_in_India_in_2016"
   ]
+ },
+ {
+  "video_id": "t4azw1P3XyY",
+  "id": "auto-jadeja-test-7w48-20161216",
+  "slot": "facts21",
+  "title": "7 wicket, 48 run: Jadeja vs England 2016",
+  "uploaded_at": "2026-12-20T21:40+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 22.7,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "luckiest_mont",
+   "background": "diagonal_bands",
+   "transition": "whip_pan",
+   "caption": "pop_bounce",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/sharp/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravindra_Jadeja",
+   "https://en.wikipedia.org/wiki/English_cricket_team_in_India_in_2016"
+  ]
  }
 ]
