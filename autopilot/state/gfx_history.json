@@ -844,5 +844,14 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "auto-kohli-test-235-20161208",
+  "look": {
+   "palette": "ember",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

@@ -1384,5 +1384,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "video": "auto-kohli-test-235-20161208",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "staatliches_pop",
+   "background": "pitch_stripes",
+   "transition": "rgb_glitch",
+   "caption": "underline_sweep",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
