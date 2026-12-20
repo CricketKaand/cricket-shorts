@@ -862,5 +862,14 @@
    "bars": "sharp",
    "align": "c"
   }
+ },
+ {
+  "video": "auto-gill-test-269-20250702",
+  "look": {
+   "palette": "copper",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

@@ -1412,5 +1412,19 @@
    "layout": "split_left",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "video": "auto-gill-test-269-20250702",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bebas_poppins",
+   "background": "halftone_dots",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

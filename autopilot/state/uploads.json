@@ -3087,5 +3087,33 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravindra_Jadeja",
    "https://en.wikipedia.org/wiki/English_cricket_team_in_India_in_2016"
   ]
+ },
+ {
+  "video_id": "lBCL1vVHoxE",
+  "id": "auto-gill-test-269-20250702",
+  "slot": "facts21",
+  "title": "387 gend, 269 run: Gill vs England 2025",
+  "uploaded_at": "2026-12-20T23:05+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 20.1,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bebas_poppins",
+   "background": "halftone_dots",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:copper/BebasNeue-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Shubman_Gill",
+   "https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_2025"
+  ]
  }
 ]
