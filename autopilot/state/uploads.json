@@ -2975,5 +2975,33 @@
    "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
    "https://www.indiatoday.in/sports/story/sachin-tendulkar-birthday-turns-46-1508795-2019-04-24"
   ]
+ },
+ {
+  "video_id": "th1vk7nnRNU",
+  "id": "auto-sharma-odi-209-20131102",
+  "slot": "morning",
+  "title": "158 gend, 209 run: Rohit vs Australia 2013",
+  "uploaded_at": "2026-12-20T08:35+05:30",
+  "publish_at": "2026-12-20T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 22.5,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "slide_wipe",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:dusk/Staatliches-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rohit_Sharma",
+   "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2013–14"
+  ]
  }
 ]
