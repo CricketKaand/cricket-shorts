@@ -1,199 +1,951 @@
 {
  "Virat Kohli": {
-  "status": "ok",
   "file": "virat-kohli.png",
   "author": "Anand Anil",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_portrait.jpg",
-  "title": "File:Virat Kohli portrait.jpg"
+  "title": "File:Virat Kohli portrait.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "virat-kohli-2.png",
+    "author": "Dee03",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_batting_2013.jpg",
+    "title": "File:Virat Kohli batting 2013.jpg"
+   },
+   {
+    "file": "virat-kohli-3.png",
+    "author": "Chubby Chandru",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_and_Yuvraj_Singh_in_ODI_cricket_match_December_2010.jpg",
+    "title": "File:Virat Kohli and Yuvraj Singh in ODI cricket match December 2010.jpg"
+   },
+   {
+    "file": "virat-kohli-4.png",
+    "author": "lensbug.chandru",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_Batting.jpg",
+    "title": "File:Virat Kohli Batting.jpg"
+   },
+   {
+    "file": "virat-kohli-5.png",
+    "author": "NAPARAZZI",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_January_2015.jpg",
+    "title": "File:Virat Kohli January 2015.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Rohit Sharma": {
-  "status": "ok",
   "file": "rohit-sharma.png",
   "author": "Mike Prince",
   "license": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma_bowling_2014.jpg",
-  "title": "File:Rohit Sharma bowling 2014.jpg"
+  "title": "File:Rohit Sharma bowling 2014.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "rohit-sharma-2.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma_bowling.jpg",
+    "title": "File:Rohit Sharma bowling.jpg"
+   },
+   {
+    "file": "rohit-sharma-3.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma_fielding.jpg",
+    "title": "File:Rohit Sharma fielding.jpg"
+   },
+   {
+    "file": "rohit-sharma-4.png",
+    "author": "Bahnfrend",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma_Batting.jpg",
+    "title": "File:Rohit Sharma Batting.jpg"
+   },
+   {
+    "file": "rohit-sharma-5.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma.jpg",
+    "title": "File:Rohit Sharma.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Sachin Tendulkar": {
-  "status": "none",
-  "page": "https://commons.wikimedia.org/wiki/File:Sachin_Tendulkar_at_MRF_Promotion_Event.jpg"
+  "file": "sachin-tendulkar.png",
+  "author": "British High Commission, New Delhi",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit(26271019082).jpg",
+  "title": "File:The cricket legend Sachin Tendulkar at the Oval Maidan in Mumbai During the Duke and Duchess of Cambridge Visit(26271019082).jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "sachin-tendulkar-2.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sachin_Tendulkar_fielding.jpg",
+    "title": "File:Sachin Tendulkar fielding.jpg"
+   },
+   {
+    "file": "sachin-tendulkar-3.png",
+    "author": "British High Commission, New Delhi",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Duke_and_Duchess_of_Cambridge_met_cricket_legends_Sachin_Tendulkar_and_Dilip_Vengsarkar_at_the_Oval_Maidan_in_Mumbai_(26337321926).jpg",
+    "title": "File:The Duke and Duchess of Cambridge met cricket legends Sachin Tendulkar and Dilip Vengsarkar at the Oval Maidan in Mumbai (26337321926).jpg"
+   },
+   {
+    "file": "sachin-tendulkar-4.png",
+    "author": "British High Commission, New Delhi",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:The_cricket_legend_Sachin_Tendulkar_and_his_wife_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit_(26271016972).jpg",
+    "title": "File:The cricket legend Sachin Tendulkar and his wife at the Oval Maidan in Mumbai During the Duke and Duchess of Cambridge Visit (26271016972).jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Yuvraj Singh": {
-  "status": "ok",
   "file": "yuvraj-singh.png",
   "author": "Bollywood Hungama",
   "license": "CC BY 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Yuvraj_Singh_appointed_as_Ulysse_Nardin_watch_brand_ambassador.jpeg",
-  "title": "File:Yuvraj Singh appointed as Ulysse Nardin watch brand ambassador.jpeg"
+  "title": "File:Yuvraj Singh appointed as Ulysse Nardin watch brand ambassador.jpeg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "yuvraj-singh-2.png",
+    "author": "Chubby Chandru",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_and_Yuvraj_Singh_in_ODI_cricket_match_December_2010.jpg",
+    "title": "File:Virat Kohli and Yuvraj Singh in ODI cricket match December 2010.jpg"
+   },
+   {
+    "file": "yuvraj-singh-3.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yuvraj_Singh_fielding.jpg",
+    "title": "File:Yuvraj Singh fielding.jpg"
+   },
+   {
+    "file": "yuvraj-singh-4.png",
+    "author": "Riana",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yuvraj_Singh_1.jpg",
+    "title": "File:Yuvraj Singh 1.jpg"
+   },
+   {
+    "file": "yuvraj-singh-5.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yuvraj_Singh_batting.jpg",
+    "title": "File:Yuvraj Singh batting.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Kapil Dev": {
-  "status": "ok",
   "file": "kapil-dev.png",
   "author": "DesiBoy101",
   "license": "CC BY 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Jersey_of_Kapil_Dev_at_Blades_of_Glory_Cricket_Museum,_Pune.jpg",
-  "title": "File:Jersey of Kapil Dev at Blades of Glory Cricket Museum, Pune.jpg"
+  "title": "File:Jersey of Kapil Dev at Blades of Glory Cricket Museum, Pune.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "kapil-dev-2.png",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kapil_Dev_for_a_cricket_show_for_Aajtak.jpg",
+    "title": "File:Kapil Dev for a cricket show for Aajtak.jpg"
+   },
+   {
+    "file": "kapil-dev-3.png",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kapil_Dev_at_Equation_sports_auction.jpg",
+    "title": "File:Kapil Dev at Equation sports auction.jpg"
+   },
+   {
+    "file": "kapil-dev-4.png",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kapil_Dev_at_Equation_sports_auction_(3x4_cropped).jpg",
+    "title": "File:Kapil Dev at Equation sports auction (3x4 cropped).jpg"
+   },
+   {
+    "file": "kapil-dev-5.png",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kapil_Dev_at_Equation_sports_auction_(cropped).jpg",
+    "title": "File:Kapil Dev at Equation sports auction (cropped).jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "VVS Laxman": {
-  "status": "none",
-  "page": "https://commons.wikimedia.org/wiki/File:Ravichandran_Ashwin_(cropped_-_VVS_Laxman).jpg"
+  "file": "vvs-laxman.png",
+  "author": "Fenopy",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:VVSLaxman.jpg",
+  "title": "File:VVSLaxman.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "vvs-laxman-2.png",
+    "author": "Abhinav619",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:VVS_Laxman.jpg",
+    "title": "File:VVS Laxman.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "MS Dhoni": {
-  "status": "none",
-  "page": "https://commons.wikimedia.org/wiki/File:Mahendra_Singh_Dhoni_January_2016_(cropped).jpg"
+  "file": "ms-dhoni.png",
+  "author": "Blnguyen",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:MS_Dhoni.jpg",
+  "title": "File:MS Dhoni.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "ms-dhoni-2.png",
+    "author": "RIGI",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MS_Dhoni_(Prabhav_%2723_-_RiGI_2023).jpg",
+    "title": "File:MS Dhoni (Prabhav '23 - RiGI 2023).jpg"
+   },
+   {
+    "file": "ms-dhoni-3.png",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MS_Dhoni_in_2011.jpg",
+    "title": "File:MS Dhoni in 2011.jpg"
+   },
+   {
+    "file": "ms-dhoni-4.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MS_Dhoni_bowling.jpg",
+    "title": "File:MS Dhoni bowling.jpg"
+   },
+   {
+    "file": "ms-dhoni-5.png",
+    "author": "Elispall",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MS_Dhoni_at_LPU.jpg",
+    "title": "File:MS Dhoni at LPU.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Rishabh Pant": {
-  "status": "ok",
   "file": "rishabh-pant.png",
   "author": "Ben Sutherland from Crystal Palace, London, UK",
   "license": "CC BY 2.0",
   "page": "https://commons.wikimedia.org/wiki/File:Rishabh_Pant_(29693622367)_(cropped).jpg",
-  "title": "File:Rishabh Pant (29693622367) (cropped).jpg"
+  "title": "File:Rishabh Pant (29693622367) (cropped).jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "rishabh-pant-2.png",
+    "author": "Ben Sutherland from Crystal Palace, London, UK",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rishabh_Pant_(29693622367).jpg",
+    "title": "File:Rishabh Pant (29693622367).jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Harbhajan Singh": {
-  "status": "ok",
   "file": "harbhajan-singh.png",
   "author": "Aneezone at Malayalam Wikipedia",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Harbhajan_Singh,_Venkatesh_Prasad.jpg",
-  "title": "File:Harbhajan Singh, Venkatesh Prasad.jpg"
+  "title": "File:Harbhajan Singh, Venkatesh Prasad.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "harbhajan-singh-2.png",
+    "author": "Riana",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Harbhajan_Singh_1.jpg",
+    "title": "File:Harbhajan Singh 1.jpg"
+   },
+   {
+    "file": "harbhajan-singh-3.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Harbhajan_Singh_bowling.jpg",
+    "title": "File:Harbhajan Singh bowling.jpg"
+   },
+   {
+    "file": "harbhajan-singh-4.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Harbhajan_Singh_bowling_3.jpg",
+    "title": "File:Harbhajan Singh bowling 3.jpg"
+   },
+   {
+    "file": "harbhajan-singh-5.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Harbhajan_Singh_bowling_4.jpg",
+    "title": "File:Harbhajan Singh bowling 4.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Irfan Pathan": {
-  "status": "ok",
   "file": "irfan-pathan.png",
   "author": "Blnguyen",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Irfan_Pathan_2.jpg",
-  "title": "File:Irfan Pathan 2.jpg"
+  "title": "File:Irfan Pathan 2.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "irfan-pathan-2.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Irfan_Pathan_bowling.jpg",
+    "title": "File:Irfan Pathan bowling.jpg"
+   },
+   {
+    "file": "irfan-pathan-3.png",
+    "author": "Flying Cloud",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Irfan_Pathan_1.jpg",
+    "title": "File:Irfan Pathan 1.jpg"
+   },
+   {
+    "file": "irfan-pathan-4.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Irfan_Pathan_bowling_2.jpg",
+    "title": "File:Irfan Pathan bowling 2.jpg"
+   },
+   {
+    "file": "irfan-pathan-5.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Irfan_Pathan.jpg",
+    "title": "File:Irfan Pathan.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Karun Nair": {
-  "status": "none"
+  "status": "none",
+  "checked": "2026-12-20"
  },
  "Shubman Gill": {
-  "status": "none"
+  "file": "shubman-gill.png",
+  "author": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shubman_Gill_2023.jpg",
+  "title": "File:Shubman Gill 2023.jpg",
+  "status": "ok",
+  "more": [],
+  "checked": "2026-12-20"
  },
  "Mohammed Shami": {
-  "status": "none"
+  "file": "mohammed-shami.png",
+  "author": "NAPARAZZI",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mohammed_Shami_(Indian_Cricket_team_training_SCG_2015).jpg",
+  "title": "File:Mohammed Shami (Indian Cricket team training SCG 2015).jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "mohammed-shami-2.png",
+    "author": "Aidan Sammons",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohammed_Shami_bowling_against_England_at_Edgbaston.jpg",
+    "title": "File:Mohammed Shami bowling against England at Edgbaston.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Mohammed Siraj": {
-  "status": "none"
+  "file": "mohammed-siraj.png",
+  "author": "Anand Anil",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Mohammed_Siraj.jpg",
+  "title": "File:Mohammed Siraj.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "mohammed-siraj-2.png",
+    "author": "Anand Anil",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohammed.siraj.jpg",
+    "title": "File:Mohammed.siraj.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Abhishek Sharma": {
-  "status": "none"
+  "file": "abhishek-sharma.png",
+  "author": "Sagarsharma cric",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sagar_Sharma_Indian_Cricketer.jpg",
+  "title": "File:Sagar Sharma Indian Cricketer.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "abhishek-sharma-2.png",
+    "author": "RahulCricket56",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_Sharma_Indian_cricketer_pro.jpg",
+    "title": "File:Rahul Sharma Indian cricketer pro.jpg"
+   },
+   {
+    "file": "abhishek-sharma-3.png",
+    "author": "RahulCricket56",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_Sharma_Indian_cricketer.jpg",
+    "title": "File:Rahul Sharma Indian cricketer.jpg"
+   },
+   {
+    "file": "abhishek-sharma-4.png",
+    "author": "AhmedabadAtul",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chetan_Sharma_Cricketer.jpg",
+    "title": "File:Chetan Sharma Cricketer.jpg"
+   },
+   {
+    "file": "abhishek-sharma-5.png",
+    "author": "RahulCricket56",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_Sharma_Indian_cricketer_pro_(cropped).jpg",
+    "title": "File:Rahul Sharma Indian cricketer pro (cropped).jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Sanju Samson": {
-  "status": "none"
+  "file": "sanju-samson.png",
+  "author": "Anand Anil",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sanju.Samson.jpg",
+  "title": "File:Sanju.Samson.jpg",
+  "status": "ok",
+  "more": [],
+  "checked": "2026-12-20"
  },
  "Cheteshwar Pujara": {
-  "status": "none"
+  "file": "cheteshwar-pujara.png",
+  "author": "Mike Prince",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cheteshwar_Pujara_edges_between_Joe_Root_and_Chris_Woakes.jpg",
+  "title": "File:Cheteshwar Pujara edges between Joe Root and Chris Woakes.jpg",
+  "status": "ok",
+  "more": [],
+  "checked": "2026-12-20"
  },
  "Sourav Ganguly": {
-  "status": "ok",
   "file": "sourav-ganguly.png",
   "author": "Bollywood Hungama",
   "license": "CC BY 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Sourav_Ganguly_closeup.jpg",
-  "title": "File:Sourav Ganguly closeup.jpg"
+  "title": "File:Sourav Ganguly closeup.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "sourav-ganguly-2.png",
+    "author": "indian express",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sourav-ganguly-india-1200.jpg",
+    "title": "File:Sourav-ganguly-india-1200.jpg"
+   },
+   {
+    "file": "sourav-ganguly-3.png",
+    "author": "paddynapper",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sourav_Ganguly4_(1).jpg",
+    "title": "File:Sourav Ganguly4 (1).jpg"
+   },
+   {
+    "file": "sourav-ganguly-4.png",
+    "author": "Sourav Ganguly.jpg: Hashir Milhan derivative work: Legolas2186",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sourav_Ganguly_crop.jpg",
+    "title": "File:Sourav Ganguly crop.jpg"
+   },
+   {
+    "file": "sourav-ganguly-5.png",
+    "author": "https://www.flickr.com/photos/mskadu/",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shirtof_Sourav_Ganguly.jpg",
+    "title": "File:Shirtof Sourav Ganguly.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Chetan Sharma": {
-  "status": "none"
+  "file": "chetan-sharma.png",
+  "author": "AhmedabadAtul",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chetan_Sharma_Cricketer.jpg",
+  "title": "File:Chetan Sharma Cricketer.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "chetan-sharma-2.png",
+    "author": "Rupear",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Chetan_Sharma_Rupear_at_the_Honourable_Society_of_Middle_Temple.jpg",
+    "title": "File:Chetan Sharma Rupear at the Honourable Society of Middle Temple.jpg"
+   },
+   {
+    "file": "chetan-sharma-3.png",
+    "author": "Sagarsharma cric",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sagar_Sharma_Indian_Cricketer.jpg",
+    "title": "File:Sagar Sharma Indian Cricketer.jpg"
+   },
+   {
+    "file": "chetan-sharma-4.png",
+    "author": "RahulCricket56",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_Sharma_Indian_cricketer_pro.jpg",
+    "title": "File:Rahul Sharma Indian cricketer pro.jpg"
+   },
+   {
+    "file": "chetan-sharma-5.png",
+    "author": "RahulCricket56",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_Sharma_Indian_cricketer.jpg",
+    "title": "File:Rahul Sharma Indian cricketer.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Anil Kumble": {
-  "status": "none"
+  "file": "anil-kumble.png",
+  "author": "Riana",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Anil_Kumble_2.jpg",
+  "title": "File:Anil Kumble 2.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "anil-kumble-2.png",
+    "author": "Riana",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anil_Kumble_1.jpg",
+    "title": "File:Anil Kumble 1.jpg"
+   },
+   {
+    "file": "anil-kumble-3.png",
+    "author": "shrivsa from Bangalore, India",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Anil_Kumble.jpg",
+    "title": "File:Anil Kumble.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Virender Sehwag": {
-  "status": "none"
+  "file": "virender-sehwag.png",
+  "author": "Flying Cloud",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Virender_Sehwag_in_2008.jpg",
+  "title": "File:Virender Sehwag in 2008.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "virender-sehwag-2.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virender_Sehwag_bowling_2.jpg",
+    "title": "File:Virender Sehwag bowling 2.jpg"
+   },
+   {
+    "file": "virender-sehwag-3.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virender_Sehwag_batting.jpg",
+    "title": "File:Virender Sehwag batting.jpg"
+   },
+   {
+    "file": "virender-sehwag-4.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virender_Sehwag_bowling.jpg",
+    "title": "File:Virender Sehwag bowling.jpg"
+   },
+   {
+    "file": "virender-sehwag-5.png",
+    "author": "Blnguyen",
+    "license": "CC BY-SA 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Virender_Sehwag_2.jpg",
+    "title": "File:Virender Sehwag 2.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Jasprit Bumrah": {
-  "status": "none"
+  "status": "none",
+  "checked": "2026-12-20"
  },
  "Yashasvi Jaiswal": {
-  "status": "none"
+  "file": "yashasvi-jaiswal.png",
+  "author": "Dee03",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Yashasvi_Jaiswal_(cropped).jpg",
+  "title": "File:Yashasvi Jaiswal (cropped).jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "yashasvi-jaiswal-2.png",
+    "author": "Dee03",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yashasvi_Jaiswal_2.jpg",
+    "title": "File:Yashasvi Jaiswal 2.jpg"
+   },
+   {
+    "file": "yashasvi-jaiswal-3.png",
+    "author": "Dee03",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Yashasvi_Jaiswal.jpg",
+    "title": "File:Yashasvi Jaiswal.jpg"
+   },
+   {
+    "file": "yashasvi-jaiswal-4.png",
+    "author": "Rjraeesboy12",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Riajul_Saho_Khan_And_Cricketer_Yashasvi_Jaiswal_In_Eden_Gardens.jpg",
+    "title": "File:Riajul Saho Khan And Cricketer Yashasvi Jaiswal In Eden Gardens.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Ravichandran Ashwin": {
   "status": "none",
-  "page": "https://commons.wikimedia.org/wiki/File:Ravichandran_Ashwin_(cropped).jpg"
+  "checked": "2026-12-20"
  },
  "Sunil Gavaskar": {
-  "status": "none"
+  "file": "sunil-gavaskar.png",
+  "author": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Atul_Kasbekar_and_Sunil_Gavaskar_at_the_special_screening_of_%27Neerja%27.jpg",
+  "title": "File:Atul Kasbekar and Sunil Gavaskar at the special screening of 'Neerja'.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "sunil-gavaskar-2.png",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Sunil-Gavaskar.jpg",
+    "title": "File:Sunil-Gavaskar.jpg"
+   },
+   {
+    "file": "sunil-gavaskar-3.png",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:SunilGavaskar.jpg",
+    "title": "File:SunilGavaskar.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Mohammad Kaif": {
-  "status": "none"
+  "file": "mohammad-kaif.png",
+  "author": "Turting33",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Syed_Mohammad_Kaif_Portrait_Image.png",
+  "title": "File:Syed Mohammad Kaif Portrait Image.png",
+  "status": "ok",
+  "more": [
+   {
+    "file": "mohammad-kaif-2.png",
+    "author": "Turting33",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Syed_mohammad_Kaif_portrait_2_Image.png",
+    "title": "File:Syed mohammad Kaif portrait 2 Image.png"
+   },
+   {
+    "file": "mohammad-kaif-3.png",
+    "author": "Turting33",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Syed_Mohammad_Kaif_Entrepreneur_and_Founder_of_Chaos_Version_Image.png",
+    "title": "File:Syed Mohammad Kaif Entrepreneur and Founder of Chaos Version Image.png"
+   },
+   {
+    "file": "mohammad-kaif-4.png",
+    "author": "Kaif20zx",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mohammad_Kaif_atomprod.jpg",
+    "title": "File:Mohammad Kaif atomprod.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Vinoo Mankad": {
-  "status": "none"
+  "status": "none",
+  "checked": "2026-12-20"
  },
  "KL Rahul": {
-  "status": "none",
-  "page": "https://commons.wikimedia.org/wiki/File:KL_Rahul_at_Femina_Miss_India_2018_Grand_Finale_(cropped).jpg"
+  "file": "kl-rahul.png",
+  "author": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:KL_Rahul_at_Femina_Miss_India_2018_Grand_Finale.jpg",
+  "title": "File:KL Rahul at Femina Miss India 2018 Grand Finale.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "kl-rahul-2.png",
+    "author": "Quick Spice",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KL_Rahul_and_Athiya_Shetty_during_Marriage.jpg",
+    "title": "File:KL Rahul and Athiya Shetty during Marriage.jpg"
+   },
+   {
+    "file": "kl-rahul-3.png",
+    "author": "Storm machine",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KL_Rahul_2022.jpg",
+    "title": "File:KL Rahul 2022.jpg"
+   },
+   {
+    "file": "kl-rahul-4.png",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:KL_Rahul_and_Athiya_Shetty_pose_for_paps_after_their_wedding.jpg",
+    "title": "File:KL Rahul and Athiya Shetty pose for paps after their wedding.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Shreyas Iyer": {
-  "status": "ok",
   "file": "shreyas-iyer.png",
   "author": "https://www.bollywoodhungama.com",
   "license": "CC BY 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Shreyas_Iyer_snapped_at_the_airport.jpg",
-  "title": "File:Shreyas Iyer snapped at the airport.jpg"
+  "title": "File:Shreyas Iyer snapped at the airport.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "shreyas-iyer-2.png",
+    "author": "https://www.bollywoodhungama.com",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shreyas_Iyer_snapped_at_the_airport_(Cropped).jpg",
+    "title": "File:Shreyas Iyer snapped at the airport (Cropped).jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Ravindra Jadeja": {
-  "status": "none"
+  "status": "none",
+  "checked": "2026-12-20"
  },
  "Kuldeep Yadav": {
-  "status": "ok",
   "file": "kuldeep-yadav.png",
   "author": "Raj Kumar",
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Dr._Raj_Kumar_Yadav_with_Mr._Kuldeep_Dalal,_Joint_Director,_Competition_Commission_of_India.jpg",
-  "title": "File:Dr. Raj Kumar Yadav with Mr. Kuldeep Dalal, Joint Director, Competition Commission of India.jpg"
+  "title": "File:Dr. Raj Kumar Yadav with Mr. Kuldeep Dalal, Joint Director, Competition Commission of India.jpg",
+  "status": "ok",
+  "more": [],
+  "checked": "2026-12-20"
  },
  "Axar Patel": {
-  "status": "none"
+  "file": "axar-patel.png",
+  "author": "Anand Anil",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Axar.Patel.jpg",
+  "title": "File:Axar.Patel.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "axar-patel-2.png",
+    "author": "Dee03",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Axar_Patel.jpg",
+    "title": "File:Axar Patel.jpg"
+   },
+   {
+    "file": "axar-patel-3.png",
+    "author": "Dee03",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Axar_Patel_2.jpg",
+    "title": "File:Axar Patel 2.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Hardik Pandya": {
-  "status": "none",
-  "page": "https://commons.wikimedia.org/wiki/File:Hardik_Pandya_(cropped).jpg"
+  "file": "hardik-pandya.png",
+  "author": "Bollywood Hungama",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hardik_Pandya_2020.jpg",
+  "title": "File:Hardik Pandya 2020.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "hardik-pandya-2.png",
+    "author": "Bollywood Hungama",
+    "license": "CC BY 3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hardik_Pandya_and_Dilzan_Wadia.jpg",
+    "title": "File:Hardik Pandya and Dilzan Wadia.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Suryakumar Yadav": {
-  "status": "none"
+  "status": "none",
+  "checked": "2026-12-20"
  },
  "Arshdeep Singh": {
-  "status": "ok",
   "file": "arshdeep-singh.png",
   "author": "Storm machine",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Arshdeep_Singh_2022.jpg",
-  "title": "File:Arshdeep Singh 2022.jpg"
+  "title": "File:Arshdeep Singh 2022.jpg",
+  "status": "ok",
+  "more": [],
+  "checked": "2026-12-20"
  },
  "Washington Sundar": {
-  "status": "ok",
   "file": "washington-sundar.png",
   "author": "Dee03",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Washington_Sundar_2.jpg",
-  "title": "File:Washington Sundar 2.jpg"
+  "title": "File:Washington Sundar 2.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "washington-sundar-2.png",
+    "author": "Dee03",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Washington_Sundar.jpg",
+    "title": "File:Washington Sundar.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Ishan Kishan": {
-  "status": "none"
+  "status": "none",
+  "checked": "2026-12-20"
  },
  "Ruturaj Gaikwad": {
-  "status": "none"
+  "status": "none",
+  "checked": "2026-12-20"
  },
  "Tilak Varma": {
-  "status": "none"
+  "file": "tilak-varma.png",
+  "author": "Riley.bee47",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cricketer_Ajay_Varma_in_2024.jpg",
+  "title": "File:Cricketer Ajay Varma in 2024.jpg",
+  "status": "ok",
+  "more": [],
+  "checked": "2026-12-20"
  },
  "Nitish Kumar Reddy": {
-  "status": "none"
+  "file": "nitish-kumar-reddy.png",
+  "author": "WikiWanderer261",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Nitish_Kumar_Reddy_BGT_2024_(cropped)_2.jpg",
+  "title": "File:Nitish Kumar Reddy BGT 2024 (cropped) 2.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "nitish-kumar-reddy-2.png",
+    "author": "WikiWanderer261",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nitish_Kumar_Reddy_BGT_2024_(cropped).jpg",
+    "title": "File:Nitish Kumar Reddy BGT 2024 (cropped).jpg"
+   }
+  ],
+  "checked": "2026-12-20"
  },
  "Dhruv Jurel": {
-  "status": "ok",
   "file": "dhruv-jurel.png",
   "author": "JaumeBG",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Dhruv_Jurel.jpg",
-  "title": "File:Dhruv Jurel.jpg"
+  "title": "File:Dhruv Jurel.jpg",
+  "status": "ok",
+  "more": [],
+  "checked": "2026-12-20"
  },
  "Sai Sudharsan": {
-  "status": "none"
+  "status": "none",
+  "checked": "2026-12-20"
+ },
+ "Rahul Dravid": {
+  "file": "rahul-dravid.png",
+  "author": "Unknown author",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:RahulDravid.jpg",
+  "title": "File:RahulDravid.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "rahul-dravid-2.png",
+    "author": "Hashir Milhan from Colombo, Sri Lanka",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_Dravid_-_moving_the_field_(cropped).jpg",
+    "title": "File:Rahul Dravid - moving the field (cropped).jpg"
+   },
+   {
+    "file": "rahul-dravid-3.png",
+    "author": "Hashir Milhan from Colombo, Sri Lanka",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_Dravid_-_moving_the_field.jpg",
+    "title": "File:Rahul Dravid - moving the field.jpg"
+   },
+   {
+    "file": "rahul-dravid-4.png",
+    "author": "Chubby Chandru",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_dravid_candid.jpg",
+    "title": "File:Rahul dravid candid.jpg"
+   },
+   {
+    "file": "rahul-dravid-5.png",
+    "author": "Chubby Chandru",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rahul_dravid_Bangalore_Royal_Challengers_(cropped).jpg",
+    "title": "File:Rahul dravid Bangalore Royal Challengers (cropped).jpg"
+   }
+  ],
+  "checked": "2026-12-20"
+ },
+ "Akash Deep": {
+  "file": "akash-deep.png",
+  "author": "JaumeBG",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Akash_Deep.jpg",
+  "title": "File:Akash Deep.jpg",
+  "status": "ok",
+  "more": [
+   {
+    "file": "akash-deep-2.png",
+    "author": "Golu sawariya01",
+    "license": "CC BY-SA 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Akash_deep.jpg",
+    "title": "File:Akash deep.jpg"
+   }
+  ],
+  "checked": "2026-12-20"
+ },
+ "Prasidh Krishna": {
+  "file": "prasidh-krishna.png",
+  "author": "JaumeBG",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Prasidh_Krishna.jpg",
+  "title": "File:Prasidh Krishna.jpg",
+  "status": "ok",
+  "more": [],
+  "checked": "2026-12-20"
  }
 }
