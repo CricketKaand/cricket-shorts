@@ -1356,5 +1356,19 @@
    "layout": "split_left",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-20",
+  "video": "long-auto-test-2026-12-20",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "righteous_bebas",
+   "background": "grid_scan",
+   "transition": "whip_pan",
+   "caption": "pop_bounce",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
