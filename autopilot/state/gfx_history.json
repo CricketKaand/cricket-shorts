@@ -871,5 +871,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "long-auto-mix1-2026w52-2026-12-21",
+  "look": {
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]
