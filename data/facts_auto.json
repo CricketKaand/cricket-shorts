@@ -2497,8 +2497,1572 @@
    ],
    "group": "2010-10-09-Australia",
    "auto": true
+  },
+  {
+   "id": "auto-ganguly-test-239-20071208",
+   "topic": "Sourav Ganguly 239 vs Pakistan 2007",
+   "date": "2007-12-08",
+   "format": "TEST",
+   "players": [
+    "Sourav Ganguly"
+   ],
+   "keywords": [
+    "Pakistan",
+    "Ganguly"
+   ],
+   "title": "361 gend, 239 run: Ganguly vs Pakistan 2007",
+   "summary": "8 Dec 2007, M. Chinnaswamy Stadium, Bangalore. Sourav Ganguly ne Pakistan ke khilaaf Test mein 361 gend par 239 banaye. Natija: match draw.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sourav_Ganguly",
+    "https://en.wikipedia.org/wiki/Pakistani_cricket_team_in_India_in_2007–08"
+   ],
+   "verify": {
+    "both": [
+     "239",
+     "Ganguly"
+    ],
+    "tour": [
+     "361"
+    ]
+   },
+   "tags": [
+    "Sourav Ganguly",
+    "Sourav Ganguly 239",
+    "Sourav Ganguly century",
+    "India vs Pakistan 2007",
+    "Test century",
+    "सौरव गांगुली"
+   ],
+   "hashtags": [
+    "#SouravGanguly",
+    "#TeamIndia"
+   ],
+   "badge": "239 RUN",
+   "thumb": {
+    "top": "GANGULY",
+    "big": "239",
+    "bottom": "vs PAK 2007"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "PAKISTAN KE KHILAAF",
+     "big": "239",
+     "sub": "SOURAV GANGULY • 2007",
+     "say": "पाकिस्तान के ख़िलाफ़ 361 गेंदों में 239 रन. सौरव गांगुली.",
+     "cap": "*239* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "8 DEC 2007",
+     "body": [
+      "M. CHINNASWAMY STADIUM, BANGALORE",
+      "TEST: INDIA vs PAKISTAN"
+     ],
+     "say": "8 दिसंबर 2007. टेस्ट मैच, सामने पाकिस्तान."
+    },
+    {
+     "type": "stat",
+     "kicker": "SOURAV GANGULY",
+     "big": "239",
+     "unit": "RUN",
+     "sub": "361 gend",
+     "say": "सौरव गांगुली ने 361 गेंदों में 239 रन बनाए.",
+     "cap": "*361* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#15",
+     "unit": "",
+     "sub": "Ganguly ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 15 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "MATCH DRAW"
+     ],
+     "say": "मैच ड्रॉ रहा."
+    },
+    {
+     "type": "cta",
+     "question": "GANGULY KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "सौरव गांगुली की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2007-12-08-Pakistan",
+   "auto": true
+  },
+  {
+   "id": "auto-kapil-test-8w85-19830123",
+   "topic": "Kapil Dev 8/85 vs Pakistan 1983",
+   "date": "1983-01-23",
+   "format": "TEST",
+   "players": [
+    "Kapil Dev"
+   ],
+   "keywords": [
+    "Pakistan",
+    "Kapil"
+   ],
+   "title": "8 wicket, 85 run: Kapil vs Pakistan 1983",
+   "summary": "23 Jan 1983, Gaddafi Stadium, Lahore. Kapil Dev ne Pakistan ke khilaaf Test mein 85 run dekar 8 wicket liye. Natija: match draw.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Kapil_Dev",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Pakistan_in_1982–83"
+   ],
+   "verify": {
+    "both": [
+     "8/85",
+     "Kapil"
+    ]
+   },
+   "tags": [
+    "Kapil Dev",
+    "Kapil Dev 8/85",
+    "Kapil Dev five wickets",
+    "India vs Pakistan 1983",
+    "Test five-for",
+    "कपिल देव"
+   ],
+   "hashtags": [
+    "#KapilDev",
+    "#TeamIndia"
+   ],
+   "badge": "8 WICKET",
+   "thumb": {
+    "top": "KAPIL",
+    "big": "8/85",
+    "bottom": "vs PAK 1983"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "PAKISTAN KE KHILAAF",
+     "big": "8/85",
+     "sub": "KAPIL DEV • 1983",
+     "say": "8 विकेट, सिर्फ़ 85 रन देकर. कपिल देव.",
+     "cap": "*8* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "23 JAN 1983",
+     "body": [
+      "GADDAFI STADIUM, LAHORE",
+      "TEST: INDIA vs PAKISTAN"
+     ],
+     "say": "23 जनवरी 1983. टेस्ट मैच, सामने पाकिस्तान."
+    },
+    {
+     "type": "stat",
+     "kicker": "KAPIL DEV",
+     "big": "8",
+     "unit": "WICKET",
+     "sub": "30.5 over, 85 run",
+     "say": "कपिल देव ने 30.5 ओवर में 85 रन देकर 8 विकेट लिए.",
+     "cap": "*8* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#15",
+     "unit": "",
+     "sub": "Kapil ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 15 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "MATCH DRAW"
+     ],
+     "say": "मैच ड्रॉ रहा."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "KAPIL",
+      "AUR KOI"
+     ],
+     "say": "कपिल देव का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "1983-01-23-Pakistan",
+   "auto": true
+  },
+  {
+   "id": "auto-ashwin-test-7w66-20151125",
+   "topic": "Ravichandran Ashwin 7/66 vs South Africa 2015",
+   "date": "2015-11-25",
+   "format": "TEST",
+   "players": [
+    "Ravichandran Ashwin"
+   ],
+   "keywords": [
+    "South Africa",
+    "Ashwin"
+   ],
+   "title": "7 wicket, 66 run: Ashwin vs South Africa 2015",
+   "summary": "25 Nov 2015, Vidarbha Cricket Association Stadium, Nagpur. Ravichandran Ashwin ne South Africa ke khilaaf Test mein 66 run dekar 7 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+    "https://en.wikipedia.org/wiki/South_African_cricket_team_in_India_in_2015"
+   ],
+   "verify": {
+    "both": [
+     "7/66",
+     "Ashwin"
+    ]
+   },
+   "tags": [
+    "Ravichandran Ashwin",
+    "Ravichandran Ashwin 7/66",
+    "Ravichandran Ashwin five wickets",
+    "India vs South Africa 2015",
+    "Test five-for",
+    "रविचंद्रन अश्विन"
+   ],
+   "hashtags": [
+    "#RavichandranAshwin",
+    "#TeamIndia"
+   ],
+   "badge": "7 WICKET",
+   "thumb": {
+    "top": "ASHWIN",
+    "big": "7/66",
+    "bottom": "vs SA 2015"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SOUTH AFRICA KE KHILAAF",
+     "big": "7/66",
+     "sub": "RAVICHANDRAN ASHWIN • 2015",
+     "say": "7 विकेट, सिर्फ़ 66 रन देकर. रविचंद्रन अश्विन.",
+     "cap": "*7* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "25 NOV 2015",
+     "body": [
+      "VIDARBHA CRICKET ASSOCIATION STADI",
+      "TEST: INDIA vs SOUTH AFRICA"
+     ],
+     "say": "25 नवंबर 2015. टेस्ट मैच, सामने साउथ अफ़्रीका."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAVICHANDRAN ASHWIN",
+     "big": "7",
+     "unit": "WICKET",
+     "sub": "29.5 over, 66 run",
+     "say": "रविचंद्रन अश्विन ने 29.5 ओवर में 66 रन देकर 7 विकेट लिए.",
+     "cap": "*7* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#15",
+     "unit": "",
+     "sub": "Ashwin ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 15 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "ASHWIN",
+      "AUR KOI"
+     ],
+     "say": "रविचंद्रन अश्विन का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2015-11-25-South Africa",
+   "auto": true
+  },
+  {
+   "id": "auto-kohli-test-213-20171124",
+   "topic": "Virat Kohli 213 vs Sri Lanka 2017",
+   "date": "2017-11-24",
+   "format": "TEST",
+   "players": [
+    "Virat Kohli"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Kohli"
+   ],
+   "title": "267 gend, 213 run: Kohli vs Sri Lanka 2017",
+   "summary": "24 Nov 2017, Vidarbha Cricket Association Stadium, Nagpur. Virat Kohli ne Sri Lanka ke khilaaf Test mein 267 gend par 213 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2017–18"
+   ],
+   "verify": {
+    "both": [
+     "213",
+     "Kohli"
+    ],
+    "tour": [
+     "267"
+    ]
+   },
+   "tags": [
+    "Virat Kohli",
+    "Virat Kohli 213",
+    "Virat Kohli century",
+    "India vs Sri Lanka 2017",
+    "Test century",
+    "विराट कोहली"
+   ],
+   "hashtags": [
+    "#ViratKohli",
+    "#TeamIndia"
+   ],
+   "badge": "213 RUN",
+   "thumb": {
+    "top": "KOHLI",
+    "big": "213",
+    "bottom": "vs SL 2017"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SRI LANKA KE KHILAAF",
+     "big": "213",
+     "sub": "VIRAT KOHLI • 2017",
+     "say": "श्रीलंका के ख़िलाफ़ 267 गेंदों में 213 रन. विराट कोहली.",
+     "cap": "*213* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "24 NOV 2017",
+     "body": [
+      "VIDARBHA CRICKET ASSOCIATION STADI",
+      "TEST: INDIA vs SRI LANKA"
+     ],
+     "say": "24 नवंबर 2017. टेस्ट मैच, सामने श्रीलंका."
+    },
+    {
+     "type": "stat",
+     "kicker": "VIRAT KOHLI",
+     "big": "213",
+     "unit": "RUN",
+     "sub": "267 gend",
+     "say": "विराट कोहली ने 267 गेंदों में 213 रन बनाए.",
+     "cap": "*267* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#19",
+     "unit": "",
+     "sub": "Kohli ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 19 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "KOHLI KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "विराट कोहली की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2017-11-24-Sri Lanka",
+   "auto": true
+  },
+  {
+   "id": "auto-rohit-test-212-20191019",
+   "topic": "Rohit Sharma 212 vs South Africa 2019",
+   "date": "2019-10-19",
+   "format": "TEST",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "South Africa",
+    "Rohit"
+   ],
+   "title": "255 gend, 212 run: Rohit vs South Africa 2019",
+   "summary": "19 Oct 2019, JSCA International Stadium Complex, Ranchi. Rohit Sharma ne South Africa ke khilaaf Test mein 255 gend par 212 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rohit_Sharma",
+    "https://en.wikipedia.org/wiki/South_African_cricket_team_in_India_in_2019–20"
+   ],
+   "verify": {
+    "both": [
+     "212",
+     "Rohit"
+    ],
+    "tour": [
+     "255"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit Sharma 212",
+    "Rohit Sharma century",
+    "India vs South Africa 2019",
+    "Test century",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#TeamIndia"
+   ],
+   "badge": "212 RUN",
+   "thumb": {
+    "top": "ROHIT",
+    "big": "212",
+    "bottom": "vs SA 2019"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SOUTH AFRICA KE KHILAAF",
+     "big": "212",
+     "sub": "ROHIT SHARMA • 2019",
+     "say": "साउथ अफ़्रीका के ख़िलाफ़ 255 गेंदों में 212 रन. रोहित शर्मा.",
+     "cap": "*212* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "19 OCT 2019",
+     "body": [
+      "JSCA INTERNATIONAL STADIUM COMPLEX",
+      "TEST: INDIA vs SOUTH AFRICA"
+     ],
+     "say": "19 अक्टूबर 2019. टेस्ट मैच, सामने साउथ अफ़्रीका."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "212",
+     "unit": "RUN",
+     "sub": "255 gend",
+     "say": "रोहित शर्मा ने 255 गेंदों में 212 रन बनाए.",
+     "cap": "*255* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#6",
+     "unit": "",
+     "sub": "Rohit ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 6 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "ROHIT KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "रोहित शर्मा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2019-10-19-South Africa",
+   "auto": true
+  },
+  {
+   "id": "auto-kohli-test-211-20161008",
+   "topic": "Virat Kohli 211 vs New Zealand 2016",
+   "date": "2016-10-08",
+   "format": "TEST",
+   "players": [
+    "Virat Kohli"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Kohli"
+   ],
+   "title": "366 gend, 211 run: Kohli vs New Zealand 2016",
+   "summary": "8 Oct 2016, Holkar Stadium, Indore. Virat Kohli ne New Zealand ke khilaaf Test mein 366 gend par 211 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2016"
+   ],
+   "verify": {
+    "both": [
+     "211",
+     "Kohli"
+    ],
+    "tour": [
+     "366"
+    ]
+   },
+   "tags": [
+    "Virat Kohli",
+    "Virat Kohli 211",
+    "Virat Kohli century",
+    "India vs New Zealand 2016",
+    "Test century",
+    "विराट कोहली"
+   ],
+   "hashtags": [
+    "#ViratKohli",
+    "#TeamIndia"
+   ],
+   "badge": "211 RUN",
+   "thumb": {
+    "top": "KOHLI",
+    "big": "211",
+    "bottom": "vs NZ 2016"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "211",
+     "sub": "VIRAT KOHLI • 2016",
+     "say": "न्यूज़ीलैंड के ख़िलाफ़ 366 गेंदों में 211 रन. विराट कोहली.",
+     "cap": "*211* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "8 OCT 2016",
+     "body": [
+      "HOLKAR STADIUM, INDORE",
+      "TEST: INDIA vs NEW ZEALAND"
+     ],
+     "say": "8 अक्टूबर 2016. टेस्ट मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "VIRAT KOHLI",
+     "big": "211",
+     "unit": "RUN",
+     "sub": "366 gend",
+     "say": "विराट कोहली ने 366 गेंदों में 211 रन बनाए.",
+     "cap": "*366* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#13",
+     "unit": "",
+     "sub": "Kohli ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 13 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "KOHLI KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "विराट कोहली की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2016-10-08-New Zealand",
+   "auto": true
+  },
+  {
+   "id": "auto-sehwag-test-201-20080731",
+   "topic": "Virender Sehwag 201* vs Sri Lanka 2008",
+   "date": "2008-07-31",
+   "format": "TEST",
+   "players": [
+    "Virender Sehwag"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Sehwag"
+   ],
+   "title": "231 gend, 201* run: Sehwag vs Sri Lanka 2008",
+   "summary": "31 Jul 2008, Galle International Stadium, Galle. Virender Sehwag ne Sri Lanka ke khilaaf Test mein 231 gend par 201* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virender_Sehwag",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Sri_Lanka_in_2008"
+   ],
+   "verify": {
+    "both": [
+     "201",
+     "Sehwag"
+    ],
+    "tour": [
+     "231"
+    ]
+   },
+   "tags": [
+    "Virender Sehwag",
+    "Virender Sehwag 201",
+    "Virender Sehwag century",
+    "India vs Sri Lanka 2008",
+    "Test century",
+    "वीरेंद्र सहवाग"
+   ],
+   "hashtags": [
+    "#VirenderSehwag",
+    "#TeamIndia"
+   ],
+   "badge": "201* RUN",
+   "thumb": {
+    "top": "SEHWAG",
+    "big": "201*",
+    "bottom": "vs SL 2008"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SRI LANKA KE KHILAAF",
+     "big": "201*",
+     "sub": "VIRENDER SEHWAG • 2008",
+     "say": "श्रीलंका के ख़िलाफ़ 231 गेंदों में 201 रन. वीरेंद्र सहवाग.",
+     "cap": "*201** run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "31 JUL 2008",
+     "body": [
+      "GALLE INTERNATIONAL STADIUM, GALLE",
+      "TEST: INDIA vs SRI LANKA"
+     ],
+     "say": "31 जुलाई 2008. टेस्ट मैच, सामने श्रीलंका."
+    },
+    {
+     "type": "stat",
+     "kicker": "VIRENDER SEHWAG",
+     "big": "201*",
+     "unit": "NOT OUT",
+     "sub": "231 gend",
+     "say": "वीरेंद्र सहवाग ने 231 गेंदों में नाबाद 201 रन बनाए.",
+     "cap": "*231* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#15",
+     "unit": "",
+     "sub": "Sehwag ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 15 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "SEHWAG KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "वीरेंद्र सहवाग की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2008-07-31-Sri Lanka",
+   "auto": true
+  },
+  {
+   "id": "auto-dravid-test-200-20001118",
+   "topic": "Rahul Dravid 200* vs Zimbabwe 2000",
+   "date": "2000-11-18",
+   "format": "TEST",
+   "players": [
+    "Rahul Dravid"
+   ],
+   "keywords": [
+    "Zimbabwe",
+    "Dravid"
+   ],
+   "title": "350 gend, 200* run: Dravid vs Zimbabwe 2000",
+   "summary": "18 Nov 2000, Feroz Shah Kotla Ground, Delhi. Rahul Dravid ne Zimbabwe ke khilaaf Test mein 350 gend par 200* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rahul_Dravid",
+    "https://en.wikipedia.org/wiki/Zimbabwean_cricket_team_in_India_in_2000–01"
+   ],
+   "verify": {
+    "both": [
+     "200",
+     "Dravid"
+    ],
+    "tour": [
+     "350"
+    ]
+   },
+   "tags": [
+    "Rahul Dravid",
+    "Rahul Dravid 200",
+    "Rahul Dravid century",
+    "India vs Zimbabwe 2000",
+    "Test century",
+    "राहुल द्रविड़"
+   ],
+   "hashtags": [
+    "#RahulDravid",
+    "#TeamIndia"
+   ],
+   "badge": "200* RUN",
+   "thumb": {
+    "top": "DRAVID",
+    "big": "200*",
+    "bottom": "vs ZIM 2000"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ZIMBABWE KE KHILAAF",
+     "big": "200*",
+     "sub": "RAHUL DRAVID • 2000",
+     "say": "ज़िम्बाब्वे के ख़िलाफ़ 350 गेंदों में 200 रन. राहुल द्रविड़.",
+     "cap": "*200** run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "18 NOV 2000",
+     "body": [
+      "FEROZ SHAH KOTLA GROUND, DELHI",
+      "TEST: INDIA vs ZIMBABWE"
+     ],
+     "say": "18 नवंबर 2000. टेस्ट मैच, सामने ज़िम्बाब्वे."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAHUL DRAVID",
+     "big": "200*",
+     "unit": "NOT OUT",
+     "sub": "350 gend",
+     "say": "राहुल द्रविड़ ने 350 गेंदों में नाबाद 200 रन बनाए.",
+     "cap": "*350* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#7",
+     "unit": "",
+     "sub": "Dravid ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 7 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "DRAVID KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "राहुल द्रविड़ की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2000-11-18-Zimbabwe",
+   "auto": true
+  },
+  {
+   "id": "auto-kapil-test-8w106-19851213",
+   "topic": "Kapil Dev 8/106 vs Australia 1985",
+   "date": "1985-12-13",
+   "format": "TEST",
+   "players": [
+    "Kapil Dev"
+   ],
+   "keywords": [
+    "Australia",
+    "Kapil"
+   ],
+   "title": "8 wicket, 106 run: Kapil vs Australia 1985",
+   "summary": "13 Dec 1985, Adelaide Oval, Adelaide. Kapil Dev ne Australia ke khilaaf Test mein 106 run dekar 8 wicket liye. Natija: match draw.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Kapil_Dev",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_1985–86"
+   ],
+   "verify": {
+    "both": [
+     "8/106",
+     "Kapil"
+    ]
+   },
+   "tags": [
+    "Kapil Dev",
+    "Kapil Dev 8/106",
+    "Kapil Dev five wickets",
+    "India vs Australia 1985",
+    "Test five-for",
+    "कपिल देव"
+   ],
+   "hashtags": [
+    "#KapilDev",
+    "#TeamIndia"
+   ],
+   "badge": "8 WICKET",
+   "thumb": {
+    "top": "KAPIL",
+    "big": "8/106",
+    "bottom": "vs AUS 1985"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "AUSTRALIA KE KHILAAF",
+     "big": "8/106",
+     "sub": "KAPIL DEV • 1985",
+     "say": "8 विकेट, सिर्फ़ 106 रन देकर. कपिल देव.",
+     "cap": "*8* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "13 DEC 1985",
+     "body": [
+      "ADELAIDE OVAL, ADELAIDE",
+      "TEST: INDIA vs AUSTRALIA"
+     ],
+     "say": "13 दिसंबर 1985. टेस्ट मैच, सामने ऑस्ट्रेलिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "KAPIL DEV",
+     "big": "8",
+     "unit": "WICKET",
+     "sub": "38 over, 106 run",
+     "say": "कपिल देव ने 38 ओवर में 106 रन देकर 8 विकेट लिए.",
+     "cap": "*8* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#19",
+     "unit": "",
+     "sub": "Kapil ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 19 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "MATCH DRAW"
+     ],
+     "say": "मैच ड्रॉ रहा."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "KAPIL",
+      "AUR KOI"
+     ],
+     "say": "कपिल देव का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "1985-12-13-Australia",
+   "auto": true
+  },
+  {
+   "id": "auto-harbhajan-test-7w87-20041128",
+   "topic": "Harbhajan Singh 7/87 vs South Africa 2004",
+   "date": "2004-11-28",
+   "format": "TEST",
+   "players": [
+    "Harbhajan Singh"
+   ],
+   "keywords": [
+    "South Africa",
+    "Harbhajan"
+   ],
+   "title": "7 wicket, 87 run: Harbhajan vs South Africa 2004",
+   "summary": "28 Nov 2004, Eden Gardens, Kolkata. Harbhajan Singh ne South Africa ke khilaaf Test mein 87 run dekar 7 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Harbhajan_Singh",
+    "https://en.wikipedia.org/wiki/South_African_cricket_team_in_India_in_2004–05"
+   ],
+   "verify": {
+    "both": [
+     "7/87",
+     "Harbhajan"
+    ]
+   },
+   "tags": [
+    "Harbhajan Singh",
+    "Harbhajan Singh 7/87",
+    "Harbhajan Singh five wickets",
+    "India vs South Africa 2004",
+    "Test five-for",
+    "हरभजन सिंह"
+   ],
+   "hashtags": [
+    "#HarbhajanSingh",
+    "#TeamIndia"
+   ],
+   "badge": "7 WICKET",
+   "thumb": {
+    "top": "HARBHAJAN",
+    "big": "7/87",
+    "bottom": "vs SA 2004"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SOUTH AFRICA KE KHILAAF",
+     "big": "7/87",
+     "sub": "HARBHAJAN SINGH • 2004",
+     "say": "7 विकेट, सिर्फ़ 87 रन देकर. हरभजन सिंह.",
+     "cap": "*7* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "28 NOV 2004",
+     "body": [
+      "EDEN GARDENS, KOLKATA",
+      "TEST: INDIA vs SOUTH AFRICA"
+     ],
+     "say": "28 नवंबर 2004. टेस्ट मैच, सामने साउथ अफ़्रीका."
+    },
+    {
+     "type": "stat",
+     "kicker": "HARBHAJAN SINGH",
+     "big": "7",
+     "unit": "WICKET",
+     "sub": "30 over, 87 run",
+     "say": "हरभजन सिंह ने 30 ओवर में 87 रन देकर 7 विकेट लिए.",
+     "cap": "*7* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#15",
+     "unit": "",
+     "sub": "Harbhajan ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 15 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "HARBHAJAN",
+      "AUR KOI"
+     ],
+     "say": "हरभजन सिंह का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2004-11-28-South Africa",
+   "auto": true
+  },
+  {
+   "id": "auto-gill-odi-172-20261219",
+   "topic": "Shubman Gill 172* vs Sri Lanka 2026",
+   "date": "2026-12-19",
+   "format": "ODI",
+   "players": [
+    "Shubman Gill"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Gill"
+   ],
+   "title": "157 gend, 172* run: Gill vs Sri Lanka 2026",
+   "summary": "19 Dec 2026, Narendra Modi Stadium, Ahmedabad. Shubman Gill ne Sri Lanka ke khilaaf ODI mein 157 gend par 172* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Shubman_Gill",
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2026–27"
+   ],
+   "verify": {
+    "both": [
+     "172",
+     "Gill"
+    ],
+    "tour": [
+     "157"
+    ]
+   },
+   "tags": [
+    "Shubman Gill",
+    "Shubman Gill 172",
+    "Shubman Gill century",
+    "India vs Sri Lanka 2026",
+    "ODI century",
+    "शुभमन गिल"
+   ],
+   "hashtags": [
+    "#ShubmanGill",
+    "#TeamIndia"
+   ],
+   "badge": "172* RUN",
+   "thumb": {
+    "top": "GILL",
+    "big": "172*",
+    "bottom": "vs SL 2026"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SRI LANKA KE KHILAAF",
+     "big": "172*",
+     "sub": "SHUBMAN GILL • 2026",
+     "say": "श्रीलंका के ख़िलाफ़ 157 गेंदों में 172 रन. शुभमन गिल.",
+     "cap": "*172** run",
+     "caption": "hook",
+     "stamp": "ODI"
+    },
+    {
+     "type": "text",
+     "head": "19 DEC 2026",
+     "body": [
+      "NARENDRA MODI STADIUM, AHMEDABAD",
+      "ODI: INDIA vs SRI LANKA"
+     ],
+     "say": "19 दिसंबर 2026. वनडे मैच, सामने श्रीलंका."
+    },
+    {
+     "type": "stat",
+     "kicker": "SHUBMAN GILL",
+     "big": "172*",
+     "unit": "NOT OUT",
+     "sub": "157 gend",
+     "say": "शुभमन गिल ने 157 गेंदों में नाबाद 172 रन बनाए.",
+     "cap": "*157* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "GILL KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "शुभमन गिल की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2026-12-19-Sri Lanka",
+   "auto": true
+  },
+  {
+   "id": "auto-ashwin-test-7w103-20130222",
+   "topic": "Ravichandran Ashwin 7/103 vs Australia 2013",
+   "date": "2013-02-22",
+   "format": "TEST",
+   "players": [
+    "Ravichandran Ashwin"
+   ],
+   "keywords": [
+    "Australia",
+    "Ashwin"
+   ],
+   "title": "7 wicket, 103 run: Ashwin vs Australia 2013",
+   "summary": "22 Feb 2013, M. A. Chidambaram Stadium, Chennai. Ravichandran Ashwin ne Australia ke khilaaf Test mein 103 run dekar 7 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+    "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2012–13"
+   ],
+   "verify": {
+    "both": [
+     "7/103",
+     "Ashwin"
+    ]
+   },
+   "tags": [
+    "Ravichandran Ashwin",
+    "Ravichandran Ashwin 7/103",
+    "Ravichandran Ashwin five wickets",
+    "India vs Australia 2013",
+    "Test five-for",
+    "रविचंद्रन अश्विन"
+   ],
+   "hashtags": [
+    "#RavichandranAshwin",
+    "#TeamIndia"
+   ],
+   "badge": "7 WICKET",
+   "thumb": {
+    "top": "ASHWIN",
+    "big": "7/103",
+    "bottom": "vs AUS 2013"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "AUSTRALIA KE KHILAAF",
+     "big": "7/103",
+     "sub": "RAVICHANDRAN ASHWIN • 2013",
+     "say": "7 विकेट, सिर्फ़ 103 रन देकर. रविचंद्रन अश्विन.",
+     "cap": "*7* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "22 FEB 2013",
+     "body": [
+      "M. A. CHIDAMBARAM STADIUM, CHENNAI",
+      "TEST: INDIA vs AUSTRALIA"
+     ],
+     "say": "22 फ़रवरी 2013. टेस्ट मैच, सामने ऑस्ट्रेलिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAVICHANDRAN ASHWIN",
+     "big": "7",
+     "unit": "WICKET",
+     "sub": "42 over, 103 run",
+     "say": "रविचंद्रन अश्विन ने 42 ओवर में 103 रन देकर 7 विकेट लिए.",
+     "cap": "*7* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#6",
+     "unit": "",
+     "sub": "Ashwin ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 6 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "ASHWIN",
+      "AUR KOI"
+     ],
+     "say": "रविचंद्रन अश्विन का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2013-02-22-Australia",
+   "auto": true
+  },
+  {
+   "id": "auto-rohit-odi-179-20261216",
+   "topic": "Rohit Sharma 179 vs Sri Lanka 2026",
+   "date": "2026-12-16",
+   "format": "ODI",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "Sri Lanka",
+    "Rohit"
+   ],
+   "title": "122 gend, 179 run: Rohit vs Sri Lanka 2026",
+   "summary": "16 Dec 2026, M. Chinnaswamy Stadium, Bengaluru. Rohit Sharma ne Sri Lanka ke khilaaf ODI mein 122 gend par 179 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rohit_Sharma",
+    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2026–27"
+   ],
+   "verify": {
+    "both": [
+     "179",
+     "Rohit"
+    ],
+    "tour": [
+     "122"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit Sharma 179",
+    "Rohit Sharma century",
+    "India vs Sri Lanka 2026",
+    "ODI century",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#TeamIndia"
+   ],
+   "badge": "179 RUN",
+   "thumb": {
+    "top": "ROHIT",
+    "big": "179",
+    "bottom": "vs SL 2026"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SRI LANKA KE KHILAAF",
+     "big": "179",
+     "sub": "ROHIT SHARMA • 2026",
+     "say": "श्रीलंका के ख़िलाफ़ 122 गेंदों में 179 रन. रोहित शर्मा.",
+     "cap": "*179* run",
+     "caption": "hook",
+     "stamp": "ODI"
+    },
+    {
+     "type": "text",
+     "head": "16 DEC 2026",
+     "body": [
+      "M. CHINNASWAMY STADIUM, BENGALURU",
+      "ODI: INDIA vs SRI LANKA"
+     ],
+     "say": "16 दिसंबर 2026. वनडे मैच, सामने श्रीलंका."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "179",
+     "unit": "RUN",
+     "sub": "122 gend",
+     "say": "रोहित शर्मा ने 122 गेंदों में 179 रन बनाए.",
+     "cap": "*122* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "ODI CENTURY",
+     "big": "#37",
+     "unit": "",
+     "sub": "Rohit ka career",
+     "say": "वनडे करियर में ये उनका शतक नंबर 37 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "ROHIT KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "रोहित शर्मा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2026-12-16-Sri Lanka",
+   "auto": true
+  },
+  {
+   "id": "auto-pujara-test-204-20130302",
+   "topic": "Cheteshwar Pujara 204 vs Australia 2013",
+   "date": "2013-03-02",
+   "format": "TEST",
+   "players": [
+    "Cheteshwar Pujara"
+   ],
+   "keywords": [
+    "Australia",
+    "Pujara"
+   ],
+   "title": "341 gend, 204 run: Pujara vs Australia 2013",
+   "summary": "2 Mar 2013, Rajiv Gandhi International Stadium, Hyderabad. Cheteshwar Pujara ne Australia ke khilaaf Test mein 341 gend par 204 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Cheteshwar_Pujara",
+    "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2012–13"
+   ],
+   "verify": {
+    "both": [
+     "204",
+     "Pujara"
+    ],
+    "tour": [
+     "341"
+    ]
+   },
+   "tags": [
+    "Cheteshwar Pujara",
+    "Cheteshwar Pujara 204",
+    "Cheteshwar Pujara century",
+    "India vs Australia 2013",
+    "Test century",
+    "चेतेश्वर पुजारा"
+   ],
+   "hashtags": [
+    "#CheteshwarPujara",
+    "#TeamIndia"
+   ],
+   "badge": "204 RUN",
+   "thumb": {
+    "top": "PUJARA",
+    "big": "204",
+    "bottom": "vs AUS 2013"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "AUSTRALIA KE KHILAAF",
+     "big": "204",
+     "sub": "CHETESHWAR PUJARA • 2013",
+     "say": "ऑस्ट्रेलिया के ख़िलाफ़ 341 गेंदों में 204 रन. चेतेश्वर पुजारा.",
+     "cap": "*204* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "2 MAR 2013",
+     "body": [
+      "RAJIV GANDHI INTERNATIONAL STADIUM",
+      "TEST: INDIA vs AUSTRALIA"
+     ],
+     "say": "2 मार्च 2013. टेस्ट मैच, सामने ऑस्ट्रेलिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "CHETESHWAR PUJARA",
+     "big": "204",
+     "unit": "RUN",
+     "sub": "341 gend",
+     "say": "चेतेश्वर पुजारा ने 341 गेंदों में 204 रन बनाए.",
+     "cap": "*341* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#4",
+     "unit": "",
+     "sub": "Pujara ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 4 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "PUJARA KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "चेतेश्वर पुजारा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2013-03-02-Australia",
+   "auto": true
+  },
+  {
+   "id": "auto-kumble-test-8w141-20040102",
+   "topic": "Anil Kumble 8/141 vs Australia 2004",
+   "date": "2004-01-02",
+   "format": "TEST",
+   "players": [
+    "Anil Kumble"
+   ],
+   "keywords": [
+    "Australia",
+    "Kumble"
+   ],
+   "title": "8 wicket, 141 run: Kumble vs Australia 2004",
+   "summary": "2 Jan 2004, Sydney Cricket Ground, Sydney. Anil Kumble ne Australia ke khilaaf Test mein 141 run dekar 8 wicket liye. Natija: match draw.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Anil_Kumble",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_2003–04"
+   ],
+   "verify": {
+    "both": [
+     "8/141",
+     "Kumble"
+    ]
+   },
+   "tags": [
+    "Anil Kumble",
+    "Anil Kumble 8/141",
+    "Anil Kumble five wickets",
+    "India vs Australia 2004",
+    "Test five-for",
+    "अनिल कुंबले"
+   ],
+   "hashtags": [
+    "#AnilKumble",
+    "#TeamIndia"
+   ],
+   "badge": "8 WICKET",
+   "thumb": {
+    "top": "KUMBLE",
+    "big": "8/141",
+    "bottom": "vs AUS 2004"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "AUSTRALIA KE KHILAAF",
+     "big": "8/141",
+     "sub": "ANIL KUMBLE • 2004",
+     "say": "8 विकेट, सिर्फ़ 141 रन देकर. अनिल कुंबले.",
+     "cap": "*8* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "2 JAN 2004",
+     "body": [
+      "SYDNEY CRICKET GROUND, SYDNEY",
+      "TEST: INDIA vs AUSTRALIA"
+     ],
+     "say": "2 जनवरी 2004. टेस्ट मैच, सामने ऑस्ट्रेलिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "ANIL KUMBLE",
+     "big": "8",
+     "unit": "WICKET",
+     "sub": "46.5 over, 141 run",
+     "say": "अनिल कुंबले ने 46.5 ओवर में 141 रन देकर 8 विकेट लिए.",
+     "cap": "*8* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#23",
+     "unit": "",
+     "sub": "Kumble ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 23 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "MATCH DRAW"
+     ],
+     "say": "मैच ड्रॉ रहा."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "KUMBLE",
+      "AUR KOI"
+     ],
+     "say": "अनिल कुंबले का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2004-01-02-Australia",
+   "auto": true
   }
  ],
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }
