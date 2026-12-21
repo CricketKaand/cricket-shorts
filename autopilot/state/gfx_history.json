@@ -898,5 +898,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-rohit-test-212-20191019",
+  "look": {
+   "palette": "dusk",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]
