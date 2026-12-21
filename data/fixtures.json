@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:52+05:30",
+ "updated": "2026-12-21T21:52+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -146,14 +146,14 @@
    "id": 151646,
    "desc": "1st T20I",
    "format": "T20",
-   "series": "Sri Lanka tour of India, 2026",
+   "series": "India v Sri Lanka",
    "start": 1797946200000,
    "end": 1797958800000,
    "team1": "India",
    "team2": "Sri Lanka",
    "venue": "Niranjan Shah Stadium, Khandheri",
    "city": "Rajkot",
-   "state": "Upcoming",
+   "state": "Preview",
    "status": "Match starts at Dec 22, 13:30 GMT"
   },
   {

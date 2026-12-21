@@ -1510,5 +1510,19 @@
    "layout": "centered_big",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "video": "auto-ashwin-test-7w103-20130222",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "righteous_bebas",
+   "background": "grid_scan",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]

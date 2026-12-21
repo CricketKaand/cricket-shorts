@@ -925,5 +925,14 @@
    "bars": "sharp",
    "align": "c"
   }
+ },
+ {
+  "video": "auto-ashwin-test-7w103-20130222",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]
