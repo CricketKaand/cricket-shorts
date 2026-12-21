@@ -3269,5 +3269,33 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rohit_Sharma",
    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2026–27"
   ]
+ },
+ {
+  "video_id": "b7V-0cmsXXE",
+  "id": "auto-gill-odi-172-20261219",
+  "slot": "facts17",
+  "title": "157 gend, 172* run: Gill vs Sri Lanka 2026",
+  "uploaded_at": "2026-12-21T17:45+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 21.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "staatliches_pop",
+   "background": "halftone_dots",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  },
+  "photo_fx": "gfx:copper/BebasNeue-Regular.ttf/sharp/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Shubman_Gill",
+   "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2026–27"
+  ]
  }
 ]

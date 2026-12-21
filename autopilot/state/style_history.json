@@ -1496,5 +1496,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "video": "auto-gill-odi-172-20261219",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "staatliches_pop",
+   "background": "halftone_dots",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  }
  }
 ]
