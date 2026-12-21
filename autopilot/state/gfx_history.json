@@ -907,5 +907,14 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "auto-rohit-odi-179-20261216",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]

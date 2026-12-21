@@ -1482,5 +1482,19 @@
    "layout": "card_stack",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "video": "auto-rohit-odi-179-20261216",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bebas_poppins",
+   "background": "bokeh_drift",
+   "transition": "slide_wipe",
+   "caption": "pop_bounce",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]
