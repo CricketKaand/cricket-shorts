@@ -1440,5 +1440,33 @@
    "layout": "split_left",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-21",
+  "video": "auto-kohli-test-213-20171124",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "anton_mont",
+   "background": "diagonal_bands",
+   "transition": "rgb_glitch",
+   "caption": "pop_bounce",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
+ },
+ {
+  "date": "2026-12-21",
+  "video": "auto-kohli-test-211-20161008",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "righteous_bebas",
+   "background": "bokeh_drift",
+   "transition": "whip_pan",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

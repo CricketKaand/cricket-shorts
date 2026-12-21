@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:39+05:30",
+ "updated": "2026-12-21T08:52+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -132,7 +132,7 @@
    "id": 151635,
    "desc": "3rd ODI",
    "format": "ODI",
-   "series": "India v Sri Lanka",
+   "series": "Sri Lanka tour of India, 2026",
    "start": 1797669000000,
    "end": 1797697800000,
    "team1": "Sri Lanka",

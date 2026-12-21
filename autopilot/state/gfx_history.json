@@ -880,5 +880,23 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-kohli-test-213-20171124",
+  "look": {
+   "palette": "maroon",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
+ },
+ {
+  "video": "auto-kohli-test-211-20161008",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]
