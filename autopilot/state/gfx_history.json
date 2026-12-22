@@ -943,5 +943,23 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-kohli-odi-160-20180207",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
+ },
+ {
+  "video": "auto-kohli-test-204-20170209",
+  "look": {
+   "palette": "dusk",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]

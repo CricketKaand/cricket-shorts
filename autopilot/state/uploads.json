@@ -3340,5 +3340,61 @@
    "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
    "https://www.icc-cricket.com/news/1983-crickets-greatest-underdog-story-scripted-by-kapils-devils"
   ]
+ },
+ {
+  "video_id": "uka0oo3ABD8",
+  "id": "auto-kohli-odi-160-20180207",
+  "slot": "morning",
+  "title": "159 gend, 160* run: Kohli vs South Africa 2018",
+  "uploaded_at": "2026-12-22T08:52+05:30",
+  "publish_at": "2026-12-23T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 24.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "anton_mont",
+   "background": "halftone_dots",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "am_f_c_g_100"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
+   "https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_2017–18"
+  ]
+ },
+ {
+  "video_id": "YtTJe1VkF3U",
+  "id": "auto-kohli-test-204-20170209",
+  "slot": "morning",
+  "title": "246 gend, 204 run: Kohli vs Bangladesh 2017",
+  "uploaded_at": "2026-12-22T08:52+05:30",
+  "publish_at": "2026-12-24T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 22.3,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "righteous_bebas",
+   "background": "diagonal_bands",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:dusk/BebasNeue-Regular.ttf/segment/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
+   "https://en.wikipedia.org/wiki/Bangladeshi_cricket_team_in_India_in_2016–17"
+  ]
  }
 ]
