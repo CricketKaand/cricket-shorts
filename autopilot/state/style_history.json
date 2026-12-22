@@ -1566,5 +1566,19 @@
    "layout": "centered_big",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-22",
+  "video": "preview-151646",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "luckiest_mont",
+   "background": "halftone_dots",
+   "transition": "zoom_punch",
+   "caption": "underline_sweep",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]

@@ -3396,5 +3396,34 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
    "https://en.wikipedia.org/wiki/Bangladeshi_cricket_team_in_India_in_2016–17"
   ]
+ },
+ {
+  "video_id": "mUlIedBE2R8",
+  "id": "preview-151646",
+  "slot": "live-preview",
+  "title": "IND vs SL 1st T20I aaj Rajkot mein! Preview",
+  "uploaded_at": "2026-12-22T11:48+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 20.1,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "luckiest_mont",
+   "background": "halftone_dots",
+   "transition": "zoom_punch",
+   "caption": "underline_sweep",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:rust/Staatliches-Regular.ttf/sharp/c",
+  "photos": [],
+  "sources": [
+   "https://www.cricbuzz.com/cricket-team/india/2/schedule",
+   "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2026%E2%80%9327",
+   "https://www.cricbuzz.com/live-cricket-scorecard/151635"
+  ]
  }
 ]

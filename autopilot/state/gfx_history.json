@@ -961,5 +961,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "preview-151646",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "sharp",
+   "align": "c"
+  }
  }
 ]
