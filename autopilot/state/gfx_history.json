@@ -934,5 +934,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "long-auto-mix2-2026w52-2026-12-22",
+  "look": {
+   "palette": "copper",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]

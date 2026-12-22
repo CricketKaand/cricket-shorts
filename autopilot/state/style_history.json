@@ -1524,5 +1524,19 @@
    "layout": "card_stack",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-22",
+  "video": "long-auto-mix2-2026w52-2026-12-22",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "luckiest_mont",
+   "background": "diagonal_bands",
+   "transition": "slide_wipe",
+   "caption": "pop_bounce",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
