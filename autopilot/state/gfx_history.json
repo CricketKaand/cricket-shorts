@@ -979,5 +979,14 @@
    "bars": "segment",
    "align": "l"
   }
+ },
+ {
+  "video": "recap-151646-result",
+  "look": {
+   "palette": "ember",
+   "font": "Anton-Regular.ttf",
+   "bars": "sharp",
+   "align": "c"
+  }
  }
 ]
