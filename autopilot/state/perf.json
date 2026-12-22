@@ -1,248 +1,248 @@
 {
- "updated": "2026-12-21T02:08+00:00",
- "videos": 86,
+ "updated": "2026-12-22T01:52+00:00",
+ "videos": 91,
  "shorts": {
-  "mean_log_views": 4.744,
-  "n": 48,
-  "median_views": 269,
+  "mean_log_views": 4.881,
+  "n": 52,
+  "median_views": 297,
   "players": {
    "Rishabh Pant": {
     "n": 1,
-    "lift": -0.519
+    "lift": -0.557
    },
    "Shubman Gill": {
-    "n": 4,
-    "lift": -0.156
+    "n": 5,
+    "lift": 0.058
    },
    "Virat Kohli": {
-    "n": 7,
-    "lift": 0.558
+    "n": 8,
+    "lift": 0.576
    },
    "Hardik Pandya": {
     "n": 1,
-    "lift": -0.094
+    "lift": -0.132
    },
    "Suryakumar Yadav": {
     "n": 2,
-    "lift": -0.313
+    "lift": -0.374
    },
    "Akash Deep": {
     "n": 1,
-    "lift": 0.004
+    "lift": -0.034
    },
    "Sanju Samson": {
     "n": 1,
-    "lift": -0.297
+    "lift": -0.335
    },
    "Rohit Sharma": {
-    "n": 5,
-    "lift": -0.075
+    "n": 6,
+    "lift": 0.057
    },
    "Shreyas Iyer": {
     "n": 1,
-    "lift": -0.333
+    "lift": -0.371
    },
    "Jasprit Bumrah": {
     "n": 2,
-    "lift": -0.181
+    "lift": -0.242
    },
    "Yashasvi Jaiswal": {
     "n": 1,
-    "lift": 0.312
+    "lift": 0.274
    },
    "Ravichandran Ashwin": {
     "n": 2,
-    "lift": -0.102
+    "lift": -0.168
    },
    "Cheteshwar Pujara": {
     "n": 1,
-    "lift": -0.009
+    "lift": -0.048
    },
    "VVS Laxman": {
     "n": 1,
-    "lift": -0.27
+    "lift": -0.309
    },
    "Rahul Dravid": {
     "n": 2,
-    "lift": -0.034
+    "lift": -0.096
    },
    "Kapil Dev": {
     "n": 1,
-    "lift": 0.202
+    "lift": 0.163
    },
    "Mohinder Amarnath": {
     "n": 1,
-    "lift": 0.202
+    "lift": 0.163
    },
    "Sourav Ganguly": {
     "n": 1,
-    "lift": 0.227
+    "lift": 0.188
    },
    "Mohammed Siraj": {
     "n": 1,
-    "lift": -0.637
+    "lift": -0.676
    },
    "Sachin Tendulkar": {
     "n": 3,
-    "lift": 0.163
+    "lift": 0.082
    },
    "Abhishek Sharma": {
     "n": 1,
-    "lift": -0.145
+    "lift": -0.184
    },
    "Yuvraj Singh": {
     "n": 1,
-    "lift": -0.289
+    "lift": -0.329
    },
    "Chetan Sharma": {
     "n": 1,
-    "lift": -0.195
+    "lift": -0.235
    },
    "Virender Sehwag": {
     "n": 2,
-    "lift": 0.221
+    "lift": 0.156
    },
    "MS Dhoni": {
     "n": 3,
-    "lift": 0.087
+    "lift": -0.0
    },
    "Gautam Gambhir": {
     "n": 2,
-    "lift": 0.056
+    "lift": -0.013
    },
    "Sunil Gavaskar": {
     "n": 1,
-    "lift": -0.115
+    "lift": -0.162
    },
    "Harbhajan Singh": {
     "n": 1,
-    "lift": -0.1
+    "lift": -0.148
    },
    "Anil Kumble": {
     "n": 1,
-    "lift": 0.027
+    "lift": -0.022
    },
    "Karun Nair": {
     "n": 1,
-    "lift": 0.202
+    "lift": 0.148
    }
   },
   "format": {
    "TEST": {
-    "n": 17,
-    "lift": 0.152
+    "n": 18,
+    "lift": 0.097
    },
    "T20": {
     "n": 6,
-    "lift": -0.607
+    "lift": -0.713
    },
    "ODI": {
-    "n": 17,
-    "lift": 0.148
+    "n": 19,
+    "lift": 0.196
    }
   },
   "title_style": {
    "number-first": {
-    "n": 24,
-    "lift": 0.125
+    "n": 26,
+    "lift": 0.117
    },
    "name-first": {
-    "n": 24,
-    "lift": -0.125
+    "n": 26,
+    "lift": -0.117
    }
   },
   "palette": {},
   "font": {},
   "top": [
    {
+    "vid": "pgrOxlifwWw",
+    "views": 1206,
+    "title": "133 gend, 223* run: Gill vs West Indies 2026"
+   },
+   {
+    "vid": "Ylo6PYyjEEo",
+    "views": 1000,
+    "title": "Kohli ki 235 wali pari: Test 2016, Eng"
+   },
+   {
+    "vid": "th1vk7nnRNU",
+    "views": 962,
+    "title": "158 gend, 209 run: Rohit vs Australia 2013"
+   },
+   {
+    "vid": "-JIReQUh7-Y",
+    "views": 1019,
+    "title": "India ne SL ko 9 wicket se haraya! 3rd ODI"
+   },
+   {
     "vid": "7_UkcZYJ79E",
-    "views": 913,
+    "views": 977,
     "title": "336 gend, 254* run: Kohli vs South Africa 2019"
-   },
-   {
-    "vid": "E0mAW_7tLec",
-    "views": 910,
-    "title": "287 gend, 243 run: Kohli vs Sri Lanka 2017"
-   },
-   {
-    "vid": "BOGelEU0E88",
-    "views": 1074,
-    "title": "264 run, 173 gend: Rohit ka record aaj tak koi nahi tod paya"
-   },
-   {
-    "vid": "HCALWQu-aV4",
-    "views": 1072,
-    "title": "254* Kohli ka sabse bada Test score, 7 double century ka…"
-   },
-   {
-    "vid": "K3dxpIqmGZs",
-    "views": 1028,
-    "title": "49 se 50: Kohli ne Sachin ka record Sachin ke saamne toda"
    }
   ]
  },
  "long": {
-  "mean_log_views": 3.196,
-  "n": 38,
-  "median_views": 45,
+  "mean_log_views": 3.176,
+  "n": 39,
+  "median_views": 43,
   "players": {},
   "format": {},
   "title_style": {
    "name-first": {
-    "n": 38,
+    "n": 39,
     "lift": 0.0
    }
   },
   "palette": {
    "dusk": {
     "n": 8,
-    "lift": -0.146
+    "lift": -0.157
    },
    "copper": {
-    "n": 7,
-    "lift": 0.423
+    "n": 8,
+    "lift": 0.436
    },
    "saffron": {
     "n": 3,
-    "lift": -0.072
+    "lift": -0.076
    },
    "maroon": {
     "n": 8,
-    "lift": -0.131
+    "lift": -0.154
    },
    "rust": {
     "n": 7,
-    "lift": -0.394
+    "lift": -0.404
    },
    "ember": {
     "n": 5,
-    "lift": 0.398
+    "lift": 0.391
    }
   },
   "font": {
    "BebasNeue-Regular.ttf": {
     "n": 14,
-    "lift": 0.051
+    "lift": 0.062
    },
    "Staatliches-Regular.ttf": {
-    "n": 11,
-    "lift": 0.078
+    "n": 12,
+    "lift": 0.084
    },
    "Anton-Regular.ttf": {
     "n": 13,
-    "lift": -0.122
+    "lift": -0.145
    }
   },
   "top": [
    {
-    "vid": "44uAsLUSh9E",
-    "views": 197,
+    "vid": "6t2SE823DeQ",
+    "views": 123,
     "title": "ODI ke 8 sabse bade Indian score | Top 8 Cricket Kaand"
    },
    {
-    "vid": "TMKXYlwc4kk",
-    "views": 148,
-    "title": "India ke 9 sabse khatarnak bowling kaand | Top 9"
+    "vid": "44uAsLUSh9E",
+    "views": 197,
+    "title": "ODI ke 8 sabse bade Indian score | Top 8 Cricket Kaand"
    },
    {
     "vid": "u0ZpDD6BHgs",
@@ -250,14 +250,14 @@
     "title": "India ke 10 sabse bade ODI kaand | Top 10"
    },
    {
+    "vid": "TMKXYlwc4kk",
+    "views": 148,
+    "title": "India ke 9 sabse khatarnak bowling kaand | Top 9"
+   },
+   {
     "vid": "TsUbMdsxTFM",
     "views": 199,
     "title": "India ke 10 sabse bade cricket kaand | Top 10"
-   },
-   {
-    "vid": "6t2SE823DeQ",
-    "views": 80,
-    "title": "ODI ke 8 sabse bade Indian score | Top 8 Cricket Kaand"
    }
   ]
  }

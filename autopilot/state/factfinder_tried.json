@@ -44,5 +44,17 @@
  "auto-rohit-odi-179-20261216": "ok",
  "auto-pujara-test-204-20130302": "ok",
  "auto-sehwag-odi-175-20110219": "nomatch",
- "auto-kumble-test-8w141-20040102": "ok"
+ "auto-kumble-test-8w141-20040102": "ok",
+ "auto-kohli-test-204-20170209": "ok",
+ "auto-kohli-test-200-20160721": "nomatch",
+ "auto-tendulkar-odi-163-20090308": "ok",
+ "auto-dravid-test-222-20031008": "ok",
+ "auto-kumble-odi-6w12-19931127": "nomatch",
+ "auto-gavaskar-test-221-19790830": "nomatch",
+ "auto-kohli-odi-160-20180207": "ok",
+ "auto-gavaskar-test-220-19710413": "nomatch",
+ "auto-ashwin-test-7w145-20191002": "ok",
+ "auto-tendulkar-test-193-20020822": "ok",
+ "auto-kumble-test-7w48-20041014": "ok",
+ "auto-ashwin-test-6w31-20120823": "ok"
 }

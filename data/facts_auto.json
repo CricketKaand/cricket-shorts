@@ -4061,8 +4061,847 @@
    ],
    "group": "2004-01-02-Australia",
    "auto": true
+  },
+  {
+   "id": "auto-kohli-test-204-20170209",
+   "topic": "Virat Kohli 204 vs Bangladesh 2017",
+   "date": "2017-02-09",
+   "format": "TEST",
+   "players": [
+    "Virat Kohli"
+   ],
+   "keywords": [
+    "Bangladesh",
+    "Kohli"
+   ],
+   "title": "246 gend, 204 run: Kohli vs Bangladesh 2017",
+   "summary": "9 Feb 2017, Rajiv Gandhi Stadium, Hyderabad. Virat Kohli ne Bangladesh ke khilaaf Test mein 246 gend par 204 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
+    "https://en.wikipedia.org/wiki/Bangladeshi_cricket_team_in_India_in_2016–17"
+   ],
+   "verify": {
+    "both": [
+     "204",
+     "Kohli"
+    ],
+    "tour": [
+     "246"
+    ]
+   },
+   "tags": [
+    "Virat Kohli",
+    "Virat Kohli 204",
+    "Virat Kohli century",
+    "India vs Bangladesh 2017",
+    "Test century",
+    "विराट कोहली"
+   ],
+   "hashtags": [
+    "#ViratKohli",
+    "#TeamIndia"
+   ],
+   "badge": "204 RUN",
+   "thumb": {
+    "top": "KOHLI",
+    "big": "204",
+    "bottom": "vs BAN 2017"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "BANGLADESH KE KHILAAF",
+     "big": "204",
+     "sub": "VIRAT KOHLI • 2017",
+     "say": "बांग्लादेश के ख़िलाफ़ 246 गेंदों में 204 रन. विराट कोहली.",
+     "cap": "*204* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "9 FEB 2017",
+     "body": [
+      "RAJIV GANDHI STADIUM, HYDERABAD",
+      "TEST: INDIA vs BANGLADESH"
+     ],
+     "say": "9 फ़रवरी 2017. टेस्ट मैच, सामने बांग्लादेश."
+    },
+    {
+     "type": "stat",
+     "kicker": "VIRAT KOHLI",
+     "big": "204",
+     "unit": "RUN",
+     "sub": "246 gend",
+     "say": "विराट कोहली ने 246 गेंदों में 204 रन बनाए.",
+     "cap": "*246* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#16",
+     "unit": "",
+     "sub": "Kohli ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 16 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "KOHLI KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "विराट कोहली की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2017-02-09-Bangladesh",
+   "auto": true
+  },
+  {
+   "id": "auto-tendulkar-odi-163-20090308",
+   "topic": "Sachin Tendulkar 163* vs New Zealand 2009",
+   "date": "2009-03-08",
+   "format": "ODI",
+   "players": [
+    "Sachin Tendulkar"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Tendulkar"
+   ],
+   "title": "133 gend, 163* run: Tendulkar vs New Zealand 2009",
+   "summary": "8 Mar 2009, AMI Stadium, Christchurch. Sachin Tendulkar ne New Zealand ke khilaaf ODI mein 133 gend par 163* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sachin_Tendulkar",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2008–09"
+   ],
+   "verify": {
+    "both": [
+     "163",
+     "Tendulkar"
+    ],
+    "tour": [
+     "133"
+    ]
+   },
+   "tags": [
+    "Sachin Tendulkar",
+    "Sachin Tendulkar 163",
+    "Sachin Tendulkar century",
+    "India vs New Zealand 2009",
+    "ODI century",
+    "सचिन तेंदुलकर"
+   ],
+   "hashtags": [
+    "#SachinTendulkar",
+    "#TeamIndia"
+   ],
+   "badge": "163* RUN",
+   "thumb": {
+    "top": "TENDULKAR",
+    "big": "163*",
+    "bottom": "vs NZ 2009"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "163*",
+     "sub": "SACHIN TENDULKAR • 2009",
+     "say": "न्यूज़ीलैंड के ख़िलाफ़ 133 गेंदों में 163 रन. सचिन तेंदुलकर.",
+     "cap": "*163** run",
+     "caption": "hook",
+     "stamp": "ODI"
+    },
+    {
+     "type": "text",
+     "head": "8 MAR 2009",
+     "body": [
+      "AMI STADIUM, CHRISTCHURCH",
+      "ODI: INDIA vs NEW ZEALAND"
+     ],
+     "say": "8 मार्च 2009. वनडे मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "SACHIN TENDULKAR",
+     "big": "163*",
+     "unit": "NOT OUT",
+     "sub": "133 gend",
+     "say": "सचिन तेंदुलकर ने 133 गेंदों में नाबाद 163 रन बनाए.",
+     "cap": "*133* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "ODI CENTURY",
+     "big": "#43",
+     "unit": "",
+     "sub": "Tendulkar ka career",
+     "say": "वनडे करियर में ये उनका शतक नंबर 43 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "TENDULKAR KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "सचिन तेंदुलकर की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2009-03-08-New Zealand",
+   "auto": true
+  },
+  {
+   "id": "auto-dravid-test-222-20031008",
+   "topic": "Rahul Dravid 222 vs New Zealand 2003",
+   "date": "2003-10-08",
+   "format": "TEST",
+   "players": [
+    "Rahul Dravid"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Dravid"
+   ],
+   "title": "387 gend, 222 run: Dravid vs New Zealand 2003",
+   "summary": "8 Oct 2003, Sardar Patel Stadium, Ahmedabad. Rahul Dravid ne New Zealand ke khilaaf Test mein 387 gend par 222 banaye. Natija: match draw.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rahul_Dravid",
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2003–04"
+   ],
+   "verify": {
+    "both": [
+     "222",
+     "Dravid"
+    ],
+    "tour": [
+     "387"
+    ]
+   },
+   "tags": [
+    "Rahul Dravid",
+    "Rahul Dravid 222",
+    "Rahul Dravid century",
+    "India vs New Zealand 2003",
+    "Test century",
+    "राहुल द्रविड़"
+   ],
+   "hashtags": [
+    "#RahulDravid",
+    "#TeamIndia"
+   ],
+   "badge": "222 RUN",
+   "thumb": {
+    "top": "DRAVID",
+    "big": "222",
+    "bottom": "vs NZ 2003"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "222",
+     "sub": "RAHUL DRAVID • 2003",
+     "say": "न्यूज़ीलैंड के ख़िलाफ़ 387 गेंदों में 222 रन. राहुल द्रविड़.",
+     "cap": "*222* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "8 OCT 2003",
+     "body": [
+      "SARDAR PATEL STADIUM, AHMEDABAD",
+      "TEST: INDIA vs NEW ZEALAND"
+     ],
+     "say": "8 अक्टूबर 2003. टेस्ट मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAHUL DRAVID",
+     "big": "222",
+     "unit": "RUN",
+     "sub": "387 gend",
+     "say": "राहुल द्रविड़ ने 387 गेंदों में 222 रन बनाए.",
+     "cap": "*387* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#15",
+     "unit": "",
+     "sub": "Dravid ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 15 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "MATCH DRAW"
+     ],
+     "say": "मैच ड्रॉ रहा."
+    },
+    {
+     "type": "cta",
+     "question": "DRAVID KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "राहुल द्रविड़ की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2003-10-08-New Zealand",
+   "auto": true
+  },
+  {
+   "id": "auto-kohli-odi-160-20180207",
+   "topic": "Virat Kohli 160* vs South Africa 2018",
+   "date": "2018-02-07",
+   "format": "ODI",
+   "players": [
+    "Virat Kohli"
+   ],
+   "keywords": [
+    "South Africa",
+    "Kohli"
+   ],
+   "title": "159 gend, 160* run: Kohli vs South Africa 2018",
+   "summary": "7 Feb 2018, Newlands Cricket Ground, Cape Town. Virat Kohli ne South Africa ke khilaaf ODI mein 159 gend par 160* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_2017–18"
+   ],
+   "verify": {
+    "both": [
+     "160",
+     "Kohli"
+    ],
+    "tour": [
+     "159"
+    ]
+   },
+   "tags": [
+    "Virat Kohli",
+    "Virat Kohli 160",
+    "Virat Kohli century",
+    "India vs South Africa 2018",
+    "ODI century",
+    "विराट कोहली"
+   ],
+   "hashtags": [
+    "#ViratKohli",
+    "#TeamIndia"
+   ],
+   "badge": "160* RUN",
+   "thumb": {
+    "top": "KOHLI",
+    "big": "160*",
+    "bottom": "vs SA 2018"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SOUTH AFRICA KE KHILAAF",
+     "big": "160*",
+     "sub": "VIRAT KOHLI • 2018",
+     "say": "साउथ अफ़्रीका के ख़िलाफ़ 159 गेंदों में 160 रन. विराट कोहली.",
+     "cap": "*160** run",
+     "caption": "hook",
+     "stamp": "ODI"
+    },
+    {
+     "type": "text",
+     "head": "7 FEB 2018",
+     "body": [
+      "NEWLANDS CRICKET GROUND, CAPE TOWN",
+      "ODI: INDIA vs SOUTH AFRICA"
+     ],
+     "say": "7 फ़रवरी 2018. वनडे मैच, सामने साउथ अफ़्रीका."
+    },
+    {
+     "type": "stat",
+     "kicker": "VIRAT KOHLI",
+     "big": "160*",
+     "unit": "NOT OUT",
+     "sub": "159 gend",
+     "say": "विराट कोहली ने 159 गेंदों में नाबाद 160 रन बनाए.",
+     "cap": "*159* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "ODI CENTURY",
+     "big": "#34",
+     "unit": "",
+     "sub": "Kohli ka career",
+     "say": "वनडे करियर में ये उनका शतक नंबर 34 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "KOHLI KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "विराट कोहली की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2018-02-07-South Africa",
+   "auto": true
+  },
+  {
+   "id": "auto-ashwin-test-7w145-20191002",
+   "topic": "Ravichandran Ashwin 7/145 vs South Africa 2019",
+   "date": "2019-10-02",
+   "format": "TEST",
+   "players": [
+    "Ravichandran Ashwin"
+   ],
+   "keywords": [
+    "South Africa",
+    "Ashwin"
+   ],
+   "title": "7 wicket, 145 run: Ashwin vs South Africa 2019",
+   "summary": "2 Oct 2019, Dr. Y. S. Rajasekhara Reddy ACA–VDCA Cricket Stadium, Vishakhapatnam. Ravichandran Ashwin ne South Africa ke khilaaf Test mein 145 run dekar 7 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+    "https://en.wikipedia.org/wiki/South_African_cricket_team_in_India_in_2019–20"
+   ],
+   "verify": {
+    "both": [
+     "7/145",
+     "Ashwin"
+    ]
+   },
+   "tags": [
+    "Ravichandran Ashwin",
+    "Ravichandran Ashwin 7/145",
+    "Ravichandran Ashwin five wickets",
+    "India vs South Africa 2019",
+    "Test five-for",
+    "रविचंद्रन अश्विन"
+   ],
+   "hashtags": [
+    "#RavichandranAshwin",
+    "#TeamIndia"
+   ],
+   "badge": "7 WICKET",
+   "thumb": {
+    "top": "ASHWIN",
+    "big": "7/145",
+    "bottom": "vs SA 2019"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SOUTH AFRICA KE KHILAAF",
+     "big": "7/145",
+     "sub": "RAVICHANDRAN ASHWIN • 2019",
+     "say": "7 विकेट, सिर्फ़ 145 रन देकर. रविचंद्रन अश्विन.",
+     "cap": "*7* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "2 OCT 2019",
+     "body": [
+      "DR. Y. S. RAJASEKHARA REDDY ACA–VD",
+      "TEST: INDIA vs SOUTH AFRICA"
+     ],
+     "say": "2 अक्टूबर 2019. टेस्ट मैच, सामने साउथ अफ़्रीका."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAVICHANDRAN ASHWIN",
+     "big": "7",
+     "unit": "WICKET",
+     "sub": "46.2 over, 145 run",
+     "say": "रविचंद्रन अश्विन ने 46.2 ओवर में 145 रन देकर 7 विकेट लिए.",
+     "cap": "*7* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#27",
+     "unit": "",
+     "sub": "Ashwin ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 27 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "ASHWIN",
+      "AUR KOI"
+     ],
+     "say": "रविचंद्रन अश्विन का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2019-10-02-South Africa",
+   "auto": true
+  },
+  {
+   "id": "auto-tendulkar-test-193-20020822",
+   "topic": "Sachin Tendulkar 193 vs England 2002",
+   "date": "2002-08-22",
+   "format": "TEST",
+   "players": [
+    "Sachin Tendulkar"
+   ],
+   "keywords": [
+    "England",
+    "Tendulkar"
+   ],
+   "title": "330 gend, 193 run: Tendulkar vs England 2002",
+   "summary": "22 Aug 2002, Headingley, Leeds. Sachin Tendulkar ne England ke khilaaf Test mein 330 gend par 193 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sachin_Tendulkar",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_2002"
+   ],
+   "verify": {
+    "both": [
+     "193",
+     "Tendulkar"
+    ],
+    "tour": [
+     "330"
+    ]
+   },
+   "tags": [
+    "Sachin Tendulkar",
+    "Sachin Tendulkar 193",
+    "Sachin Tendulkar century",
+    "India vs England 2002",
+    "Test century",
+    "सचिन तेंदुलकर"
+   ],
+   "hashtags": [
+    "#SachinTendulkar",
+    "#TeamIndia"
+   ],
+   "badge": "193 RUN",
+   "thumb": {
+    "top": "TENDULKAR",
+    "big": "193",
+    "bottom": "vs ENG 2002"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ENGLAND KE KHILAAF",
+     "big": "193",
+     "sub": "SACHIN TENDULKAR • 2002",
+     "say": "इंग्लैंड के ख़िलाफ़ 330 गेंदों में 193 रन. सचिन तेंदुलकर.",
+     "cap": "*193* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "22 AUG 2002",
+     "body": [
+      "HEADINGLEY, LEEDS",
+      "TEST: INDIA vs ENGLAND"
+     ],
+     "say": "22 अगस्त 2002. टेस्ट मैच, सामने इंग्लैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "SACHIN TENDULKAR",
+     "big": "193",
+     "unit": "RUN",
+     "sub": "330 gend",
+     "say": "सचिन तेंदुलकर ने 330 गेंदों में 193 रन बनाए.",
+     "cap": "*330* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#30",
+     "unit": "",
+     "sub": "Tendulkar ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 30 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "TENDULKAR KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "सचिन तेंदुलकर की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2002-08-22-England",
+   "auto": true
+  },
+  {
+   "id": "auto-kumble-test-7w48-20041014",
+   "topic": "Anil Kumble 7/48 vs Australia 2004",
+   "date": "2004-10-14",
+   "format": "TEST",
+   "players": [
+    "Anil Kumble"
+   ],
+   "keywords": [
+    "Australia",
+    "Kumble"
+   ],
+   "title": "7 wicket, 48 run: Kumble vs Australia 2004",
+   "summary": "14 Oct 2004, M. A. Chidambaram Stadium, Chennai. Anil Kumble ne Australia ke khilaaf Test mein 48 run dekar 7 wicket liye. Natija: match draw.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Anil_Kumble",
+    "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2004"
+   ],
+   "verify": {
+    "both": [
+     "7/48",
+     "Kumble"
+    ]
+   },
+   "tags": [
+    "Anil Kumble",
+    "Anil Kumble 7/48",
+    "Anil Kumble five wickets",
+    "India vs Australia 2004",
+    "Test five-for",
+    "अनिल कुंबले"
+   ],
+   "hashtags": [
+    "#AnilKumble",
+    "#TeamIndia"
+   ],
+   "badge": "7 WICKET",
+   "thumb": {
+    "top": "KUMBLE",
+    "big": "7/48",
+    "bottom": "vs AUS 2004"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "AUSTRALIA KE KHILAAF",
+     "big": "7/48",
+     "sub": "ANIL KUMBLE • 2004",
+     "say": "7 विकेट, सिर्फ़ 48 रन देकर. अनिल कुंबले.",
+     "cap": "*7* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "14 OCT 2004",
+     "body": [
+      "M. A. CHIDAMBARAM STADIUM, CHENNAI",
+      "TEST: INDIA vs AUSTRALIA"
+     ],
+     "say": "14 अक्टूबर 2004. टेस्ट मैच, सामने ऑस्ट्रेलिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "ANIL KUMBLE",
+     "big": "7",
+     "unit": "WICKET",
+     "sub": "17.3 over, 48 run",
+     "say": "अनिल कुंबले ने 17.3 ओवर में 48 रन देकर 7 विकेट लिए.",
+     "cap": "*7* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#25",
+     "unit": "",
+     "sub": "Kumble ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 25 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "MATCH DRAW"
+     ],
+     "say": "मैच ड्रॉ रहा."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "KUMBLE",
+      "AUR KOI"
+     ],
+     "say": "अनिल कुंबले का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2004-10-14-Australia",
+   "auto": true
+  },
+  {
+   "id": "auto-ashwin-test-6w31-20120823",
+   "topic": "Ravichandran Ashwin 6/31 vs New Zealand 2012",
+   "date": "2012-08-23",
+   "format": "TEST",
+   "players": [
+    "Ravichandran Ashwin"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Ashwin"
+   ],
+   "title": "6 wicket, 31 run: Ashwin vs New Zealand 2012",
+   "summary": "23 Aug 2012, Rajiv Gandhi International Cricket Stadium, Hyderabad. Ravichandran Ashwin ne New Zealand ke khilaaf Test mein 31 run dekar 6 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2012"
+   ],
+   "verify": {
+    "both": [
+     "6/31",
+     "Ashwin"
+    ]
+   },
+   "tags": [
+    "Ravichandran Ashwin",
+    "Ravichandran Ashwin 6/31",
+    "Ravichandran Ashwin five wickets",
+    "India vs New Zealand 2012",
+    "Test five-for",
+    "रविचंद्रन अश्विन"
+   ],
+   "hashtags": [
+    "#RavichandranAshwin",
+    "#TeamIndia"
+   ],
+   "badge": "6 WICKET",
+   "thumb": {
+    "top": "ASHWIN",
+    "big": "6/31",
+    "bottom": "vs NZ 2012"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "6/31",
+     "sub": "RAVICHANDRAN ASHWIN • 2012",
+     "say": "6 विकेट, सिर्फ़ 31 रन देकर. रविचंद्रन अश्विन.",
+     "cap": "*6* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "23 AUG 2012",
+     "body": [
+      "RAJIV GANDHI INTERNATIONAL CRICKET",
+      "TEST: INDIA vs NEW ZEALAND"
+     ],
+     "say": "23 अगस्त 2012. टेस्ट मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAVICHANDRAN ASHWIN",
+     "big": "6",
+     "unit": "WICKET",
+     "sub": "16.3 over, 31 run",
+     "say": "रविचंद्रन अश्विन ने 16.3 ओवर में 31 रन देकर 6 विकेट लिए.",
+     "cap": "*6* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#3",
+     "unit": "",
+     "sub": "Ashwin ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 3 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "ASHWIN",
+      "AUR KOI"
+     ],
+     "say": "रविचंद्रन अश्विन का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2012-08-23-New Zealand",
+   "auto": true
   }
  ],
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }
