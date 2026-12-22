@@ -338,5 +338,10 @@
   "date": "2026-12-22",
   "video": "preview-151646",
   "photo_fx": "cutout_parallax"
+ },
+ {
+  "date": "2026-12-22",
+  "video": "auto-ashwin-test-7w145-20191002",
+  "photo_fx": "shape_mask"
  }
 ]

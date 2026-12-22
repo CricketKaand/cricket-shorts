@@ -1580,5 +1580,19 @@
    "layout": "split_left",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-22",
+  "video": "auto-ashwin-test-7w145-20191002",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bungee_mont",
+   "background": "radial_streaks",
+   "transition": "flash_cut",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

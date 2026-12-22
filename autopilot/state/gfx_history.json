@@ -970,5 +970,14 @@
    "bars": "sharp",
    "align": "c"
   }
+ },
+ {
+  "video": "auto-ashwin-test-7w145-20191002",
+  "look": {
+   "palette": "saffron",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "segment",
+   "align": "l"
+  }
  }
 ]
