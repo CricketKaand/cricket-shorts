@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:44+05:30",
+ "updated": "2026-12-23T21:54+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -28,7 +28,7 @@
    "venue": "Seddon Park",
    "city": "Hamilton",
    "state": "Complete",
-   "status": "Abandoned"
+   "status": "Match abandoned due to rain (With toss)"
   },
   {
    "id": 161271,
@@ -146,14 +146,14 @@
    "id": 151657,
    "desc": "2nd T20I",
    "format": "T20",
-   "series": "Sri Lanka tour of India, 2026",
+   "series": "India v Sri Lanka",
    "start": 1798119000000,
    "end": 1798131600000,
    "team1": "India",
    "team2": "Sri Lanka",
    "venue": "Barabati Stadium",
    "city": "Cuttack",
-   "state": "Upcoming",
+   "state": "Preview",
    "status": "Match starts at Dec 24, 13:30 GMT"
   },
   {
