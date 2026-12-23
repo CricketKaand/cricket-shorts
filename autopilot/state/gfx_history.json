@@ -988,5 +988,14 @@
    "bars": "sharp",
    "align": "c"
   }
+ },
+ {
+  "video": "long-bowling-kaand-2026-12-23",
+  "look": {
+   "palette": "copper",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]
