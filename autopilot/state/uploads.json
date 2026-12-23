@@ -3550,5 +3550,33 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sunil_Gavaskar",
    "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_1983–84"
   ]
+ },
+ {
+  "video_id": "RAUzLwjJBAU",
+  "id": "auto-ashwin-test-7w145-20191002",
+  "slot": "facts13",
+  "title": "7 wicket, 145 run: Ashwin vs South Africa 2019",
+  "uploaded_at": "2026-12-23T14:06+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 26.1,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bungee_mont",
+   "background": "radial_streaks",
+   "transition": "flash_cut",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:saffron/BebasNeue-Regular.ttf/segment/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+   "https://en.wikipedia.org/wiki/South_African_cricket_team_in_India_in_2019–20"
+  ]
  }
 ]
