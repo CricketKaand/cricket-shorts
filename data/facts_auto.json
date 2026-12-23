@@ -4900,8 +4900,220 @@
    ],
    "group": "2012-08-23-New Zealand",
    "auto": true
+  },
+  {
+   "id": "auto-tendulkar-test-217-19991029",
+   "topic": "Sachin Tendulkar 217 vs New Zealand 1999",
+   "date": "1999-10-29",
+   "format": "TEST",
+   "players": [
+    "Sachin Tendulkar"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Tendulkar"
+   ],
+   "title": "344 gend, 217 run: Tendulkar vs New Zealand 1999",
+   "summary": "29 Oct 1999, Sardar Patel Stadium, Motera, Ahmedabad. Sachin Tendulkar ne New Zealand ke khilaaf Test mein 344 gend par 217 banaye. Natija: match draw.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sachin_Tendulkar",
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_1999–2000"
+   ],
+   "verify": {
+    "both": [
+     "217",
+     "Tendulkar"
+    ],
+    "tour": [
+     "344"
+    ]
+   },
+   "tags": [
+    "Sachin Tendulkar",
+    "Sachin Tendulkar 217",
+    "Sachin Tendulkar century",
+    "India vs New Zealand 1999",
+    "Test century",
+    "सचिन तेंदुलकर"
+   ],
+   "hashtags": [
+    "#SachinTendulkar",
+    "#TeamIndia"
+   ],
+   "badge": "217 RUN",
+   "thumb": {
+    "top": "TENDULKAR",
+    "big": "217",
+    "bottom": "vs NZ 1999"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "217",
+     "sub": "SACHIN TENDULKAR • 1999",
+     "say": "न्यूज़ीलैंड के ख़िलाफ़ 344 गेंदों में 217 रन. सचिन तेंदुलकर.",
+     "cap": "*217* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "29 OCT 1999",
+     "body": [
+      "SARDAR PATEL STADIUM, MOTERA, AHME",
+      "TEST: INDIA vs NEW ZEALAND"
+     ],
+     "say": "29 अक्टूबर 1999. टेस्ट मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "SACHIN TENDULKAR",
+     "big": "217",
+     "unit": "RUN",
+     "sub": "344 gend",
+     "say": "सचिन तेंदुलकर ने 344 गेंदों में 217 रन बनाए.",
+     "cap": "*344* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#21",
+     "unit": "",
+     "sub": "Tendulkar ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 21 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "MATCH DRAW"
+     ],
+     "say": "मैच ड्रॉ रहा."
+    },
+    {
+     "type": "cta",
+     "question": "TENDULKAR KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "सचिन तेंदुलकर की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "1999-10-29-New Zealand",
+   "auto": true
+  },
+  {
+   "id": "auto-dravid-test-217-20020905",
+   "topic": "Rahul Dravid 217 vs England 2002",
+   "date": "2002-09-05",
+   "format": "TEST",
+   "players": [
+    "Rahul Dravid"
+   ],
+   "keywords": [
+    "England",
+    "Dravid"
+   ],
+   "title": "468 gend, 217 run: Dravid vs England 2002",
+   "summary": "5 Sep 2002, The Oval, London. Rahul Dravid ne England ke khilaaf Test mein 468 gend par 217 banaye. Natija: match draw.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rahul_Dravid",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_2002"
+   ],
+   "verify": {
+    "both": [
+     "217",
+     "Dravid"
+    ],
+    "tour": [
+     "468"
+    ]
+   },
+   "tags": [
+    "Rahul Dravid",
+    "Rahul Dravid 217",
+    "Rahul Dravid century",
+    "India vs England 2002",
+    "Test century",
+    "राहुल द्रविड़"
+   ],
+   "hashtags": [
+    "#RahulDravid",
+    "#TeamIndia"
+   ],
+   "badge": "217 RUN",
+   "thumb": {
+    "top": "DRAVID",
+    "big": "217",
+    "bottom": "vs ENG 2002"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ENGLAND KE KHILAAF",
+     "big": "217",
+     "sub": "RAHUL DRAVID • 2002",
+     "say": "इंग्लैंड के ख़िलाफ़ 468 गेंदों में 217 रन. राहुल द्रविड़.",
+     "cap": "*217* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "5 SEP 2002",
+     "body": [
+      "THE OVAL, LONDON",
+      "TEST: INDIA vs ENGLAND"
+     ],
+     "say": "5 सितंबर 2002. टेस्ट मैच, सामने इंग्लैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAHUL DRAVID",
+     "big": "217",
+     "unit": "RUN",
+     "sub": "468 gend",
+     "say": "राहुल द्रविड़ ने 468 गेंदों में 217 रन बनाए.",
+     "cap": "*468* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#13",
+     "unit": "",
+     "sub": "Dravid ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 13 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "MATCH DRAW"
+     ],
+     "say": "मैच ड्रॉ रहा."
+    },
+    {
+     "type": "cta",
+     "question": "DRAVID KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "राहुल द्रविड़ की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2002-09-05-England",
+   "auto": true
   }
  ],
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }
