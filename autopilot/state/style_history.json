@@ -1650,5 +1650,19 @@
    "layout": "split_left",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "video": "auto-ashwin-test-7w66-20151125",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "bebas_poppins",
+   "background": "grid_scan",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

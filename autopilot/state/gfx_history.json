@@ -1015,5 +1015,14 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-ashwin-test-7w66-20151125",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]
