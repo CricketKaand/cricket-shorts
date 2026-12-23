@@ -348,5 +348,15 @@
   "date": "2026-12-22",
   "video": "recap-151646-result",
   "photo_fx": "duotone_frame"
+ },
+ {
+  "date": "2026-12-23",
+  "video": "auto-ashwin-test-6w31-20120823",
+  "photo_fx": "shape_mask"
+ },
+ {
+  "date": "2026-12-23",
+  "video": "auto-gavaskar-test-236-19831228",
+  "photo_fx": "cutout_parallax"
  }
 ]

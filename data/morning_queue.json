@@ -171,6 +171,24 @@
    "publish_at": "2026-12-24T04:30:00Z",
    "uploaded_at": "2026-12-22T08:52+05:30",
    "anniversary": false
+  },
+  "2026-12-25": {
+   "video_id": "BQryQqDtuUo",
+   "fact_id": "auto-ashwin-test-6w31-20120823",
+   "topic": "Ravichandran Ashwin 6/31 vs New Zealand 2012",
+   "title": "6 wicket, 31 run: Ashwin vs New Zealand 2012",
+   "publish_at": "2026-12-25T04:30:00Z",
+   "uploaded_at": "2026-12-23T08:45+05:30",
+   "anniversary": false
+  },
+  "2026-12-26": {
+   "video_id": "_8NJDQQlk_w",
+   "fact_id": "auto-gavaskar-test-236-19831228",
+   "topic": "Sunil Gavaskar 236* vs West Indies 1983",
+   "title": "425 gend, 236* run: Gavaskar vs West Indies 1983",
+   "publish_at": "2026-12-26T04:30:00Z",
+   "uploaded_at": "2026-12-23T08:45+05:30",
+   "anniversary": false
   }
  }
 }

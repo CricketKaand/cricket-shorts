@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-22T14:02+05:30",
+ "updated": "2026-12-23T08:44+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
-  {
-   "id": 161245,
-   "desc": "1st ODI",
-   "format": "ODI",
-   "series": "India tour of New Zealand 2026",
-   "start": 1793757600000,
-   "end": 1793786400000,
-   "team1": "New Zealand",
-   "team2": "India",
-   "venue": "Eden Park",
-   "city": "Auckland",
-   "state": "Complete",
-   "status": "India won by 5 wkts  -  2nd inns reduced to 32 overs - DLS Target 143"
-  },
   {
    "id": 161256,
    "desc": "2nd ODI",
@@ -149,12 +135,12 @@
    "series": "India v Sri Lanka",
    "start": 1797946200000,
    "end": 1797958800000,
-   "team1": "India",
-   "team2": "Sri Lanka",
+   "team1": "Sri Lanka",
+   "team2": "India",
    "venue": "Niranjan Shah Stadium, Khandheri",
    "city": "Rajkot",
-   "state": "Preview",
-   "status": "Match starts at Dec 22, 13:30 GMT"
+   "state": "Complete",
+   "status": "India won by 5 wkts"
   },
   {
    "id": 151657,

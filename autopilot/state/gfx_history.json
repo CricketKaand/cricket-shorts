@@ -997,5 +997,23 @@
    "bars": "round",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-ashwin-test-6w31-20120823",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "sharp",
+   "align": "c"
+  }
+ },
+ {
+  "video": "auto-gavaskar-test-236-19831228",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]

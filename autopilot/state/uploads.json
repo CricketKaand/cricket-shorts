@@ -3494,5 +3494,61 @@
    "https://en.wikipedia.org/wiki/Chetan_Sharma",
    "https://www.icc-cricket.com/news/i-went-half-mad-chetan-sharma-relives-1987-world-cup-hat-trick"
   ]
+ },
+ {
+  "video_id": "BQryQqDtuUo",
+  "id": "auto-ashwin-test-6w31-20120823",
+  "slot": "morning",
+  "title": "6 wicket, 31 run: Ashwin vs New Zealand 2012",
+  "uploaded_at": "2026-12-23T08:45+05:30",
+  "publish_at": "2026-12-25T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 24.5,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  },
+  "photo_fx": "gfx:rust/Staatliches-Regular.ttf/sharp/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+   "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2012"
+  ]
+ },
+ {
+  "video_id": "_8NJDQQlk_w",
+  "id": "auto-gavaskar-test-236-19831228",
+  "slot": "morning",
+  "title": "425 gend, 236* run: Gavaskar vs West Indies 1983",
+  "uploaded_at": "2026-12-23T08:45+05:30",
+  "publish_at": "2026-12-26T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 24.5,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "slide_wipe",
+   "caption": "underline_sweep",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sunil_Gavaskar",
+   "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_1983–84"
+  ]
  }
 ]

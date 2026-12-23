@@ -1622,5 +1622,33 @@
    "layout": "split_left",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-23",
+  "video": "auto-ashwin-test-6w31-20120823",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "video": "auto-gavaskar-test-236-19831228",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "slide_wipe",
+   "caption": "underline_sweep",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]
