@@ -96,7 +96,10 @@ def build_spec(topic, n=None, today=None):
     n = n or min(MAX_ITEMS, len(ids))
     ids = ids[:n]
     # #1 slot = ids[0]: never a fact that was #1 within TOP_REPEAT_DAYS; choose the biggest fresh one
-    ok = [i for i in ids if top_age.get(i, 9999) >= TOP_REPEAT_DAYS]
+    recent_big = {fx[t]["thumb"]["big"] for t, a in top_age.items() if t in fx and a < TOP_REPEAT_DAYS}
+    ok = [i for i in ids if top_age.get(i, 9999) >= TOP_REPEAT_DAYS and fx[i]["thumb"]["big"] not in recent_big]
+    if not ok:                                   # same number on the thumbnail (e.g. three different "183"s) last
+        ok = [i for i in ids if top_age.get(i, 9999) >= TOP_REPEAT_DAYS]
     if ok:
         first = ok[0]
         ids = [first] + [i for i in ids if i != first]
