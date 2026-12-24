@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:54+05:30",
+ "updated": "2026-12-24T14:06+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -132,7 +132,7 @@
    "id": 151646,
    "desc": "1st T20I",
    "format": "T20",
-   "series": "India v Sri Lanka",
+   "series": "Sri Lanka tour of India, 2026",
    "start": 1797946200000,
    "end": 1797958800000,
    "team1": "Sri Lanka",

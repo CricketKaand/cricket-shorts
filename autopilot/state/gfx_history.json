@@ -1042,5 +1042,14 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "auto-kohli-odi-154-20161023",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]
