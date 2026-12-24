@@ -3705,5 +3705,33 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2016"
   ]
+ },
+ {
+  "video_id": "B6gy2DNXj-c",
+  "id": "auto-ashwin-test-6w47-20111106",
+  "slot": "facts15",
+  "title": "6 wicket, 47 run: Ashwin vs West Indies 2011",
+  "uploaded_at": "2026-12-24T16:07+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 24.6,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "staatliches_pop",
+   "background": "pitch_stripes",
+   "transition": "slide_wipe",
+   "caption": "underline_sweep",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:saffron/BebasNeue-Regular.ttf/segment/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+   "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2011"
+  ]
  }
 ]

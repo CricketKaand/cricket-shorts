@@ -1706,5 +1706,19 @@
    "layout": "card_stack",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "video": "auto-ashwin-test-6w47-20111106",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "staatliches_pop",
+   "background": "pitch_stripes",
+   "transition": "slide_wipe",
+   "caption": "underline_sweep",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]

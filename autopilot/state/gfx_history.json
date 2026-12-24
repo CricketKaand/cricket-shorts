@@ -1051,5 +1051,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-ashwin-test-6w47-20111106",
+  "look": {
+   "palette": "saffron",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]

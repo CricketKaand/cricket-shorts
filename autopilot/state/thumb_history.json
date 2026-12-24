@@ -17,6 +17,18 @@
    "style": "poster",
    "scheme": 0,
    "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "natwest2002",
+   "style": "cut_right",
+   "scheme": 5,
+   "font": "Bungee-Regular.ttf"
+  },
+  {
+   "key": "auto-ashwin-test-6w47-20111106",
+   "style": "stat",
+   "scheme": 3,
+   "font": "BebasNeue-Regular.ttf"
   }
  ]
 }
