@@ -5112,8 +5112,426 @@
    ],
    "group": "2002-09-05-England",
    "auto": true
+  },
+  {
+   "id": "auto-dravid-test-191-20101122",
+   "topic": "Rahul Dravid 191 vs New Zealand 2010",
+   "date": "2010-11-22",
+   "format": "TEST",
+   "players": [
+    "Rahul Dravid"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Dravid"
+   ],
+   "title": "396 gend, 191 run: Dravid vs New Zealand 2010",
+   "summary": "22 Nov 2010, Vidarbha Cricket Association Stadium, Nagpur. Rahul Dravid ne New Zealand ke khilaaf Test mein 396 gend par 191 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rahul_Dravid",
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2010"
+   ],
+   "verify": {
+    "both": [
+     "191",
+     "Dravid"
+    ],
+    "tour": [
+     "396"
+    ]
+   },
+   "tags": [
+    "Rahul Dravid",
+    "Rahul Dravid 191",
+    "Rahul Dravid century",
+    "India vs New Zealand 2010",
+    "Test century",
+    "राहुल द्रविड़"
+   ],
+   "hashtags": [
+    "#RahulDravid",
+    "#TeamIndia"
+   ],
+   "badge": "191 RUN",
+   "thumb": {
+    "top": "DRAVID",
+    "big": "191",
+    "bottom": "vs NZ 2010"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "191",
+     "sub": "RAHUL DRAVID • 2010",
+     "say": "न्यूज़ीलैंड के ख़िलाफ़ 396 गेंदों में 191 रन. राहुल द्रविड़.",
+     "cap": "*191* run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "22 NOV 2010",
+     "body": [
+      "VIDARBHA CRICKET ASSOCIATION STADI",
+      "TEST: INDIA vs NEW ZEALAND"
+     ],
+     "say": "22 नवंबर 2010. टेस्ट मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAHUL DRAVID",
+     "big": "191",
+     "unit": "RUN",
+     "sub": "396 gend",
+     "say": "राहुल द्रविड़ ने 396 गेंदों में 191 रन बनाए.",
+     "cap": "*396* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#31",
+     "unit": "",
+     "sub": "Dravid ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 31 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "DRAVID KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "राहुल द्रविड़ की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2010-11-22-New Zealand",
+   "auto": true
+  },
+  {
+   "id": "auto-ashwin-test-6w41-20170304",
+   "topic": "Ravichandran Ashwin 6/41 vs Australia 2017",
+   "date": "2017-03-04",
+   "format": "TEST",
+   "players": [
+    "Ravichandran Ashwin"
+   ],
+   "keywords": [
+    "Australia",
+    "Ashwin"
+   ],
+   "title": "6 wicket, 41 run: Ashwin vs Australia 2017",
+   "summary": "4 Mar 2017, M. Chinnaswamy Stadium, Bangalore. Ravichandran Ashwin ne Australia ke khilaaf Test mein 41 run dekar 6 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+    "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2016–17"
+   ],
+   "verify": {
+    "both": [
+     "6/41",
+     "Ashwin"
+    ]
+   },
+   "tags": [
+    "Ravichandran Ashwin",
+    "Ravichandran Ashwin 6/41",
+    "Ravichandran Ashwin five wickets",
+    "India vs Australia 2017",
+    "Test five-for",
+    "रविचंद्रन अश्विन"
+   ],
+   "hashtags": [
+    "#RavichandranAshwin",
+    "#TeamIndia"
+   ],
+   "badge": "6 WICKET",
+   "thumb": {
+    "top": "ASHWIN",
+    "big": "6/41",
+    "bottom": "vs AUS 2017"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "AUSTRALIA KE KHILAAF",
+     "big": "6/41",
+     "sub": "RAVICHANDRAN ASHWIN • 2017",
+     "say": "6 विकेट, सिर्फ़ 41 रन देकर. रविचंद्रन अश्विन.",
+     "cap": "*6* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "4 MAR 2017",
+     "body": [
+      "M. CHINNASWAMY STADIUM, BANGALORE",
+      "TEST: INDIA vs AUSTRALIA"
+     ],
+     "say": "4 मार्च 2017. टेस्ट मैच, सामने ऑस्ट्रेलिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAVICHANDRAN ASHWIN",
+     "big": "6",
+     "unit": "WICKET",
+     "sub": "12.4 over, 41 run",
+     "say": "रविचंद्रन अश्विन ने 12.4 ओवर में 41 रन देकर 6 विकेट लिए.",
+     "cap": "*6* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#25",
+     "unit": "",
+     "sub": "Ashwin ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 25 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "ASHWIN",
+      "AUR KOI"
+     ],
+     "say": "रविचंद्रन अश्विन का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2017-03-04-Australia",
+   "auto": true
+  },
+  {
+   "id": "auto-kohli-odi-154-20161023",
+   "topic": "Virat Kohli 154* vs New Zealand 2016",
+   "date": "2016-10-23",
+   "format": "ODI",
+   "players": [
+    "Virat Kohli"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Kohli"
+   ],
+   "title": "134 gend, 154* run: Kohli vs New Zealand 2016",
+   "summary": "23 Oct 2016, IS Bindra Stadium, Mohali. Virat Kohli ne New Zealand ke khilaaf ODI mein 134 gend par 154* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Virat_Kohli",
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2016"
+   ],
+   "verify": {
+    "both": [
+     "154",
+     "Kohli"
+    ],
+    "tour": [
+     "134"
+    ]
+   },
+   "tags": [
+    "Virat Kohli",
+    "Virat Kohli 154",
+    "Virat Kohli century",
+    "India vs New Zealand 2016",
+    "ODI century",
+    "विराट कोहली"
+   ],
+   "hashtags": [
+    "#ViratKohli",
+    "#TeamIndia"
+   ],
+   "badge": "154* RUN",
+   "thumb": {
+    "top": "KOHLI",
+    "big": "154*",
+    "bottom": "vs NZ 2016"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "154*",
+     "sub": "VIRAT KOHLI • 2016",
+     "say": "न्यूज़ीलैंड के ख़िलाफ़ 134 गेंदों में 154 रन. विराट कोहली.",
+     "cap": "*154** run",
+     "caption": "hook",
+     "stamp": "ODI"
+    },
+    {
+     "type": "text",
+     "head": "23 OCT 2016",
+     "body": [
+      "IS BINDRA STADIUM, MOHALI",
+      "ODI: INDIA vs NEW ZEALAND"
+     ],
+     "say": "23 अक्टूबर 2016. वनडे मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "VIRAT KOHLI",
+     "big": "154*",
+     "unit": "NOT OUT",
+     "sub": "134 gend",
+     "say": "विराट कोहली ने 134 गेंदों में नाबाद 154 रन बनाए.",
+     "cap": "*134* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "ODI CENTURY",
+     "big": "#26",
+     "unit": "",
+     "sub": "Kohli ka career",
+     "say": "वनडे करियर में ये उनका शतक नंबर 26 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "KOHLI KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "विराट कोहली की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2016-10-23-New Zealand",
+   "auto": true
+  },
+  {
+   "id": "auto-ashwin-test-6w47-20111106",
+   "topic": "Ravichandran Ashwin 6/47 vs West Indies 2011",
+   "date": "2011-11-06",
+   "format": "TEST",
+   "players": [
+    "Ravichandran Ashwin"
+   ],
+   "keywords": [
+    "West Indies",
+    "Ashwin"
+   ],
+   "title": "6 wicket, 47 run: Ashwin vs West Indies 2011",
+   "summary": "6 Nov 2011, Feroz Shah Kotla Ground, Delhi. Ravichandran Ashwin ne West Indies ke khilaaf Test mein 47 run dekar 6 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+    "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2011"
+   ],
+   "verify": {
+    "both": [
+     "6/47",
+     "Ashwin"
+    ]
+   },
+   "tags": [
+    "Ravichandran Ashwin",
+    "Ravichandran Ashwin 6/47",
+    "Ravichandran Ashwin five wickets",
+    "India vs West Indies 2011",
+    "Test five-for",
+    "रविचंद्रन अश्विन"
+   ],
+   "hashtags": [
+    "#RavichandranAshwin",
+    "#TeamIndia"
+   ],
+   "badge": "6 WICKET",
+   "thumb": {
+    "top": "ASHWIN",
+    "big": "6/47",
+    "bottom": "vs WI 2011"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "WEST INDIES KE KHILAAF",
+     "big": "6/47",
+     "sub": "RAVICHANDRAN ASHWIN • 2011",
+     "say": "6 विकेट, सिर्फ़ 47 रन देकर. रविचंद्रन अश्विन.",
+     "cap": "*6* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "6 NOV 2011",
+     "body": [
+      "FEROZ SHAH KOTLA GROUND, DELHI",
+      "TEST: INDIA vs WEST INDIES"
+     ],
+     "say": "6 नवंबर 2011. टेस्ट मैच, सामने वेस्ट इंडीज़."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAVICHANDRAN ASHWIN",
+     "big": "6",
+     "unit": "WICKET",
+     "sub": "21.3 over, 47 run",
+     "say": "रविचंद्रन अश्विन ने 21.3 ओवर में 47 रन देकर 6 विकेट लिए.",
+     "cap": "*6* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#1",
+     "unit": "",
+     "sub": "Ashwin ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 1 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "ASHWIN",
+      "AUR KOI"
+     ],
+     "say": "रविचंद्रन अश्विन का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2011-11-06-West Indies",
+   "auto": true
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }

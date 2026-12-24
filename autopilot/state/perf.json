@@ -1,158 +1,158 @@
 {
- "updated": "2026-12-23T01:52+00:00",
- "videos": 98,
+ "updated": "2026-12-24T01:52+00:00",
+ "videos": 102,
  "shorts": {
-  "mean_log_views": 5.019,
-  "n": 58,
-  "median_views": 301,
+  "mean_log_views": 4.94,
+  "n": 61,
+  "median_views": 313,
   "players": {
    "Rishabh Pant": {
     "n": 1,
-    "lift": -0.595
+    "lift": -0.578
    },
    "Shubman Gill": {
     "n": 7,
-    "lift": 0.307
+    "lift": 0.326
    },
    "Virat Kohli": {
-    "n": 9,
-    "lift": 0.449
+    "n": 11,
+    "lift": 0.123
    },
    "Hardik Pandya": {
     "n": 1,
-    "lift": -0.17
+    "lift": -0.149
    },
    "Suryakumar Yadav": {
     "n": 2,
-    "lift": -0.435
+    "lift": -0.405
    },
    "Akash Deep": {
     "n": 1,
-    "lift": -0.073
+    "lift": -0.057
    },
    "Sanju Samson": {
     "n": 1,
-    "lift": -0.374
+    "lift": -0.358
    },
    "Rohit Sharma": {
     "n": 8,
-    "lift": 0.249
+    "lift": 0.263
    },
    "Shreyas Iyer": {
     "n": 1,
-    "lift": -0.41
+    "lift": -0.394
    },
    "Jasprit Bumrah": {
     "n": 2,
-    "lift": -0.304
+    "lift": -0.278
    },
    "Yashasvi Jaiswal": {
     "n": 1,
-    "lift": 0.235
+    "lift": 0.25
    },
    "Ravichandran Ashwin": {
     "n": 2,
-    "lift": -0.233
+    "lift": -0.212
    },
    "Cheteshwar Pujara": {
     "n": 1,
-    "lift": -0.087
+    "lift": -0.071
    },
    "VVS Laxman": {
     "n": 1,
-    "lift": -0.348
+    "lift": -0.332
    },
    "Rahul Dravid": {
     "n": 2,
-    "lift": -0.159
+    "lift": -0.134
    },
    "Kapil Dev": {
     "n": 1,
-    "lift": 0.124
+    "lift": 0.14
    },
    "Mohinder Amarnath": {
     "n": 1,
-    "lift": 0.124
+    "lift": 0.14
    },
    "Sourav Ganguly": {
     "n": 1,
-    "lift": 0.149
+    "lift": 0.165
    },
    "Mohammed Siraj": {
     "n": 1,
-    "lift": -0.715
+    "lift": -0.7
    },
    "Sachin Tendulkar": {
     "n": 3,
-    "lift": 0.002
+    "lift": 0.031
    },
    "Abhishek Sharma": {
     "n": 1,
-    "lift": -0.224
+    "lift": -0.209
    },
    "Yuvraj Singh": {
     "n": 1,
-    "lift": -0.369
+    "lift": -0.355
    },
    "Chetan Sharma": {
     "n": 1,
-    "lift": -0.275
+    "lift": -0.261
    },
    "Virender Sehwag": {
     "n": 2,
-    "lift": 0.09
+    "lift": 0.113
    },
    "MS Dhoni": {
     "n": 3,
-    "lift": -0.088
+    "lift": -0.064
    },
    "Gautam Gambhir": {
     "n": 2,
-    "lift": -0.082
+    "lift": -0.063
    },
    "Sunil Gavaskar": {
     "n": 1,
-    "lift": -0.208
+    "lift": -0.194
    },
    "Harbhajan Singh": {
     "n": 1,
-    "lift": -0.195
+    "lift": -0.186
    },
    "Anil Kumble": {
     "n": 1,
-    "lift": -0.069
+    "lift": -0.06
    },
    "Karun Nair": {
     "n": 1,
-    "lift": 0.088
+    "lift": 0.087
    },
    "Ravindra Jadeja": {
     "n": 1,
-    "lift": 0.427
+    "lift": 0.418
    }
   },
   "format": {
    "TEST": {
-    "n": 22,
-    "lift": 0.173
+    "n": 24,
+    "lift": 0.037
    },
    "T20": {
     "n": 6,
-    "lift": -0.819
+    "lift": -0.777
    },
    "ODI": {
     "n": 21,
-    "lift": 0.19
+    "lift": 0.226
    }
   },
   "title_style": {
    "number-first": {
-    "n": 32,
-    "lift": 0.225
+    "n": 34,
+    "lift": 0.133
    },
    "name-first": {
-    "n": 26,
-    "lift": -0.271
+    "n": 27,
+    "lift": -0.163
    }
   },
   "palette": {},
@@ -160,81 +160,81 @@
   "top": [
    {
     "vid": "pgrOxlifwWw",
-    "views": 1214,
+    "views": 1220,
     "title": "133 gend, 223* run: Gill vs West Indies 2026"
    },
    {
     "vid": "b7V-0cmsXXE",
-    "views": 914,
+    "views": 985,
     "title": "157 gend, 172* run: Gill vs Sri Lanka 2026"
    },
    {
-    "vid": "noJX_5r_Kg0",
-    "views": 896,
-    "title": "122 gend, 179 run: Rohit vs Sri Lanka 2026"
-   },
-   {
     "vid": "lBCL1vVHoxE",
-    "views": 992,
+    "views": 1012,
     "title": "387 gend, 269 run: Gill vs England 2025"
    },
    {
+    "vid": "noJX_5r_Kg0",
+    "views": 924,
+    "title": "122 gend, 179 run: Rohit vs Sri Lanka 2026"
+   },
+   {
     "vid": "Ylo6PYyjEEo",
-    "views": 1019,
+    "views": 1026,
     "title": "Kohli ki 235 wali pari: Test 2016, Eng"
    }
   ]
  },
  "long": {
-  "mean_log_views": 3.148,
-  "n": 40,
-  "median_views": 45,
+  "mean_log_views": 3.16,
+  "n": 41,
+  "median_views": 49,
   "players": {},
   "format": {},
   "title_style": {
    "name-first": {
-    "n": 40,
+    "n": 41,
     "lift": 0.0
    }
   },
   "palette": {
    "dusk": {
     "n": 8,
-    "lift": -0.161
+    "lift": -0.191
    },
    "copper": {
-    "n": 8,
-    "lift": 0.48
+    "n": 9,
+    "lift": 0.479
    },
    "saffron": {
     "n": 3,
-    "lift": -0.076
+    "lift": -0.094
    },
    "maroon": {
     "n": 8,
-    "lift": -0.166
+    "lift": -0.201
    },
    "rust": {
     "n": 7,
-    "lift": -0.408
+    "lift": -0.436
    },
    "ember": {
     "n": 6,
-    "lift": 0.316
+    "lift": 0.388
    }
   },
   "font": {
    "BebasNeue-Regular.ttf": {
-    "n": 14,
-    "lift": 0.08
+    "n": 15,
+    "lift": 0.088
    },
    "Staatliches-Regular.ttf": {
     "n": 12,
-    "lift": 0.091
+    "lift": 0.055
    },
    "Anton-Regular.ttf": {
     "n": 14,
-    "lift": -0.161
+    "lift": -0.142
    }
   },
   "top": [
