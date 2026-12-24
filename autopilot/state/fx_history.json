@@ -378,5 +378,10 @@
   "date": "2026-12-24",
   "video": "auto-ashwin-test-6w47-20111106",
   "photo_fx": "duotone_frame"
+ },
+ {
+  "date": "2026-12-24",
+  "video": "auto-ashwin-test-6w41-20170304",
+  "photo_fx": "cutout_parallax"
  }
 ]

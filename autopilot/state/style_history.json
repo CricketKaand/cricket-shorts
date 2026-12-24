@@ -1720,5 +1720,19 @@
    "layout": "card_stack",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "video": "auto-ashwin-test-6w41-20170304",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

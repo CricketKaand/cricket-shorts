@@ -1060,5 +1060,14 @@
    "bars": "segment",
    "align": "c"
   }
+ },
+ {
+  "video": "auto-ashwin-test-6w41-20170304",
+  "look": {
+   "palette": "rust",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "round",
+   "align": "l"
+  }
  }
 ]
