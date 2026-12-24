@@ -1678,5 +1678,19 @@
    "layout": "card_stack",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-24",
+  "video": "preview-151657",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "luckiest_mont",
+   "background": "pitch_stripes",
+   "transition": "zoom_punch",
+   "caption": "pop_bounce",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  }
  }
 ]

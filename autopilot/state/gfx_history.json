@@ -1033,5 +1033,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "preview-151657",
+  "look": {
+   "palette": "maroon",
+   "font": "Anton-Regular.ttf",
+   "bars": "segment",
+   "align": "c"
+  }
  }
 ]

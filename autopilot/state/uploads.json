@@ -3648,5 +3648,34 @@
    "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
    "https://www.icc-cricket.com/news/1983-crickets-greatest-underdog-story-scripted-by-kapils-devils"
   ]
+ },
+ {
+  "video_id": "WpY46OJsz-U",
+  "id": "preview-151657",
+  "slot": "live-preview",
+  "title": "IND vs SL 2nd T20I aaj Cuttack mein! Preview",
+  "uploaded_at": "2026-12-24T11:54+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 21.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "luckiest_mont",
+   "background": "pitch_stripes",
+   "transition": "zoom_punch",
+   "caption": "pop_bounce",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/segment/c",
+  "photos": [],
+  "sources": [
+   "https://www.cricbuzz.com/cricket-team/india/2/schedule",
+   "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2026%E2%80%9327",
+   "https://www.cricbuzz.com/live-cricket-scorecard/151646"
+  ]
  }
 ]
