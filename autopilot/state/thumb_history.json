@@ -41,6 +41,12 @@
    "style": "slab",
    "scheme": 1,
    "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-ashwin-test-6w41-20170304",
+   "style": "bold",
+   "scheme": 2,
+   "font": "BebasNeue-Regular.ttf"
   }
  ]
 }
