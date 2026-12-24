@@ -31,11 +31,21 @@ EXTRA_HI = {"Virender Sehwag": "वीरेंद्र सहवाग", "Shik
             "Erapalli Prasanna": "इरापल्ली प्रसन्ना", "Bishan Singh Bedi": "बिशन सिंह बेदी", "Pragyan Ojha": "प्रज्ञान ओझा",
             "Umesh Yadav": "उमेश यादव", "Bhuvneshwar Kumar": "भुवनेश्वर कुमार", "Venkatesh Prasad": "वेंकटेश प्रसाद",
             "Ajit Agarkar": "अजीत अगरकर", "Dilip Vengsarkar": "दिलीप वेंगसरकर", "Gundappa Viswanath": "गुंडप्पा विश्वनाथ",
-            "Yuvraj Singh": "युवराज सिंह"}
+            "Yuvraj Singh": "युवराज सिंह", "Deepak Chahar": "दीपक चाहर", "Yuzvendra Chahal": "युज़वेंद्र चहल",
+            "Abhishek Sharma": "अभिषेक शर्मा", "Tilak Varma": "तिलक वर्मा", "Sanju Samson": "संजू सैमसन",
+            "Ruturaj Gaikwad": "ऋतुराज गायकवाड़", "Hardik Pandya": "हार्दिक पांड्या", "Arshdeep Singh": "अर्शदीप सिंह",
+            "Varun Chakravarthy": "वरुण चक्रवर्ती", "Rinku Singh": "रिंकू सिंह", "Ishan Kishan": "ईशान किशन",
+            "Shivam Dube": "शिवम दुबे", "Washington Sundar": "वॉशिंगटन सुंदर", "Ravi Bishnoi": "रवि बिश्नोई",
+            "Harshal Patel": "हर्षल पटेल", "Dinesh Karthik": "दिनेश कार्तिक", "Mukesh Kumar": "मुकेश कुमार",
+            "Avesh Khan": "आवेश ख़ान", "Deepak Hooda": "दीपक हुड्डा", "Venkatesh Iyer": "वेंकटेश अय्यर",
+            "Nitish Kumar Reddy": "नीतीश कुमार रेड्डी", "Harshit Rana": "हर्षित राणा", "Prasidh Krishna": "प्रसिद्ध कृष्णा",
+            "Umran Malik": "उमरान मलिक"}
 SURNAME = {"Kapil Dev": "Kapil", "Harbhajan Singh": "Harbhajan", "Rohit Sharma": "Rohit", "Ishant Sharma": "Ishant",
            "Yuvraj Singh": "Yuvraj", "Kuldeep Yadav": "Kuldeep", "Umesh Yadav": "Umesh", "Suryakumar Yadav": "Surya",
            "Bhuvneshwar Kumar": "Bhuvneshwar", "Zaheer Khan": "Zaheer", "Axar Patel": "Axar", "VVS Laxman": "Laxman", "MS Dhoni": "Dhoni", "KL Rahul": "Rahul", "Bishan Singh Bedi": "Bedi",
-           "Ravichandran Ashwin": "Ashwin", "Bhagwath Chandrasekhar": "Chandrasekhar", "Erapalli Prasanna": "Prasanna"}
+           "Ravichandran Ashwin": "Ashwin", "Bhagwath Chandrasekhar": "Chandrasekhar", "Erapalli Prasanna": "Prasanna",
+           "Abhishek Sharma": "Abhishek", "Arshdeep Singh": "Arshdeep", "Rinku Singh": "Rinku", "Avesh Khan": "Avesh",
+           "Mukesh Kumar": "Mukesh", "Harshal Patel": "Harshal", "Nitish Kumar Reddy": "Nitish", "Tilak Varma": "Tilak"}
 DEM = {"Australia": "Australian", "England": "English", "South Africa": "South African", "New Zealand": "New Zealand",
        "Pakistan": "Pakistani", "Sri Lanka": "Sri Lankan", "West Indies": "West Indian", "Bangladesh": "Bangladeshi",
        "Zimbabwe": "Zimbabwean", "Afghanistan": "Afghan", "Ireland": "Irish", "Kenya": "Kenyan", "Netherlands": "Dutch"}
@@ -312,11 +322,16 @@ def build(c, src2, ex):
         if no:
             scenes.append(S(f"{fmt_word.upper()} CENTURY", f"#{no}", "", f"{sur} ka career",
                             f"{fmt_hi} करियर में ये उनका शतक नंबर {no} था."))
+        elif c.get("sr") and c["sr"] >= 150:        # TigZig innings: the strike rate is the story
+            sr = f"{c['sr']:.0f}"
+            scenes.append(S("STRIKE RATE", sr, "", f"{balls} gend, {R} run",
+                            f"स्ट्राइक रेट {sr}. यानी हर सौ गेंद पर {sr} रन की रफ़्तार."))
         summary = f"{d.day} {d.strftime('%b')} {y}, {c['venue'] or city}. {p} ne {opp} ke khilaaf {fmt_word} mein {balls} gend par {R} banaye."
         thumb = (sur.upper(), R, f"vs {opp_s.upper()} {y}")
         badge = f"{R} RUN"
         cta = CTA(f"{sur.upper()} KI BEST PARI?", ["YE WALI", "AUR KOI"], f"{name_hi} की सबसे बेस्ट पारी कौन सी? कमेंट करो.")
-        tags = [p, f"{p} {c['runs']}", f"{p} century", f"India vs {opp} {y}", f"{fmt_word} century", name_hi]
+        kind_tag = "century" if c["runs"] >= 100 else "fifty"
+        tags = [p, f"{p} {c['runs']}", f"{p} {kind_tag}", f"India vs {opp} {y}", f"{fmt_word} {kind_tag}", name_hi]
         verify = {"both": [str(c["runs"]), sur], "tour": [str(balls)]}
     else:
         fig = f"{c['wkts']}/{c['conc']}"
@@ -337,7 +352,8 @@ def build(c, src2, ex):
         thumb = (sur.upper(), fig, f"vs {opp_s.upper()} {y}")
         badge = f"{c['wkts']} WICKET"
         cta = CTA("BEST SPELL?", [sur.upper(), "AUR KOI"], f"{name_hi} का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.")
-        tags = [p, f"{p} {fig}", f"{p} five wickets", f"India vs {opp} {y}", f"{fmt_word} five-for", name_hi]
+        wt = "five wickets" if c["wkts"] >= 5 else f"{c['wkts']} wickets"
+        tags = [p, f"{p} {fig}", f"{p} {wt}", f"India vs {opp} {y}", f"{fmt_word} {wt}", name_hi]
         verify = {"both": [fig, sur]}
     if res_scene:
         scenes.append(res_scene)
@@ -395,6 +411,15 @@ def main(argv=None):
                 continue
             pool.append((s, c))
         time.sleep(0.3)
+    try:                                        # TigZig ball-by-ball (owner 24 Dec 2026): T20I blitzes + 4-fors
+        from . import tigzig
+        for c in tigzig.candidates():
+            s = tigzig.interest(c)
+            if s is None or cid(c) in have_ids or cid(c) in tried or (c["date"].isoformat(), c["player"]) in have_match:
+                continue
+            pool.append((s, c))
+    except Exception as e:
+        log("tigzig skipped:", type(e).__name__)
     # best first, but spread across players: at most 2 per player per run
     pool.sort(key=lambda x: -x[0])
     log(f"factfinder: {len(pool)} fresh candidates")
@@ -407,6 +432,8 @@ def main(argv=None):
             continue
         n_try += 1
         v = verify(c)
+        if v and c.get("tig") and c["kind"] == "bat" and v[1].get("balls") != c["balls"]:
+            v = None                            # TigZig and Wikipedia disagree on balls -> not used
         if not v:
             tried[cid(c)] = "nomatch"
             log("  x", cid(c))
