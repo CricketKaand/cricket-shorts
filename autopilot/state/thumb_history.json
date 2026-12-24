@@ -47,6 +47,12 @@
    "style": "bold",
    "scheme": 2,
    "font": "BebasNeue-Regular.ttf"
+  },
+  {
+   "key": "auto-ashwin-test-6w41-20170304",
+   "style": "stat",
+   "scheme": 3,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }
