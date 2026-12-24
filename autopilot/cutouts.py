@@ -28,20 +28,35 @@ HIST = os.path.join(C.STATE_DIR, "cutout_history.json")      # file -> last IST 
 MAX_VARIANTS = 5                                               # owner 20 Dec 2026: "ek hi photo bar bar mat use karna"
 
 
-def variants(e):
-    """All cut-outs of one index entry: the first one (old schema) + e['more']."""
+def title_ok(title, player):
+    """Owner 24 Dec 2026 (wrong-player photos): the Commons file title must contain the FULL name
+    (or a listed alias), never just the surname ("Sharma" was matching other Sharmas)."""
+    from .bcci_photos import names_for
+    t = re.sub(r"[_\-.,()]+", " ", (title or "").lower())
+    t2 = (title or "").lower().replace("_", "").replace(" ", "")
+    for n in names_for(player):
+        n = n.lower()
+        if re.search(r"(?<![a-z])" + re.escape(n) + r"(?![a-z])", t) or \
+           re.search(r"(?<![a-z])" + re.escape(n.replace(" ", "")) + r"(?![a-z])", t2):
+            return True
+    return False
+
+
+def variants(e, player=None):
+    """All cut-outs of one index entry: the first one (old schema) + e['more']; strict title check."""
     out = []
     if e.get("status") == "ok" and e.get("file"):
         out.append({k: e.get(k) for k in ("file", "author", "license", "page", "title")})
     out += [v for v in e.get("more", []) if v.get("file")]
-    return [v for v in out if os.path.exists(os.path.join(DIR, v["file"]))]
+    out = [v for v in out if os.path.exists(os.path.join(DIR, v["file"]))]
+    return [v for v in out if not player or title_ok(v.get("title"), player)]
 
 
 def get(player, mark=False):
     """{path, credit} for a player's least recently used cut-out, else None. mark=True records the use."""
     if not enabled() or not player:
         return None
-    vs = variants(jload(INDEX, {}).get(player) or {})
+    vs = variants(jload(INDEX, {}).get(player) or {}, player)
     if not vs:
         return None
     hist = jload(HIST, {})
@@ -53,12 +68,20 @@ def get(player, mark=False):
 
 
 def for_spec(spec):
-    """Cut-out for a Short's main player (facts with exactly one India player listed first)."""
+    """Photo for a Short's main player: an official BCCI match photo whose caption names him (owner 24 Dec
+    2026), else his free-licence Commons cut-out, else None (stat graphics). One pick per video."""
     pl = spec.get("players") or []
     if not pl:
         return None
     if "_cutout" not in spec:                 # one pick per video (render + thumb + credit agree), rotation recorded
-        spec["_cutout"] = get(pl[0], mark=os.environ.get("AP_DRY_RUN") != "1")
+        mark = os.environ.get("AP_DRY_RUN") != "1"
+        c = None
+        try:
+            from . import bcci_photos
+            c = bcci_photos.pick(pl[0], slug=spec.get("bcci_gallery"), mark=mark)
+        except Exception as e:
+            log("bcci pick failed", type(e).__name__)
+        spec["_cutout"] = c or get(pl[0], mark=mark)
     return spec["_cutout"]
 
 
@@ -97,7 +120,7 @@ def _candidates(p, limit=MAX_VARIANTS + 3):
             log("commons search failed:", type(e).__name__); continue
         for hit in d.get("query", {}).get("search", []):
             t = hit["title"]; tl = t.lower()
-            if t in seen or sur not in tl or not (first in tl or "cricket" in tl):
+            if t in seen or not title_ok(t, p):
                 continue
             seen.add(t)
             if _re.search(r"logo|signature|autograph|map|flag|crest|\.svg|statue|poster|stamp|jersey|kit|museum|wax|\bwith\b|consulate|president|award|trophy", tl):

@@ -1,6 +1,6 @@
 """Long 16:9 videos (1920x1080, 4-8 min): 'Top N' countdowns built from data/facts.json.
 
-No photos, same natural voice as the Shorts, stat-graphics look (autopilot/gfx.py).
+Real BCCI match photos of each item's own player (caption-verified), same natural voice as the Shorts, stat-graphics look (autopilot/gfx.py).
 Topics: data/long_topics.json (hand-made lists) + automatic format lists. A topic is not
 repeated within REPEAT_DAYS; facts in it are re-used (long videos are compilations).
 """
@@ -57,19 +57,49 @@ def pick_topic(today=None, exclude=()):
 def _item_scenes(f):
     """A fact's scenes without its own CTA, hook turned into a stat-style opener."""
     sc = [dict(s) for s in f["scenes"] if s.get("type") != "cta"]
+    pl = (f.get("players") or [None])[0]
     for s in sc:
         s.pop("caption", None); s.pop("cap", None)
+        if pl and s.get("type") in ("hook", "stat") and not s.get("player"):
+            s["player"] = pl                 # owner 24 Dec 2026: this item's OWN player's match photo behind it
     return sc
+
+
+TOP_REPEAT_DAYS = 90      # owner 24 Dec 2026: same #1 (183 Lord's) on several long videos -> never again within 90 days
+ITEM_REPEAT_DAYS = 30
+
+
+def _fact_history(today):
+    """fact id -> (days since it was #1 in a long video, days since it was in one at all)."""
+    top, item = {}, {}
+    for u in jload(USED, {}).values():
+        if not u.get("video_id") or not u.get("date"):
+            continue
+        age = (today - dt.date.fromisoformat(u["date"])).days
+        for fid in u.get("facts", []):
+            item[fid] = min(item.get(fid, 9999), age)
+        if u.get("top"):
+            top[u["top"]] = min(top.get(u["top"], 9999), age)
+    return top, item
 
 
 def build_spec(topic, n=None, today=None):
     fx = _facts()
+    today = today or C.now_ist().date()
     ids = [i for i in topic["facts"] if i in fx]
+    seed = zlib.crc32(f"{topic['id']}{today}".encode())
     if topic.get("shuffle"):
-        seed = zlib.crc32(f"{topic['id']}{today or C.now_ist().date()}".encode())
         ids = sorted(ids, key=lambda i: zlib.crc32(f"{seed}{i}".encode()))
+    top_age, item_age = _fact_history(today)
+    # fresh facts first (not in a long video for ITEM_REPEAT_DAYS), keep topic order inside each group
+    ids = sorted(ids, key=lambda i: item_age.get(i, 9999) < ITEM_REPEAT_DAYS)
     n = n or min(MAX_ITEMS, len(ids))
     ids = ids[:n]
+    # #1 slot = ids[0]: never a fact that was #1 within TOP_REPEAT_DAYS; choose the biggest fresh one
+    ok = [i for i in ids if top_age.get(i, 9999) >= TOP_REPEAT_DAYS]
+    if ok:
+        first = ok[0]
+        ids = [first] + [i for i in ids if i != first]
     order = list(reversed(ids))                      # countdown: #n ... #1
     head = topic["head"].format(n=n)
     title = topic["title"].format(n=n)
@@ -80,7 +110,8 @@ def build_spec(topic, n=None, today=None):
         f = fx[fid]; rank = n - k
         chapters.append((len(scenes), f"#{rank} {f['topic']}"))
         scenes.append({"type": "rank", "n": rank, "kicker": "NUMBER", "title": f["thumb"]["top"],
-                       "sub": f"{f['thumb']['big']} • {f['date'][:4]}", "say": f"नंबर {rank}.", "gap": 0.5})
+                       "sub": f"{f['thumb']['big']} • {f['date'][:4]}", "say": f"नंबर {rank}.", "gap": 0.5,
+                       "player": (f.get("players") or [None])[0]})
         scenes += _item_scenes(f)
         sources += f["sources"][:2]; tags += f.get("tags", [])[:3]
     scenes.append({"type": "cta", "question": "AAPKA NUMBER 1?", "options": ["COMMENT KARO", "SUBSCRIBE"],
@@ -91,7 +122,8 @@ def build_spec(topic, n=None, today=None):
             "title": title, "head": head, "scenes": scenes, "chapters": chapters,
             "sources": list(dict.fromkeys(sources)), "tags": list(dict.fromkeys(tags)),
             "badge": f"TOP {n}", "facts": order,
-            "thumb": {"top": head, "big": top["thumb"]["big"], "bottom": f"#1 {top['thumb']['top']}"}}
+            "thumb": {"top": head, "big": top["thumb"]["big"], "bottom": f"#1 {top['thumb']['top']}"},
+            "thumb_player": (top.get("players") or [None])[0]}
 
 
 def _ts(s):
@@ -147,8 +179,23 @@ def build(spec, outdir=None):
     wav = audio.mix(r.events(), style["music"])
     mp4 = gfx.render_video(r, wav, os.path.join(outdir, f"{spec['id']}.mp4"))
     pal = next(p for p in gfx.PALETTES if p["name"] == look["palette"])
-    png = thumb.make(spec["thumb"], pal, os.path.join(outdir, f"{spec['id']}_thumb.png"))
+    tcut = None
+    if spec.get("thumb_player"):                  # owner 24 Dec 2026: thumbnail with the #1 player's photo
+        try:
+            from . import cutouts
+            tcut = cutouts.for_spec({"players": [spec["thumb_player"]]})
+        except Exception as e:
+            log("long thumb photo skipped", type(e).__name__)
+    png = thumb.make(spec["thumb"], pal, os.path.join(outdir, f"{spec['id']}_thumb.png"), cutout=tcut, key=spec["id"])
+    spec["_thumb_style"] = thumb.LAST.get("style")
     meta = metadata(spec, timing)
+    credits = []
+    if r.used_photos or (tcut and tcut.get("kind") == "photo"):
+        credits.append("Photo: BCCI (bcci.tv)")
+    if tcut and tcut.get("kind") != "photo" and tcut.get("credit"):
+        credits.append(tcut["credit"])
+    if credits:
+        meta["description"] = meta["description"].replace("\nGraphics aur voice-over", "\n" + "\n".join(credits) + "\n\nGraphics aur voice-over", 1)
     with open(os.path.join(outdir, "meta.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, ensure_ascii=False, indent=1)
     import subprocess
@@ -157,5 +204,10 @@ def build(spec, outdir=None):
             "style": {"music": style["music"], **look}, "photo_fx": "gfx-long", "photos": [], "outdir": outdir}
 
 
-def mark_used(topic_id, video_id):
-    u = jload(USED, {}); u[topic_id] = {"date": C.now_ist().date().isoformat(), "video_id": video_id}; jsave(USED, u)
+def mark_used(topic_id, video_id, spec=None):
+    u = jload(USED, {})
+    e = {"date": C.now_ist().date().isoformat(), "video_id": video_id}
+    if spec and video_id:
+        e["facts"] = list(spec.get("facts", [])); e["top"] = (spec.get("facts") or [None])[-1]
+        e["thumb_style"] = spec.get("_thumb_style")
+    u[topic_id] = e; jsave(USED, u)

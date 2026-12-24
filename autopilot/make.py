@@ -119,7 +119,7 @@ def build(spec, outdir=None, procs=None):
             cut = cutouts.for_spec(spec)
         except Exception:
             cut = None
-    png = thumb.make(spec["thumb"], theme, os.path.join(outdir, f"{spec['id']}_thumb.png"), cutout=cut)
+    png = thumb.make(spec["thumb"], theme, os.path.join(outdir, f"{spec['id']}_thumb.png"), cutout=cut, key=spec["id"])
     meta = metadata(spec, photo_list)
     if cut:                                    # CC BY / BY-SA credit for the cut-out (video + thumbnail)
         meta["description"] = meta["description"].replace("\n\nGraphics aur voice-over", "\n\n" + cut["credit"] + "\n\nGraphics aur voice-over", 1)

@@ -73,6 +73,14 @@ def _num(v):
     return float(m.group(1)) if m else None
 
 
+def jload_safe(p):
+    try:
+        import json
+        return json.load(open(p))
+    except Exception:
+        return {}
+
+
 class GfxRenderer:
     def __init__(self, spec, timing, look, W=1080, H=1920, fps=30, music=None):
         self.spec, self.look, self.W, self.H, self.fps = spec, look, W, H, fps
@@ -93,6 +101,7 @@ class GfxRenderer:
             self.foot_y, self.bar_y = 1500, 1545
         self.CX = (self.X0 + self.X1) // 2
         self.bg = self._background()
+        self.used_photos, self._scene_cut = [], {}
         self.cut = self._load_cutout()
 
     # ------------------------------------------------------------ player cut-out (owner 19 Dec 2026)
@@ -106,6 +115,10 @@ class GfxRenderer:
             c = cutouts.for_spec(self.spec)
             if not c:
                 return None
+            if c.get("kind") == "photo":           # real BCCI match photo -> full-screen darkened panel
+                self.used_photos.append(c.get("url"))
+                log("photo on:", self.spec.get("players", ["?"])[0], "|", c.get("caption", "")[:70])
+                return self._photo_panel(c)
             im = Image.open(c["path"]).convert("RGBA")
             hgt = int((self.Y1 - self.Y0) * 0.70)
             im = im.resize((max(1, int(im.width * hgt / im.height)), hgt), Image.LANCZOS)
@@ -129,18 +142,94 @@ class GfxRenderer:
             log("cutout skipped:", type(e).__name__, str(e)[:80])
             return None
 
+    def _photo_panel(self, c):
+        """Owner 24 Dec 2026: the real match photo, full screen (8% oversize for a slow push-in), graded
+        darker toward the palette so the stat text stays readable."""
+        from . import bcci_photos
+        W, H = int(self.W * 1.08), int(self.H * 1.08)
+        im = bcci_photos.cover(Image.open(c["path"]).convert("RGB"), W, H)
+        a = np.asarray(im).astype(np.float32)
+        tint = np.array(self.c["bg1"], np.float32)
+        yy = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]
+        dark = 0.50 + 0.30 * np.abs(yy - 0.45) * 2                       # darker at top/bottom (text zones)
+        a = a * (1 - dark) + tint * dark
+        return Image.fromarray(np.clip(a, 0, 255).astype(np.uint8)).convert("RGBA")
+
+    def _about_other(self, sc, main):
+        """True when the scene's words name another player (e.g. 'KLAASEN OUT', 'SURYA KA CATCH')."""
+        txt = " ".join(str(sc.get(k, "")) for k in ("kicker", "head", "big", "sub", "title")).upper()
+        txt += " " + " ".join(map(str, sc.get("body", []))).upper()
+        mine = {w.upper() for w in main.split()} | {w.upper() for w in (self.spec.get("keywords") or [])[1:2]}
+        if not hasattr(GfxRenderer, "_NAMES"):
+            ns = set()
+            try:
+                from . import factfinder as FF, cutouts
+                for n in FF.BATTERS + FF.BOWLERS + list(jload_safe(cutouts.INDEX).keys()):
+                    ns.update(w.upper() for w in n.split() if len(w) > 3)
+                ns.update(v.upper() for v in FF.SURNAME.values())
+            except Exception:
+                pass
+            ns.update({"KLAASEN", "MILLER", "SURYA", "BABAR", "RIZWAN", "SMITH", "WARNER", "ROOT", "STOKES", "WILLIAMSON"})
+            GfxRenderer._NAMES = ns - {"SINGH", "KUMAR", "SHARMA", "YADAV", "KHAN", "PATEL", "INDIA"}
+        words = set(re.findall(r"[A-Z]{4,}", txt))
+        return bool((words & GfxRenderer._NAMES) - mine)
+
+    def cut_for(self, k):
+        """Shorts: the main player's photo, but never on a scene about someone else (scene['player']).
+        Long: each item scene gets its OWN player's BCCI photo (scene['player'], from longform)."""
+        sc = self.scenes[k]
+        if not self.long:
+            main = (self.spec.get("players") or [None])[0]
+            if sc.get("player") and main and sc["player"] != main:
+                return None
+            if self.cut is not None and main and self._about_other(sc, main):
+                return None
+            return self.cut
+        pl = sc.get("player")
+        if not pl:
+            return None
+        if pl not in self._scene_cut:
+            panel = None
+            try:
+                from . import bcci_photos
+                c = bcci_photos.pick(pl, mark=os.environ.get("AP_DRY_RUN") != "1", avoid=set(self.used_photos))
+                if c:
+                    panel = self._photo_panel(c); self.used_photos.append(c["url"])
+            except Exception as e:
+                log("scene photo skipped", pl, type(e).__name__)
+            self._scene_cut[pl] = panel
+        return self._scene_cut[pl]
+
     def draw_cutout(self, img, k, lt):
         sc = self.scenes[k]
-        if self.cut is None or sc.get("type") not in ("hook", "stat") or k == len(self.scenes) - 1:
+        cut = self.cut_for(k)
+        if cut is None or k == len(self.scenes) - 1:
+            return
+        full = cut.size[0] > self.W
+        types = ("hook", "stat", "rank") if self.long else ("hook", "stat")
+        if sc.get("type") not in types:
+            return
+        if full:                                   # slow push-in + fade: livelier than a still
+            e = ease((lt - 0.0) / 0.45)
+            if e <= 0:
+                return
+            z = 1.0 + 0.06 * min(1.0, lt / 5.0)
+            W, H = cut.size
+            cw, ch = int(W / z / 1.08 * 1.0), int(H / z / 1.08)
+            x0, y0 = (W - cw) // 2, (H - ch) // 2
+            fr = cut.crop((x0, y0, x0 + cw, y0 + ch)).resize((self.W, self.H), Image.BILINEAR)
+            if e < 1:
+                fr.putalpha(int(255 * e))
+            img.alpha_composite(fr)
             return
         e = ease((lt - 0.05) / 0.55)
         if e <= 0:
             return
-        w, h = self.cut.size
+        w, h = cut.size
         drift = int(18 * min(1.0, lt / 4.0))                              # slow parallax after the slide-in
         x = self.W - int(w * 0.80) + int(220 * (1 - e)) - drift
         y = self.foot_y - 70 - h
-        lay = self.cut if e >= 1 else self.cut.copy()
+        lay = cut if e >= 1 else cut.copy()
         if e < 1:
             lay.putalpha(lay.split()[3].point(lambda v: int(v * e)))
         img.alpha_composite(lay, (x, y))

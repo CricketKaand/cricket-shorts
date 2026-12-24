@@ -6,3 +6,4 @@ v2/
 __pycache__/
 .u2net/
 .private/
+data/bcci/

@@ -265,7 +265,7 @@ def mode_long():
     if pa < C.now_ist() + dt.timedelta(minutes=20):
         pa = None
     vid, entry = P.upload(spec, built, "long-" + slot, publish_at=pa)
-    L.mark_used(topic["id"], vid)
+    L.mark_used(topic["id"], vid, spec)
     return vid
 
 
