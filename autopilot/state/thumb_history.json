@@ -71,6 +71,12 @@
    "style": "cut_center",
    "scheme": 4,
    "font": "Bungee-Regular.ttf"
+  },
+  {
+   "key": "dhoni3icc",
+   "style": "cut_right",
+   "scheme": 5,
+   "font": "Anton-Regular.ttf"
   }
  ]
 }

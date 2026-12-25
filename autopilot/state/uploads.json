@@ -3828,5 +3828,33 @@
    "https://en.wikipedia.org/wiki/2002_NatWest_Series",
    "https://en.wikipedia.org/wiki/Mohammad_Kaif"
   ]
+ },
+ {
+  "video_id": "26yFivAEukU",
+  "id": "dhoni3icc",
+  "slot": "facts13",
+  "title": "Teen ICC trophy, ek captain: Dhoni ka record",
+  "uploaded_at": "2026-12-25T14:03+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 19.6,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "staatliches_pop",
+   "background": "pitch_stripes",
+   "transition": "flash_cut",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:dusk/BebasNeue-Regular.ttf/sharp/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/MS_Dhoni",
+   "https://en.wikipedia.org/wiki/List_of_India_national_cricket_captains"
+  ]
  }
 ]
