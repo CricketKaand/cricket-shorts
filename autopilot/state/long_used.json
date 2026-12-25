@@ -51,20 +51,20 @@
   "backfilled": true
  },
  "away-kaand": {
-  "date": "2026-12-17",
-  "video_id": "kE3nm3jEHYE",
+  "date": "2026-12-25",
+  "video_id": "7R9dbsa_cMY",
   "facts": [
    "gabba2021",
    "wc1983",
    "edgbaston2025",
    "aus2019",
    "t20wc2007",
-   "bumrahhat",
    "kohli183",
-   "ganguly183"
+   "ganguly183",
+   "bumrahhat"
   ],
-  "top": "ganguly183",
-  "backfilled": true
+  "top": "bumrahhat",
+  "thumb_style": "band"
  },
  "rohit-kohli": {
   "date": "2026-12-17",

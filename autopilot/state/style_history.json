@@ -1734,5 +1734,19 @@
    "layout": "centered_big",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "video": "long-away-kaand-2026-12-25",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "staatliches_pop",
+   "background": "radial_streaks",
+   "transition": "zoom_punch",
+   "caption": "pop_bounce",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

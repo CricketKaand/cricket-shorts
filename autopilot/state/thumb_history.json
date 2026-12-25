@@ -53,6 +53,12 @@
    "style": "stat",
    "scheme": 3,
    "font": "Bungee-Regular.ttf"
+  },
+  {
+   "key": "long-away-kaand-2026-12-25",
+   "style": "band",
+   "scheme": 5,
+   "font": "Anton-Regular.ttf"
   }
  ]
 }
