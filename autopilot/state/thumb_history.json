@@ -77,6 +77,12 @@
    "style": "cut_right",
    "scheme": 5,
    "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-ashwin-test-7w103-20130222",
+   "style": "bold",
+   "scheme": 2,
+   "font": "BebasNeue-Regular.ttf"
   }
  ]
 }

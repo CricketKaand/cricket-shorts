@@ -3856,5 +3856,33 @@
    "https://en.wikipedia.org/wiki/MS_Dhoni",
    "https://en.wikipedia.org/wiki/List_of_India_national_cricket_captains"
   ]
+ },
+ {
+  "video_id": "iBCgh7R98mE",
+  "id": "auto-ashwin-test-7w103-20130222",
+  "slot": "facts15",
+  "title": "7 wicket, 103 run: Ashwin vs Australia 2013",
+  "uploaded_at": "2026-12-25T15:49+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 24.5,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "righteous_bebas",
+   "background": "grid_scan",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:maroon/Anton-Regular.ttf/segment/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+   "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2012–13"
+  ]
  }
 ]
