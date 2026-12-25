@@ -3772,5 +3772,61 @@
    "https://www.thehindu.com/sport/cricket/bumrah-bags-hat-trick-for-india-against-west-indies/article61990705.ece",
    "https://www.icc-cricket.com/news/bumrahs-hat-trick-puts-west-indies-on-the-ropes-after-viharis-maiden-ton"
   ]
+ },
+ {
+  "video_id": "y3HCf7cT4sY",
+  "id": "recap-151657-result",
+  "slot": "recap",
+  "title": "India ne SL ko 30 run se haraya! 2nd T20I",
+  "uploaded_at": "2026-12-25T08:58+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 28.1,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "bebas_poppins",
+   "background": "grid_scan",
+   "transition": "slide_wipe",
+   "caption": "underline_sweep",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:saffron/Staatliches-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://www.cricbuzz.com/live-cricket-scorecard/151657",
+   "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QeUdPUHZIWDZiSXh0b29RQVEzYU05cXZWMG5CZ3MtVlpobTdTNmc2VEIyMGRiOGRVbXE2TDRDS1pQVHFnRGdwVDRWUEczWTJYMDR4NGRHVXVQcTV5RWh4ZjlRUWNaWXpFZVVj?oc=5"
+  ]
+ },
+ {
+  "video_id": "38J8zh_i3Tg",
+  "id": "natwest2002",
+  "slot": "morning",
+  "title": "326 ka chase, Lord's 2002: Kaif ki pari, Dada ki shirt",
+  "uploaded_at": "2026-12-25T09:00+05:30",
+  "publish_at": "2026-12-27T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 21.2,
+  "voice": "hi-IN-MadhurNeural",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "staatliches_pop",
+   "background": "grid_scan",
+   "transition": "slide_wipe",
+   "caption": "pop_bounce",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  },
+  "photo_fx": "gfx:copper/BebasNeue-Regular.ttf/sharp/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/2002_NatWest_Series",
+   "https://en.wikipedia.org/wiki/Mohammad_Kaif"
+  ]
  }
 ]

@@ -1078,5 +1078,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "recap-151657-result",
+  "look": {
+   "palette": "saffron",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]

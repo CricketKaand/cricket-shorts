@@ -59,6 +59,18 @@
    "style": "band",
    "scheme": 5,
    "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "recap-151657-result",
+   "style": "poster",
+   "scheme": 2,
+   "font": "LuckiestGuy-Regular.ttf"
+  },
+  {
+   "key": "natwest2002",
+   "style": "cut_center",
+   "scheme": 4,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }

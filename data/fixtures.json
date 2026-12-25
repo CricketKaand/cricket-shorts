@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-24T14:06+05:30",
+ "updated": "2026-12-25T08:46+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
-  {
-   "id": 161256,
-   "desc": "2nd ODI",
-   "format": "ODI",
-   "series": "India tour of New Zealand 2026",
-   "start": 1794016800000,
-   "end": 1794045600000,
-   "team1": "New Zealand",
-   "team2": "India",
-   "venue": "Hnry Stadium",
-   "city": "Wellington",
-   "state": "Complete",
-   "status": "India won by 4 runs (DLS method)"
-  },
   {
    "id": 161260,
    "desc": "3rd ODI",
@@ -153,8 +139,8 @@
    "team2": "Sri Lanka",
    "venue": "Barabati Stadium",
    "city": "Cuttack",
-   "state": "Preview",
-   "status": "Match starts at Dec 24, 13:30 GMT"
+   "state": "Complete",
+   "status": "India won by 30 runs"
   },
   {
    "id": 151668,

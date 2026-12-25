@@ -1748,5 +1748,19 @@
    "layout": "split_left",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-25",
+  "video": "recap-151657-result",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "bebas_poppins",
+   "background": "grid_scan",
+   "transition": "slide_wipe",
+   "caption": "underline_sweep",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]
