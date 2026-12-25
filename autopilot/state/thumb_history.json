@@ -95,6 +95,12 @@
    "style": "stat",
    "scheme": 3,
    "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-ashwin-test-6w41-20170304",
+   "style": "slab",
+   "scheme": 2,
+   "font": "BebasNeue-Regular.ttf"
   }
  ]
 }
