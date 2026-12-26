@@ -3940,5 +3940,33 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rohit_Sharma",
    "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2018"
   ]
+ },
+ {
+  "video_id": "j-kpERf5IlM",
+  "id": "auto-ashwin-test-6w41-20170304",
+  "slot": "facts17",
+  "title": "6 wicket, 41 run: Ashwin vs Australia 2017",
+  "uploaded_at": "2026-12-26T19:59+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 25.1,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:rust/Staatliches-Regular.ttf/round/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+   "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2016–17"
+  ]
  }
 ]
