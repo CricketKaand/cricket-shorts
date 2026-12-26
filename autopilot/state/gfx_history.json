@@ -1156,5 +1156,16 @@
    "bg": "waves",
    "trans": "glitch"
   }
+ },
+ {
+  "video": "auto-harbhajan-test-7w48-20021009",
+  "look": {
+   "palette": "gen-029",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "segment",
+   "align": "c",
+   "bg": "dots",
+   "trans": "shutter"
+  }
  }
 ]

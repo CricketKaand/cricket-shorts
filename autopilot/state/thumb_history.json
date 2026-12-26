@@ -161,6 +161,18 @@
    "style": "cut_center",
    "scheme": 3,
    "font": "Staatliches-Regular.ttf"
+  },
+  {
+   "key": "gavaskar774",
+   "style": "cut_right",
+   "scheme": 4,
+   "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-harbhajan-test-7w48-20021009",
+   "style": "cut_center",
+   "scheme": 1,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }

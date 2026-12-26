@@ -4089,5 +4089,33 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Harbhajan_Singh",
    "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2000–01"
   ]
+ },
+ {
+  "video_id": "Gaa8nH4N2dE",
+  "id": "auto-harbhajan-test-7w48-20021009",
+  "slot": "facts13",
+  "title": "Harbhajan ka 7/48 wala spell, WI 2002",
+  "uploaded_at": "2026-12-27T01:54+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 23.9,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "anton_mont",
+   "background": "halftone_dots",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:gen-029/BebasNeue-Regular.ttf/segment/c/dots/shutter",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Harbhajan_Singh",
+   "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2002–03"
+  ]
  }
 ]

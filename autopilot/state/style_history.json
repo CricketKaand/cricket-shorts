@@ -1860,5 +1860,19 @@
    "layout": "centered_big",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "video": "auto-harbhajan-test-7w48-20021009",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "anton_mont",
+   "background": "halftone_dots",
+   "transition": "whip_pan",
+   "caption": "neon_glow",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
