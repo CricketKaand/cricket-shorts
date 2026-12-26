@@ -1145,5 +1145,16 @@
    "bg": "rays",
    "trans": "push_up"
   }
+ },
+ {
+  "video": "auto-singh-test-8w84-20010318",
+  "look": {
+   "palette": "gen-073",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "round",
+   "align": "l",
+   "bg": "waves",
+   "trans": "glitch"
+  }
  }
 ]

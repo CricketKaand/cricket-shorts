@@ -1846,5 +1846,19 @@
    "layout": "card_stack",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "video": "auto-singh-test-8w84-20010318",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "staatliches_pop",
+   "background": "diagonal_bands",
+   "transition": "rgb_glitch",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "centered_big",
+   "music": "am_f_c_g_100"
+  }
  }
 ]
