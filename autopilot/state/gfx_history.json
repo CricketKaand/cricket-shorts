@@ -1096,5 +1096,23 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-rohit-odi-162-20181029",
+  "look": {
+   "palette": "maroon",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
+ },
+ {
+  "video": "auto-rohit-odi-152-20181021",
+  "look": {
+   "palette": "dusk",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "sharp",
+   "align": "l"
+  }
  }
 ]

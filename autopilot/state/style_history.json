@@ -1776,5 +1776,33 @@
    "layout": "centered_big",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "video": "auto-rohit-odi-162-20181029",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bebas_poppins",
+   "background": "pitch_stripes",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
+ },
+ {
+  "date": "2026-12-26",
+  "video": "auto-rohit-odi-152-20181021",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "luckiest_mont",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

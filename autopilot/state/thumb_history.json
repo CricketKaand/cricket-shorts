@@ -101,6 +101,18 @@
    "style": "slab",
    "scheme": 2,
    "font": "BebasNeue-Regular.ttf"
+  },
+  {
+   "key": "auto-rohit-odi-162-20181029",
+   "style": "side",
+   "scheme": 4,
+   "font": "Staatliches-Regular.ttf"
+  },
+  {
+   "key": "auto-rohit-odi-152-20181021",
+   "style": "band",
+   "scheme": 1,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }

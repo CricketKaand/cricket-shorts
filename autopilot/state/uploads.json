@@ -3884,5 +3884,61 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
    "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2012–13"
   ]
+ },
+ {
+  "video_id": "phY_8W3Ol0U",
+  "id": "auto-rohit-odi-162-20181029",
+  "slot": "morning",
+  "title": "137 gend, 162 run: Rohit vs West Indies 2018",
+  "uploaded_at": "2026-12-26T14:36+05:30",
+  "publish_at": "2026-12-28T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 24.0,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bebas_poppins",
+   "background": "pitch_stripes",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:maroon/BebasNeue-Regular.ttf/round/c",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rohit_Sharma",
+   "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2018"
+  ]
+ },
+ {
+  "video_id": "n6iwbWBMPCs",
+  "id": "auto-rohit-odi-152-20181021",
+  "slot": "morning",
+  "title": "117 gend, 152* run: Rohit vs West Indies 2018",
+  "uploaded_at": "2026-12-26T14:40+05:30",
+  "publish_at": "2026-12-29T04:30:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 24.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "luckiest_mont",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:dusk/Staatliches-Regular.ttf/sharp/l",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rohit_Sharma",
+   "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2018"
+  ]
  }
 ]

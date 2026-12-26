@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:46+05:30",
+ "updated": "2026-12-26T14:31+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -132,9 +132,9 @@
    "id": 151657,
    "desc": "2nd T20I",
    "format": "T20",
-   "series": "India v Sri Lanka",
+   "series": "Sri Lanka tour of India, 2026",
    "start": 1798119000000,
-   "end": 1798131600000,
+   "end": 1798132485764,
    "team1": "India",
    "team2": "Sri Lanka",
    "venue": "Barabati Stadium",
