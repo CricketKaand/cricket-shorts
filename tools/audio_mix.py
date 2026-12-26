@@ -50,19 +50,25 @@ except Exception:
 beat = 60 / bpm; NM = N; N = N + 4 * SR; mus = np.zeros(N)
 mf = lambda m: 440 * 2 ** ((m - 69) / 12)
 bar = 4 * beat; nb = int(TOTAL / bar) + 2
+def add(buf, at, x, gain=1.0):
+    # Clip a segment to the buffer. The last bar can start past the end for slow
+    # music tempos, so a plain slice assignment would broadcast-fail.
+    if at < 0 or at >= len(buf): return
+    e = min(len(buf), at + len(x))
+    if e > at: buf[at:e] += gain * x[:e - at]
 for b in range(nb):
     ch = chords[b % 4]; a = int(b * bar * SR); L = int(bar * SR); t = np.arange(L) / SR
     pad = sum(np.sin(2 * np.pi * mf(m) * t) + 0.3 * np.sin(2 * np.pi * mf(m) * 2.003 * t) for m in ch)
     pad *= np.minimum(1, t / 0.3) * np.minimum(1, (bar - t) / 0.3)
     bass = np.sin(2 * np.pi * mf(ch[0] - 24) * t) * (0.6 + 0.4 * np.sign(np.sin(2 * np.pi * t / beat)))
     seg = 0.12 * pad + 0.35 * bass
-    e = min(N, a + L); mus[a:e] += seg[:e - a]
+    add(mus, a, seg)
     for q in range(4):
         ka = a + int(q * beat * SR); kt = tax(0.3); kick = np.sin(2 * np.pi * np.cumsum(np.geomspace(120, 45, len(kt))) / SR) * np.exp(-kt * 12)
-        e = min(N, ka + len(kick)); mus[ka:e] += 0.9 * kick[:e - ka]
+        add(mus, ka, kick, 0.9)
         for h in (0.5,):
             ha = ka + int(h * beat * SR); hn = rng.standard_normal(int(0.05 * SR)); hn = (hn - lp(hn, 7000)) * np.exp(-tax(0.05) * 80)
-            e = min(N, ha + len(hn)); mus[ha:e] += 0.25 * hn[:e - ha]
+            add(mus, ha, hn, 0.25)
 N = NM; mus = lp(mus[:N], 9000); mus = norm(mus, -6)
 fo = int(1.5 * SR); mus[int(TOTAL * SR) - fo:int(TOTAL * SR)] *= np.linspace(1, 0.2, fo)
 def wav(p, x):
