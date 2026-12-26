@@ -25,7 +25,28 @@ PALETTES = [   # dark warm backgrounds, accent, accent2
     dict(name="saffron", bg0=(62, 30, 4), bg1=(14, 6, 2), acc=(255, 196, 0), acc2=(80, 200, 120), text=(255, 250, 238), muted=(235, 200, 140)),
     dict(name="rust", bg0=(48, 18, 14), bg1=(6, 4, 6), acc=(255, 112, 48), acc2=(255, 214, 92), text=(255, 246, 236), muted=(226, 176, 150)),
 ]
-HEAD_FONTS = ["Anton-Regular.ttf", "BebasNeue-Regular.ttf", "Staatliches-Regular.ttf"]
+HEAD_FONTS = ["Anton-Regular.ttf", "BebasNeue-Regular.ttf", "Staatliches-Regular.ttf", "Bungee-Regular.ttf",
+              "Righteous-Regular.ttf", "LuckiestGuy-Regular.ttf"]
+BG_KINDS = ["stripes", "grid3d", "rays", "dots", "bokeh", "waves"]      # owner 26 Dec 2026: more visuals, 2D/3D
+TRANSITIONS = ["flash", "wipe", "slide", "zoom", "circle", "glitch", "push_up", "shutter"]
+
+
+def gen_palette(hue):
+    """A fresh palette from one hue (0-359): dark background in that hue, accent = complementary-ish.
+    Owner 26 Dec 2026: colours must never repeat, so every video gets its own hue (see pick_look)."""
+    import colorsys
+    h = (hue % 360) / 360.0
+    def rgb(hh, ss, vv):
+        return tuple(int(x * 255) for x in colorsys.hsv_to_rgb(hh % 1.0, ss, vv))
+    acc_h = h + (0.5 if (hue // 7) % 2 else 0.42)
+    return dict(name=f"gen-{hue % 360:03d}", bg0=rgb(h, 0.75, 0.26), bg1=rgb(h, 0.6, 0.04), acc=rgb(acc_h, 0.85, 1.0),
+                acc2=rgb(acc_h + 0.12, 0.7, 1.0), text=(255, 248, 240), muted=rgb(h, 0.25, 0.9))
+
+
+def get_palette(name):
+    if str(name).startswith("gen-"):
+        return gen_palette(int(name[4:]))
+    return next(p for p in PALETTES if p["name"] == name)
 BAR_STYLES = ["round", "sharp", "segment"]
 NUM = re.compile(r"(\d[\d,]*)")
 HIST = os.path.join(C.STATE_DIR, "gfx_history.json")
@@ -61,8 +82,16 @@ def pick_look(vid, record=True):
         except Exception:
             pass
         return ok[rnd % len(ok)]
-    look = {"palette": choose([p["name"] for p in PALETTES], "palette"), "font": choose(HEAD_FONTS, "font"),
-            "bars": choose(BAR_STYLES, "bars"), "align": choose(["c", "l"], "align") if "long" not in vid else "l"}
+    # palette: a new hue every video, at least 40 degrees away from the last 6 videos (never the same colours)
+    used = [int(e["look"]["palette"][4:]) for e in h[-6:] if str(e["look"].get("palette", "")).startswith("gen-")]
+    hue = (len(h) * 137 + rnd) % 360
+    for _ in range(36):
+        if all(min(abs(hue - u), 360 - abs(hue - u)) >= 40 for u in used):
+            break
+        hue = (hue + 47) % 360
+    look = {"palette": f"gen-{hue:03d}", "font": choose(HEAD_FONTS, "font"),
+            "bars": choose(BAR_STYLES, "bars"), "align": choose(["c", "l"], "align") if "long" not in vid else "l",
+            "bg": choose(BG_KINDS, "bg"), "trans": choose(TRANSITIONS, "trans")}
     if record:
         h.append({"video": vid, "look": look}); jsave(HIST, h[-300:])
     return look
@@ -84,7 +113,7 @@ def jload_safe(p):
 class GfxRenderer:
     def __init__(self, spec, timing, look, W=1080, H=1920, fps=30, music=None):
         self.spec, self.look, self.W, self.H, self.fps = spec, look, W, H, fps
-        self.c = next(p for p in PALETTES if p["name"] == look["palette"])
+        self.c = get_palette(look["palette"])
         self.long = W > H
         self.scenes = spec["scenes"]
         self.starts, self.durs, self.total = timing["starts"], timing["durs"], timing["total"]
@@ -261,9 +290,36 @@ class GfxRenderer:
         cx, cy = (0.25, 0.25) if self.long else (0.5, 0.28)
         r = np.sqrt(((xx - cx) * (W / max(W, H))) ** 2 + ((yy - cy) * (H / max(W, H))) ** 2)
         glow = np.exp(-(r / 0.38) ** 2)[..., None] * np.array(c["acc"], np.float32) * 0.22
-        stripes = ((np.floor((xx * W + yy * H) / 46) % 2) * 5)[..., None]
+        kind = self.look.get("bg", "stripes")
+        acc = np.array(c["acc"], np.float32)
+        if kind == "grid3d":                  # perspective floor grid (3D feel)
+            hz = 0.58
+            dy = np.clip(yy - hz, 1e-3, None)
+            zz = 0.08 / dy
+            gx = np.abs(((xx - 0.5) * zz * 6) % 1 - 0.5) < 0.03
+            gz = np.abs((zz * 2.2) % 1 - 0.5) < 0.04
+            m = ((gx | gz) & (yy > hz)).astype(np.float32) * np.clip((yy - hz) * 2.5, 0, 1)
+            pat = m[..., None] * acc * 0.32 + np.exp(-((yy - hz) / 0.02) ** 2)[..., None] * acc * 0.35
+        elif kind == "rays":
+            ang = np.arctan2(yy - cy, (xx - cx) * W / H)
+            pat = ((np.sin(ang * 18) > 0.6).astype(np.float32) * np.clip(1 - r, 0, 1))[..., None] * acc * 0.12
+        elif kind == "dots":
+            gxx, gyy = (xx * W) % 38 - 19, (yy * H) % 38 - 19
+            pat = ((gxx ** 2 + gyy ** 2) < 16).astype(np.float32)[..., None] * acc * 0.10
+        elif kind == "bokeh":
+            pat = np.zeros((H, W, 1), np.float32); rs = np.random.RandomState(zlib.crc32(str(self.spec.get("id")).encode()))
+            for _ in range(22):
+                bx, by, br = rs.rand(), rs.rand(), 0.02 + rs.rand() * 0.07
+                d2 = ((xx - bx) * W / max(W, H)) ** 2 + ((yy - by) * H / max(W, H)) ** 2
+                pat += (np.exp(-d2 / (br * br)) * (0.06 + rs.rand() * 0.10))[..., None]
+            pat = pat * acc
+        elif kind == "waves":
+            wv = np.sin(xx * 14 + np.sin(yy * 6) * 2.2 + yy * 9)
+            pat = (np.abs(wv) < 0.06).astype(np.float32)[..., None] * acc * 0.16
+        else:
+            pat = ((np.floor((xx * W + yy * H) / 46) % 2) * 5)[..., None]
         vign = (1 - 0.45 * np.clip(r * 1.1, 0, 1))[..., None]
-        arr = np.clip((base + glow + stripes) * vign, 0, 255).astype(np.uint8)
+        arr = np.clip((base + glow + pat) * vign, 0, 255).astype(np.uint8)
         img = Image.fromarray(arr).convert("RGBA")
         d = ImageDraw.Draw(img)
         # footer
@@ -438,8 +494,73 @@ class GfxRenderer:
         self.draw_scene(img, k, lt)
         return img
 
+    TR = 0.32
+
+    def _transition(self, prev, cur, p, kind):
+        """Blend the last frame of the previous scene into the new one (p 0..1). Owner 26 Dec 2026: smooth
+        transitions, a different family per video."""
+        H, W = cur.shape[:2]
+        e = ease(p)
+        if kind == "wipe":
+            m = (np.arange(W)[None, :] + np.arange(H)[:, None] * 0.4) < e * (W + H * 0.4)
+            return np.where(m[..., None], cur, prev)
+        if kind == "slide":
+            x = int(W * e); out = np.empty_like(cur)
+            out[:, :W - x] = prev[:, x:]; out[:, W - x:] = cur[:, :x] if x else out[:, W - x:]
+            return out
+        if kind == "push_up":
+            y = int(H * e); out = np.empty_like(cur)
+            out[:H - y] = prev[y:]; out[H - y:] = cur[:y] if y else out[H - y:]
+            return out
+        if kind == "zoom":
+            z = 1 + 0.25 * e
+            im = Image.fromarray(prev).resize((int(W * z), int(H * z)), Image.BILINEAR)
+            x0, y0 = (im.width - W) // 2, (im.height - H) // 2
+            pz = np.asarray(im.crop((x0, y0, x0 + W, y0 + H)))
+            return (pz * (1 - e) + cur * e).astype(np.uint8)
+        if kind == "circle":
+            yy, xx = np.ogrid[:H, :W]
+            m = (xx - W / 2) ** 2 + (yy - H / 2) ** 2 < (e * math.hypot(W, H) / 2) ** 2
+            return np.where(m[..., None], cur, prev)
+        if kind == "glitch":
+            out = cur.copy() if p > 0.5 else prev.copy()
+            rs = np.random.RandomState(int(p * 1000))
+            for _ in range(6):
+                y0 = rs.randint(0, H - 40); h = rs.randint(10, 60); sh = rs.randint(-80, 80)
+                out[y0:y0 + h] = np.roll(out[y0:y0 + h], sh, axis=1)
+            out[..., 0] = np.roll(out[..., 0], int(12 * (1 - abs(p - 0.5) * 2)), axis=1)
+            return out
+        if kind == "shutter":
+            n = 8; band = H // n
+            out = prev.copy()
+            for i in range(n):
+                hgt = int(band * min(1.0, max(0.0, e * 1.6 - i * 0.6 / n)))
+                out[i * band:i * band + hgt] = cur[i * band:i * band + hgt]
+            return out
+        a = cur.astype(np.int16) + int(90 * (1 - p))          # flash
+        return np.clip(a, 0, 255).astype(np.uint8)
+
+    def _particles(self, arr, t):
+        """Slow floating light specks (long videos): life on screen after the elements settle."""
+        if not self.long or os.environ.get("AP_PARTICLES", "").lower() == "off":
+            return arr
+        if not hasattr(self, "_pt"):
+            rs = np.random.RandomState(zlib.crc32(str(self.spec.get("id")).encode()))
+            self._pt = rs.rand(36, 4)
+        H, W = arr.shape[:2]; col = np.array(self.c["acc"], np.float32)
+        for px, py, sp, sz in self._pt:
+            x = int((px * W + t * 25 * (sp - 0.5)) % W); y = int((py * H - t * (12 + 30 * sp)) % H)
+            r = 2 + int(sz * 3)
+            y0, y1, x0, x1 = max(0, y - r), min(H, y + r), max(0, x - r), min(W, x + r)
+            if y1 > y0 and x1 > x0:
+                sub = arr[y0:y1, x0:x1].astype(np.float32)
+                arr[y0:y1, x0:x1] = np.clip(sub * 0.6 + col * 0.4 * (0.5 + 0.5 * sz), 0, 255).astype(np.uint8)
+        return arr
+
     def frame_iter(self):
         cache = {}
+        prev_last, last_k, last_arr = None, 0, None
+        kind = self.look.get("trans", "flash")
         for n in range(self.nf):
             t = n / self.fps
             k = max(i for i in range(len(self.scenes)) if self.sc0[i] <= t)
@@ -450,8 +571,13 @@ class GfxRenderer:
                 arr = cache[k].copy()
             else:
                 arr = np.asarray(self.scene_img(k, lt).convert("RGB")).copy()
-                if k > 0 and lt < 0.12:      # quick flash cut
-                    arr = np.clip(arr.astype(np.int16) + int(90 * (1 - lt / 0.12)), 0, 255).astype(np.uint8)
+            if k != last_k:
+                prev_last, last_k = last_arr, k
+            if k > 0 and lt < self.TR and prev_last is not None:
+                try:
+                    arr = self._transition(prev_last, arr, lt / self.TR, kind)
+                except Exception as e:
+                    log("transition skipped:", type(e).__name__)
             if t < 0.45:   # brand intro sting (fx_sting plug-in); never allowed to break a render
                 try:
                     from . import fx_sting
@@ -460,6 +586,8 @@ class GfxRenderer:
                 except Exception as e:
                     log("sting skipped: %s" % e)
             arr = self._motion(arr, k, lt)
+            last_arr = arr
+            arr = self._particles(arr.copy(), t)
             x = int(self.W * min(1.0, t / self.total))
             arr[self.bar_y - 6:self.bar_y + 6, :x] = self.c["acc"]
             yield arr
@@ -478,6 +606,8 @@ class GfxRenderer:
         W, H = self.W, self.H
         cw, ch = W / z, H / z
         x0, y0 = (W - cw) / 2, (H - ch) * 0.45
+        if self.long:                               # alternate left/right drift: livelier long videos
+            x0 = (W - cw) * (0.5 + 0.45 * (1 if k % 2 else -1) * min(1.0, lt / dur))
         im = Image.fromarray(arr).resize((W, H), Image.BILINEAR, box=(x0, y0, x0 + cw, y0 + ch))
         return np.array(im)
 

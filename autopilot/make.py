@@ -5,6 +5,7 @@ match.py. Shared fields: id, kind, title, summary, tags, hashtags, sources, badg
 thumb{top,big,bottom}, scenes[{type, say, cap, caption?, photo?, ...}], photos (file
 titles for Commons, or already-fetched photo dicts).
 """
+import re
 import datetime as dt
 import json, os, re, sys
 from . import config as C
@@ -22,12 +23,25 @@ def _clip_title(t, n=C.TITLE_MAX):
     return cut + "…"
 
 
+def seo_lines(spec, long=False):
+    """Owner 26 Dec 2026: keywords in the description too (search). One natural sentence + one short keyword
+    line built from the video's own tags and players; kept short (YouTube treats long keyword lists as spam)."""
+    pl = [p for p in (spec.get("players") or []) if p]
+    tags = [t for t in spec.get("tags", []) if t and not t.startswith("ck-") and not re.search(r"[\u0900-\u097F]", t)]
+    kw = list(dict.fromkeys(tags + [f"{p} record" for p in pl[:2]] + [f"{p} stats hindi" for p in pl[:1]] +
+                            (["top 10 cricket records hindi", "Team India records"] if long else ["cricket facts hindi", "Team India"])))[:10]
+    who = ", ".join(pl[:3]) if pl else "Team India"
+    line = (f"{who} ke is record ki poori kahani, aankdon ke saath: Indian cricket history, India cricket stats "
+            f"aur Team India ke yaadgaar pal Hindi mein.")
+    return [line, "", "Keywords: " + ", ".join(kw)]
+
+
 def metadata(spec, photo_list):
     from .photos import credit_line
     tags_extra = spec.get("hashtags", [])
     hashtags = list(dict.fromkeys(C.BASE_HASHTAGS + tags_extra))[:5]
     hook = spec["scenes"][0].get("cap", "").replace("*", "")
-    lines = [hook, "", spec["summary"].strip(), "", "Sources:"] + spec["sources"][:3]
+    lines = [hook, "", spec["summary"].strip(), ""] + seo_lines(spec) + ["", "Sources:"] + spec["sources"][:3]
     cred = credit_line(photo_list)
     if cred:
         lines += ["", cred]
@@ -110,7 +124,7 @@ def build(spec, outdir=None, procs=None):
         r = gfx.GfxRenderer(spec, timing, look, C.W, C.H, C.FPS)
         wav = audio.mix(r.events(), style["music"])
         mp4 = gfx.render_video(r, wav, os.path.join(outdir, f"{spec['id']}.mp4"))
-        theme = next(p for p in gfx.PALETTES if p["name"] == look["palette"])
+        theme = gfx.get_palette(look["palette"])
         fx = "gfx:" + "/".join(look.values())
     cut = None
     if not photo_list:

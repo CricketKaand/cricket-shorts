@@ -144,6 +144,9 @@ def metadata(spec, timing):
     lines += ["", "Is video mein:"]
     for fid in spec["facts"]:
         lines.append(f"• {fx[fid]['summary']}")
+    from .make import seo_lines
+    pls = list(dict.fromkeys(p for fid in spec["facts"] for p in (fx[fid].get("players") or [])[:1]))
+    lines += [""] + seo_lines({"players": pls, "tags": spec["tags"]}, long=True)
     lines += ["", "Sources (har fact 2 source se check):"] + spec["sources"]
     lines += ["", "Graphics aur voice-over: Cricket Kaand (original stats video, koi match footage nahi).", "",
               "#TeamIndia #CricketKaand #IndianCricket"]
@@ -181,7 +184,7 @@ def build(spec, outdir=None):
     r = gfx.GfxRenderer(spec, timing, look, C.LONG_W, C.LONG_H, C.FPS)
     wav = audio.mix(r.events(), style["music"])
     mp4 = gfx.render_video(r, wav, os.path.join(outdir, f"{spec['id']}.mp4"))
-    pal = next(p for p in gfx.PALETTES if p["name"] == look["palette"])
+    pal = gfx.get_palette(look["palette"])
     tcut = None
     if spec.get("thumb_player"):                  # owner 24 Dec 2026: thumbnail with the #1 player's photo
         try:
