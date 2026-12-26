@@ -4033,5 +4033,33 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
    "https://en.wikipedia.org/wiki/English_cricket_team_in_India_in_2016"
   ]
+ },
+ {
+  "video_id": "D66bUs5BDt4",
+  "id": "auto-harbhajan-test-7w87-20041128",
+  "slot": "nomiss",
+  "title": "7 wicket, 87 run: Harbhajan vs South Africa 2004",
+  "uploaded_at": "2026-12-27T00:31+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 23.0,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "zoom_punch",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:gen-123/LuckiestGuy-Regular.ttf/sharp/c/rays/push_up",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Harbhajan_Singh",
+   "https://en.wikipedia.org/wiki/South_African_cricket_team_in_India_in_2004–05"
+  ]
  }
 ]

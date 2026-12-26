@@ -137,6 +137,18 @@
    "style": "cut_center",
    "scheme": 5,
    "font": "LuckiestGuy-Regular.ttf"
+  },
+  {
+   "key": "gavaskar774",
+   "style": "cut_right",
+   "scheme": 3,
+   "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-harbhajan-test-7w87-20041128",
+   "style": "cut_center",
+   "scheme": 0,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }

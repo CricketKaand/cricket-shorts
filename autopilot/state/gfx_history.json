@@ -1134,5 +1134,16 @@
    "bg": "grid3d",
    "trans": "glitch"
   }
+ },
+ {
+  "video": "auto-harbhajan-test-7w87-20041128",
+  "look": {
+   "palette": "gen-123",
+   "font": "LuckiestGuy-Regular.ttf",
+   "bars": "sharp",
+   "align": "c",
+   "bg": "rays",
+   "trans": "push_up"
+  }
  }
 ]
