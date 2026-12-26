@@ -1158,14 +1158,14 @@
   }
  },
  {
-  "video": "auto-harbhajan-test-7w48-20021009",
+  "video": "long-auto-odi-2026-12-27",
   "look": {
-   "palette": "gen-029",
-   "font": "BebasNeue-Regular.ttf",
-   "bars": "segment",
-   "align": "c",
+   "palette": "gen-234",
+   "font": "Righteous-Regular.ttf",
+   "bars": "sharp",
+   "align": "l",
    "bg": "dots",
-   "trans": "shutter"
+   "trans": "zoom"
   }
  }
 ]

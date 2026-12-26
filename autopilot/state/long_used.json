@@ -82,22 +82,22 @@
   "thumb_style": "fullbleed"
  },
  "auto-odi": {
-  "date": "2026-12-18",
-  "video_id": "mhbcCg-4nk8",
+  "date": "2026-12-27",
+  "video_id": "y6sb3kiSe3g",
   "facts": [
-   "ganguly183",
-   "rohit208",
-   "wc1983",
-   "kapil175",
    "sl317",
+   "dhoni183",
+   "rohit208",
+   "kapil175",
+   "dhoni3icc",
    "gill208",
+   "rohit5wc",
+   "natwest2002",
    "kohli183",
-   "wc2011",
-   "rohit264",
-   "rohit5wc"
+   "rohit264"
   ],
-  "top": "rohit5wc",
-  "backfilled": true
+  "top": "rohit264",
+  "thumb_style": "poster"
  },
  "auto-test": {
   "date": "2026-12-20",
