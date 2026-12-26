@@ -119,6 +119,12 @@
    "style": "bold",
    "scheme": 2,
    "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "long-rohit-kohli-2026-12-26",
+   "style": "fullbleed",
+   "scheme": 3,
+   "font": "BebasNeue-Regular.ttf"
   }
  ]
 }
