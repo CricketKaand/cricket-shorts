@@ -1114,5 +1114,14 @@
    "bars": "sharp",
    "align": "l"
   }
+ },
+ {
+  "video": "auto-ashwin-test-6w55-20161209",
+  "look": {
+   "palette": "copper",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c"
+  }
  }
 ]

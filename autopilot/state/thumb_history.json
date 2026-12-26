@@ -125,6 +125,12 @@
    "style": "fullbleed",
    "scheme": 3,
    "font": "BebasNeue-Regular.ttf"
+  },
+  {
+   "key": "auto-ashwin-test-6w55-20161209",
+   "style": "slab",
+   "scheme": 4,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }
