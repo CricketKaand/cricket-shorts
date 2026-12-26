@@ -65,5 +65,10 @@
  "auto-kohli-odi-154-20161023": "ok",
  "auto-ashwin-test-6w47-20111106": "ok",
  "auto-chahar-t20i-6w7-20191110": "ok",
- "auto-chahal-t20i-6w25-20170201": "ok"
+ "auto-chahal-t20i-6w25-20170201": "ok",
+ "auto-ganguly-odi-153-19991111": "nomatch",
+ "auto-azharuddin-odi-153-19980409": "nomatch",
+ "auto-rohit-odi-152-20181021": "ok",
+ "auto-rohit-odi-162-20181029": "ok",
+ "auto-ashwin-test-6w55-20161209": "ok"
 }

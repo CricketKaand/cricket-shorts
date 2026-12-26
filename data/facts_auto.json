@@ -5720,8 +5720,323 @@
    ],
    "group": "2017-02-01-England",
    "auto": true
+  },
+  {
+   "id": "auto-rohit-odi-152-20181021",
+   "topic": "Rohit Sharma 152* vs West Indies 2018",
+   "date": "2018-10-21",
+   "format": "ODI",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "West Indies",
+    "Rohit"
+   ],
+   "title": "117 gend, 152* run: Rohit vs West Indies 2018",
+   "summary": "21 Oct 2018, ACA Stadium, Guwahati. Rohit Sharma ne West Indies ke khilaaf ODI mein 117 gend par 152* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rohit_Sharma",
+    "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2018"
+   ],
+   "verify": {
+    "both": [
+     "152",
+     "Rohit"
+    ],
+    "tour": [
+     "117"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit Sharma 152",
+    "Rohit Sharma century",
+    "India vs West Indies 2018",
+    "ODI century",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#TeamIndia"
+   ],
+   "badge": "152* RUN",
+   "thumb": {
+    "top": "ROHIT",
+    "big": "152*",
+    "bottom": "vs WI 2018"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "WEST INDIES KE KHILAAF",
+     "big": "152*",
+     "sub": "ROHIT SHARMA • 2018",
+     "say": "वेस्ट इंडीज़ के ख़िलाफ़ 117 गेंदों में 152 रन. रोहित शर्मा.",
+     "cap": "*152** run",
+     "caption": "hook",
+     "stamp": "ODI"
+    },
+    {
+     "type": "text",
+     "head": "21 OCT 2018",
+     "body": [
+      "ACA STADIUM, GUWAHATI",
+      "ODI: INDIA vs WEST INDIES"
+     ],
+     "say": "21 अक्टूबर 2018. वनडे मैच, सामने वेस्ट इंडीज़."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "152*",
+     "unit": "NOT OUT",
+     "sub": "117 gend",
+     "say": "रोहित शर्मा ने 117 गेंदों में नाबाद 152 रन बनाए.",
+     "cap": "*117* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "ODI CENTURY",
+     "big": "#20",
+     "unit": "",
+     "sub": "Rohit ka career",
+     "say": "वनडे करियर में ये उनका शतक नंबर 20 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "ROHIT KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "रोहित शर्मा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2018-10-21-West Indies",
+   "auto": true
+  },
+  {
+   "id": "auto-rohit-odi-162-20181029",
+   "topic": "Rohit Sharma 162 vs West Indies 2018",
+   "date": "2018-10-29",
+   "format": "ODI",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "West Indies",
+    "Rohit"
+   ],
+   "title": "137 gend, 162 run: Rohit vs West Indies 2018",
+   "summary": "29 Oct 2018, Brabourne Stadium, Mumbai. Rohit Sharma ne West Indies ke khilaaf ODI mein 137 gend par 162 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rohit_Sharma",
+    "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2018"
+   ],
+   "verify": {
+    "both": [
+     "162",
+     "Rohit"
+    ],
+    "tour": [
+     "137"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit Sharma 162",
+    "Rohit Sharma century",
+    "India vs West Indies 2018",
+    "ODI century",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#TeamIndia"
+   ],
+   "badge": "162 RUN",
+   "thumb": {
+    "top": "ROHIT",
+    "big": "162",
+    "bottom": "vs WI 2018"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "WEST INDIES KE KHILAAF",
+     "big": "162",
+     "sub": "ROHIT SHARMA • 2018",
+     "say": "वेस्ट इंडीज़ के ख़िलाफ़ 137 गेंदों में 162 रन. रोहित शर्मा.",
+     "cap": "*162* run",
+     "caption": "hook",
+     "stamp": "ODI"
+    },
+    {
+     "type": "text",
+     "head": "29 OCT 2018",
+     "body": [
+      "BRABOURNE STADIUM, MUMBAI",
+      "ODI: INDIA vs WEST INDIES"
+     ],
+     "say": "29 अक्टूबर 2018. वनडे मैच, सामने वेस्ट इंडीज़."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "162",
+     "unit": "RUN",
+     "sub": "137 gend",
+     "say": "रोहित शर्मा ने 137 गेंदों में 162 रन बनाए.",
+     "cap": "*137* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "ODI CENTURY",
+     "big": "#21",
+     "unit": "",
+     "sub": "Rohit ka career",
+     "say": "वनडे करियर में ये उनका शतक नंबर 21 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "ROHIT KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "रोहित शर्मा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2018-10-29-West Indies",
+   "auto": true
+  },
+  {
+   "id": "auto-ashwin-test-6w55-20161209",
+   "topic": "Ravichandran Ashwin 6/55 vs England 2016",
+   "date": "2016-12-09",
+   "format": "TEST",
+   "players": [
+    "Ravichandran Ashwin"
+   ],
+   "keywords": [
+    "England",
+    "Ashwin"
+   ],
+   "title": "6 wicket, 55 run: Ashwin vs England 2016",
+   "summary": "9 Dec 2016, Wankhede Stadium, Mumbai. Ravichandran Ashwin ne England ke khilaaf Test mein 55 run dekar 6 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Ravichandran_Ashwin",
+    "https://en.wikipedia.org/wiki/English_cricket_team_in_India_in_2016"
+   ],
+   "verify": {
+    "both": [
+     "6/55",
+     "Ashwin"
+    ]
+   },
+   "tags": [
+    "Ravichandran Ashwin",
+    "Ravichandran Ashwin 6/55",
+    "Ravichandran Ashwin five wickets",
+    "India vs England 2016",
+    "Test five wickets",
+    "रविचंद्रन अश्विन"
+   ],
+   "hashtags": [
+    "#RavichandranAshwin",
+    "#TeamIndia"
+   ],
+   "badge": "6 WICKET",
+   "thumb": {
+    "top": "ASHWIN",
+    "big": "6/55",
+    "bottom": "vs ENG 2016"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ENGLAND KE KHILAAF",
+     "big": "6/55",
+     "sub": "RAVICHANDRAN ASHWIN • 2016",
+     "say": "6 विकेट, सिर्फ़ 55 रन देकर. रविचंद्रन अश्विन.",
+     "cap": "*6* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "9 DEC 2016",
+     "body": [
+      "WANKHEDE STADIUM, MUMBAI",
+      "TEST: INDIA vs ENGLAND"
+     ],
+     "say": "9 दिसंबर 2016. टेस्ट मैच, सामने इंग्लैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "RAVICHANDRAN ASHWIN",
+     "big": "6",
+     "unit": "WICKET",
+     "sub": "20.3 over, 55 run",
+     "say": "रविचंद्रन अश्विन ने 20.3 ओवर में 55 रन देकर 6 विकेट लिए.",
+     "cap": "*6* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#24",
+     "unit": "",
+     "sub": "Ashwin ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 24 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "ASHWIN",
+      "AUR KOI"
+     ],
+     "say": "रविचंद्रन अश्विन का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2016-12-09-England",
+   "auto": true
   }
  ],
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }
