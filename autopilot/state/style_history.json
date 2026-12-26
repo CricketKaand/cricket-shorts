@@ -1818,5 +1818,19 @@
    "layout": "card_stack",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-26",
+  "video": "auto-tendulkar-test-248-20041210",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "bebas_poppins",
+   "background": "diagonal_bands",
+   "transition": "flash_cut",
+   "caption": "pop_bounce",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

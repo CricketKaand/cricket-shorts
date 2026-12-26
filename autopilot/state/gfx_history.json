@@ -1123,5 +1123,16 @@
    "bars": "round",
    "align": "c"
   }
+ },
+ {
+  "video": "auto-tendulkar-test-248-20041210",
+  "look": {
+   "palette": "gen-314",
+   "font": "Bungee-Regular.ttf",
+   "bars": "segment",
+   "align": "l",
+   "bg": "grid3d",
+   "trans": "glitch"
+  }
  }
 ]
