@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:31+05:30",
+ "updated": "2026-12-27T14:45+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -134,7 +134,7 @@
    "format": "T20",
    "series": "Sri Lanka tour of India, 2026",
    "start": 1798119000000,
-   "end": 1798132485764,
+   "end": 1798131600000,
    "team1": "India",
    "team2": "Sri Lanka",
    "venue": "Barabati Stadium",
@@ -146,14 +146,14 @@
    "id": 151668,
    "desc": "3rd T20I",
    "format": "T20",
-   "series": "Sri Lanka tour of India, 2026",
+   "series": "India v Sri Lanka",
    "start": 1798378200000,
    "end": 1798390800000,
    "team1": "India",
    "team2": "Sri Lanka",
    "venue": "Maharashtra Cricket Association Stadium",
    "city": "Pune",
-   "state": "Upcoming",
+   "state": "Preview",
    "status": "Match starts at Dec 27, 13:30 GMT"
   },
   {
