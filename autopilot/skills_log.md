@@ -9,3 +9,6 @@
 - Long videos: floating light particles + alternating left/right camera drift.
 - 6 headline fonts in rotation.
 - SEO: keyword sentence + keyword line in every description (make.seo_lines).
+
+## 2026-12-27
+- 3 new scene transitions: diamond iris, whip (motion-blur pan), cube (pseudo-3D turn) -> autopilot/gfx.py TRANSITIONS/_transition (11 total).
