@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "natwest2002",
-   "style": "cut_center",
-   "scheme": 3,
-   "font": "Staatliches-Regular.ttf"
-  },
-  {
    "key": "auto-kohli-odi-154-20161023",
    "style": "poster",
    "scheme": 0,
@@ -179,6 +173,12 @@
    "style": "band",
    "scheme": 5,
    "font": "Staatliches-Regular.ttf"
+  },
+  {
+   "key": "auto-abhishek-t20i-113-20261027",
+   "style": "poster",
+   "scheme": 4,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }
