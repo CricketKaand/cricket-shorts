@@ -107,7 +107,7 @@
     "title": "File:The cricket legend Sachin Tendulkar and his wife at the Oval Maidan in Mumbai During the Duke and Duchess of Cambridge Visit (26271016972).jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Yuvraj Singh": {
   "file": "yuvraj-singh.png",
@@ -203,7 +203,7 @@
     "title": "File:VVS Laxman.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "MS Dhoni": {
   "file": "ms-dhoni.png",
@@ -260,7 +260,7 @@
     "title": "File:Rishabh Pant (29693622367).jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Harbhajan Singh": {
   "file": "harbhajan-singh.png",
@@ -342,7 +342,7 @@
  },
  "Karun Nair": {
   "status": "none",
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Shubman Gill": {
   "file": "shubman-gill.png",
@@ -352,7 +352,7 @@
   "title": "File:Shubman Gill 2023.jpg",
   "status": "ok",
   "more": [],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Mohammed Shami": {
   "file": "mohammed-shami.png",
@@ -370,7 +370,7 @@
     "title": "File:Mohammed Shami bowling against England at Edgbaston.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Mohammed Siraj": {
   "file": "mohammed-siraj.png",
@@ -388,7 +388,7 @@
     "title": "File:Mohammed.siraj.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Abhishek Sharma": {
   "file": "abhishek-sharma.png",
@@ -437,7 +437,7 @@
   "title": "File:Sanju.Samson.jpg",
   "status": "ok",
   "more": [],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Cheteshwar Pujara": {
   "file": "cheteshwar-pujara.png",
@@ -446,8 +446,37 @@
   "page": "https://commons.wikimedia.org/wiki/File:Cheteshwar_Pujara_edges_between_Joe_Root_and_Chris_Woakes.jpg",
   "title": "File:Cheteshwar Pujara edges between Joe Root and Chris Woakes.jpg",
   "status": "ok",
-  "more": [],
-  "checked": "2026-12-20"
+  "more": [
+   {
+    "file": "cheteshwar-pujara-2.png",
+    "author": "NAPARAZZI",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CHETESHWAR_PUJARA_(16007168057).jpg",
+    "title": "File:CHETESHWAR PUJARA (16007168057).jpg"
+   },
+   {
+    "file": "cheteshwar-pujara-3.png",
+    "author": "NAPARAZZI",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CHETESHWAR_PUJARA_(16006897989).jpg",
+    "title": "File:CHETESHWAR PUJARA (16006897989).jpg"
+   },
+   {
+    "file": "cheteshwar-pujara-4.png",
+    "author": "DncnH from Melton Mowbray, UK",
+    "license": "CC BY 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Alex_Hughes_and_Cheteshwar_Pujara_(15158089229).jpg",
+    "title": "File:Alex Hughes and Cheteshwar Pujara (15158089229).jpg"
+   },
+   {
+    "file": "cheteshwar-pujara-5.png",
+    "author": "Dave Morton",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:1_72_Cheteshwar_Pujara.jpg",
+    "title": "File:1 72 Cheteshwar Pujara.jpg"
+   }
+  ],
+  "checked": "2026-12-27"
  },
  "Sourav Ganguly": {
   "file": "sourav-ganguly.png",
@@ -550,7 +579,7 @@
     "title": "File:Anil Kumble.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Virender Sehwag": {
   "file": "virender-sehwag.png",
@@ -593,7 +622,7 @@
  },
  "Jasprit Bumrah": {
   "status": "none",
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Yashasvi Jaiswal": {
   "file": "yashasvi-jaiswal.png",
@@ -625,11 +654,17 @@
     "title": "File:Riajul Saho Khan And Cricketer Yashasvi Jaiswal In Eden Gardens.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Ravichandran Ashwin": {
-  "status": "none",
-  "checked": "2026-12-20"
+  "file": "ravichandran-ashwin.png",
+  "author": "Dun.can from Leicestershire, UK",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:R_Ashwin_bowling_at_Trent_Bridge_2018_(cropped).jpg",
+  "title": "File:R Ashwin bowling at Trent Bridge 2018 (cropped).jpg",
+  "status": "ok",
+  "more": [],
+  "checked": "2026-12-27"
  },
  "Sunil Gavaskar": {
   "file": "sunil-gavaskar.png",
@@ -654,7 +689,7 @@
     "title": "File:SunilGavaskar.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Mohammad Kaif": {
   "file": "mohammad-kaif.png",
@@ -686,11 +721,11 @@
     "title": "File:Mohammad Kaif atomprod.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Vinoo Mankad": {
   "status": "none",
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "KL Rahul": {
   "file": "kl-rahul.png",
@@ -720,9 +755,16 @@
     "license": "CC BY 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:KL_Rahul_and_Athiya_Shetty_pose_for_paps_after_their_wedding.jpg",
     "title": "File:KL Rahul and Athiya Shetty pose for paps after their wedding.jpg"
+   },
+   {
+    "file": "kl-rahul-5.png",
+    "author": "NAPARAZZI",
+    "license": "CC BY-SA 2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LOKESH_RAHUL-15573141953_(cropped).JPG",
+    "title": "File:LOKESH RAHUL-15573141953 (cropped).JPG"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Shreyas Iyer": {
   "file": "shreyas-iyer.png",
@@ -738,13 +780,27 @@
     "license": "CC BY 3.0",
     "page": "https://commons.wikimedia.org/wiki/File:Shreyas_Iyer_snapped_at_the_airport_(Cropped).jpg",
     "title": "File:Shreyas Iyer snapped at the airport (Cropped).jpg"
+   },
+   {
+    "file": "shreyas-iyer-3.png",
+    "author": "The Tigers Squadron",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shreyas_Iyer_Captain.jpg",
+    "title": "File:Shreyas Iyer Captain.jpg"
+   },
+   {
+    "file": "shreyas-iyer-4.png",
+    "author": "ChatGPT",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Shreyas_Iyer_in_2026.jpg",
+    "title": "File:Shreyas Iyer in 2026.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Ravindra Jadeja": {
   "status": "none",
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Kuldeep Yadav": {
   "file": "kuldeep-yadav.png",
@@ -754,7 +810,7 @@
   "title": "File:Dr. Raj Kumar Yadav with Mr. Kuldeep Dalal, Joint Director, Competition Commission of India.jpg",
   "status": "ok",
   "more": [],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Axar Patel": {
   "file": "axar-patel.png",
@@ -779,7 +835,7 @@
     "title": "File:Axar Patel 2.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Hardik Pandya": {
   "file": "hardik-pandya.png",
@@ -797,11 +853,11 @@
     "title": "File:Hardik Pandya and Dilzan Wadia.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Suryakumar Yadav": {
   "status": "none",
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Arshdeep Singh": {
   "file": "arshdeep-singh.png",
@@ -811,7 +867,7 @@
   "title": "File:Arshdeep Singh 2022.jpg",
   "status": "ok",
   "more": [],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Washington Sundar": {
   "file": "washington-sundar.png",
@@ -829,15 +885,15 @@
     "title": "File:Washington Sundar.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Ishan Kishan": {
   "status": "none",
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Ruturaj Gaikwad": {
   "status": "none",
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Tilak Varma": {
   "file": "tilak-varma.png",
@@ -847,7 +903,7 @@
   "title": "File:Cricketer Ajay Varma in 2024.jpg",
   "status": "ok",
   "more": [],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Nitish Kumar Reddy": {
   "file": "nitish-kumar-reddy.png",
@@ -865,7 +921,7 @@
     "title": "File:Nitish Kumar Reddy BGT 2024 (cropped).jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Dhruv Jurel": {
   "file": "dhruv-jurel.png",
@@ -875,11 +931,11 @@
   "title": "File:Dhruv Jurel.jpg",
   "status": "ok",
   "more": [],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Sai Sudharsan": {
   "status": "none",
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Rahul Dravid": {
   "file": "rahul-dravid.png",
@@ -936,7 +992,7 @@
     "title": "File:Akash deep.jpg"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Prasidh Krishna": {
   "file": "prasidh-krishna.png",
@@ -946,15 +1002,15 @@
   "title": "File:Prasidh Krishna.jpg",
   "status": "ok",
   "more": [],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Varun Chakaravarthy": {
   "status": "none",
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Harshit Rana": {
   "status": "none",
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Devdutt Padikkal": {
   "file": "devdutt-padikkal.png",
@@ -964,7 +1020,7 @@
   "title": "File:Devdutt Padikkal.jpg",
   "status": "ok",
   "more": [],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Rinku Singh": {
   "file": "rinku-singh.png",
@@ -989,7 +1045,7 @@
     "title": "File:Bhupinder Singh of Patiala; The Maharajah goes a-cricketing.png"
    }
   ],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Shivam Dube": {
   "file": "shivam-dube.png",
@@ -999,7 +1055,7 @@
   "title": "File:Shivam Dube.jpg",
   "status": "ok",
   "more": [],
-  "checked": "2026-12-20"
+  "checked": "2026-12-27"
  },
  "Naman Dhir": {
   "status": "none",
@@ -1363,5 +1419,13 @@
   "status": "ok",
   "more": [],
   "checked": "2026-12-20"
+ },
+ "Deepak Chahar": {
+  "status": "none",
+  "checked": "2026-12-27"
+ },
+ "Yuzvendra Chahal": {
+  "status": "none",
+  "checked": "2026-12-27"
  }
 }
