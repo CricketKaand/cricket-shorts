@@ -1933,16 +1933,16 @@
  },
  {
   "date": "2026-12-28",
-  "video": "auto-iyer-t20i-102-20261006",
+  "video": "long-auto-mix1-2026w53-2026-12-28",
   "style": {
    "theme": "crimson_night",
-   "fonts": "anton_mont",
+   "fonts": "bebas_poppins",
    "background": "halftone_dots",
-   "transition": "flash_cut",
-   "caption": "typewriter",
-   "caption_pos": "upper_third",
+   "transition": "whip_pan",
+   "caption": "slide_mask",
+   "caption_pos": "lower_third",
    "layout": "centered_big",
-   "music": "em_c_g_d_110"
+   "music": "fm_db_ab_eb_120"
   }
  }
 ]

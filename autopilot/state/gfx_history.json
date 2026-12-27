@@ -1213,14 +1213,14 @@
   }
  },
  {
-  "video": "auto-iyer-t20i-102-20261006",
+  "video": "long-auto-mix1-2026w53-2026-12-28",
   "look": {
-   "palette": "gen-138",
-   "font": "BebasNeue-Regular.ttf",
+   "palette": "gen-121",
+   "font": "LuckiestGuy-Regular.ttf",
    "bars": "sharp",
-   "align": "c",
-   "bg": "dots",
-   "trans": "diamond"
+   "align": "l",
+   "bg": "waves",
+   "trans": "cube"
   }
  }
 ]
