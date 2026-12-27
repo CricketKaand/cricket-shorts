@@ -1902,5 +1902,19 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "video": "auto-abhishek-t20i-113-20261027",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "anton_mont",
+   "background": "pitch_stripes",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "preview-151657",
-   "style": "band",
-   "scheme": 4,
-   "font": "Bungee-Regular.ttf"
-  },
-  {
    "key": "natwest2002",
    "style": "cut_center",
    "scheme": 3,
@@ -179,6 +173,12 @@
    "style": "split",
    "scheme": 2,
    "font": "LuckiestGuy-Regular.ttf"
+  },
+  {
+   "key": "auto-abhishek-t20i-113-20261027",
+   "style": "band",
+   "scheme": 5,
+   "font": "Staatliches-Regular.ttf"
   }
  ]
 }
