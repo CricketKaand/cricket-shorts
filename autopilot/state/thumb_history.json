@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-kohli-odi-154-20161023",
-   "style": "poster",
-   "scheme": 0,
-   "font": "Anton-Regular.ttf"
-  },
-  {
    "key": "natwest2002",
    "style": "cut_right",
    "scheme": 5,
@@ -179,6 +173,12 @@
    "style": "poster",
    "scheme": 4,
    "font": "Bungee-Regular.ttf"
+  },
+  {
+   "key": "recap-151668-result",
+   "style": "fullbleed",
+   "scheme": 1,
+   "font": "LuckiestGuy-Regular.ttf"
   }
  ]
 }

@@ -1916,5 +1916,19 @@
    "layout": "card_stack",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-28",
+  "video": "recap-151668-result",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "zoom_punch",
+   "caption": "pop_bounce",
+   "caption_pos": "center_low",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

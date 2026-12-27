@@ -1200,5 +1200,16 @@
    "bg": "rays",
    "trans": "slide"
   }
+ },
+ {
+  "video": "recap-151668-result",
+  "look": {
+   "palette": "gen-318",
+   "font": "Righteous-Regular.ttf",
+   "bars": "segment",
+   "align": "l",
+   "bg": "grid3d",
+   "trans": "wipe"
+  }
  }
 ]
