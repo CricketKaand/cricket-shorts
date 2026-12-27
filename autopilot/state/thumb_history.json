@@ -167,6 +167,12 @@
    "style": "poster",
    "scheme": 1,
    "font": "Bungee-Regular.ttf"
+  },
+  {
+   "key": "preview-151668",
+   "style": "side",
+   "scheme": 0,
+   "font": "Anton-Regular.ttf"
   }
  ]
 }

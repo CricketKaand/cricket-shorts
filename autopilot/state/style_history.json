@@ -1874,5 +1874,19 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "video": "preview-151668",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "righteous_bebas",
+   "background": "pitch_stripes",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

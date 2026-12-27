@@ -1167,5 +1167,16 @@
    "bg": "dots",
    "trans": "zoom"
   }
+ },
+ {
+  "video": "preview-151668",
+  "look": {
+   "palette": "gen-180",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c",
+   "bg": "stripes",
+   "trans": "flash"
+  }
  }
 ]

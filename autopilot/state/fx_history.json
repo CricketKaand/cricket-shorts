@@ -423,5 +423,10 @@
   "date": "2026-12-27",
   "video": "auto-harbhajan-test-7w48-20021009",
   "photo_fx": "split_screen"
+ },
+ {
+  "date": "2026-12-27",
+  "video": "preview-151668",
+  "photo_fx": "cutout_parallax"
  }
 ]
