@@ -4189,5 +4189,33 @@
    "https://www.cricbuzz.com/live-cricket-scorecard/151668",
    "https://news.google.com/rss/articles/CBMipAJBVV95cUxQbXQ3M0w1cHptUmUtZVFRVGFSWUJ6dkoxMDhMLThyWjZiRFN1cGUtOGJfcFFfNXVtVDhqQ2VseWpnWkJNbmZGS2Z0VWFnSUhtRW5vdGE1amFpQVg0ZEI3ZEVsMXFsOExtaWlkcTMxYVBsSVRGSkprMXE2Y1c2YzJNV0dOWmM4SzZuN0VuUUg3M2lEaUlZbEc3MHlGSzZacFdoa3pfQVlwNm80dkcwYkpNWXMxVFNjVml6SEhkVTVLdVBmTlJTS2s1cy1wY0lBeFpNZzMtWGg1YlpfUm9Kbk5ObzAweVdYay1kel9oYmhBYUFNeTJzMzI0X3F6d3VjaHN4RHJveEk0ZjhhMWhiMUVDUmU3REJfODBUUjQxdXpueVdhYzFm?oc=5"
   ]
+ },
+ {
+  "video_id": "fHjRvwXh0E4",
+  "id": "auto-abhishek-t20i-113-20261027",
+  "slot": "facts13",
+  "title": "38 gend, 113 run: Abhishek vs New Zealand 2026",
+  "uploaded_at": "2026-12-28T01:35+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 26.1,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "anton_mont",
+   "background": "pitch_stripes",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:gen-274/Anton-Regular.ttf/round/c/rays/slide",
+  "photos": [],
+  "sources": [
+   "https://www.espncricinfo.com/matches/engine/match/1539434.html",
+   "https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026–27"
+  ]
  }
 ]
