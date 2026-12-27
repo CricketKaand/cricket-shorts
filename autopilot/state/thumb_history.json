@@ -173,6 +173,12 @@
    "style": "side",
    "scheme": 0,
    "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-tilak-t20i-120-20241115",
+   "style": "split",
+   "scheme": 2,
+   "font": "LuckiestGuy-Regular.ttf"
   }
  ]
 }

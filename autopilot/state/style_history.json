@@ -1888,5 +1888,19 @@
    "layout": "centered_big",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-27",
+  "video": "auto-tilak-t20i-120-20241115",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "bebas_poppins",
+   "background": "diagonal_bands",
+   "transition": "whip_pan",
+   "caption": "underline_sweep",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
