@@ -1930,5 +1930,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-28",
+  "video": "auto-iyer-t20i-102-20261006",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "anton_mont",
+   "background": "halftone_dots",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  }
  }
 ]

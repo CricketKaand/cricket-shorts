@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-ashwin-test-6w47-20111106",
-   "style": "stat",
-   "scheme": 3,
-   "font": "BebasNeue-Regular.ttf"
-  },
-  {
    "key": "natwest2002",
    "style": "cut_center",
    "scheme": 4,
@@ -179,6 +173,12 @@
    "style": "split",
    "scheme": 5,
    "font": "Staatliches-Regular.ttf"
+  },
+  {
+   "key": "auto-iyer-t20i-102-20261006",
+   "style": "side",
+   "scheme": 3,
+   "font": "BebasNeue-Regular.ttf"
   }
  ]
 }

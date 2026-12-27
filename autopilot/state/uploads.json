@@ -4217,5 +4217,33 @@
    "https://www.espncricinfo.com/matches/engine/match/1539434.html",
    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2026–27"
   ]
+ },
+ {
+  "video_id": "nxko7LMfO-g",
+  "id": "auto-iyer-t20i-102-20261006",
+  "slot": "facts13",
+  "title": "43 gend, 102* run: Iyer vs West Indies 2026",
+  "uploaded_at": "2026-12-28T02:33+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 25.7,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "anton_mont",
+   "background": "halftone_dots",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "centered_big",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:gen-138/BebasNeue-Regular.ttf/sharp/c/dots/diamond",
+  "photos": [],
+  "sources": [
+   "https://www.espncricinfo.com/matches/engine/match/1529230.html",
+   "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2026–27"
+  ]
  }
 ]

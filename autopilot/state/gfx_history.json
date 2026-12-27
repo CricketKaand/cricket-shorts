@@ -1211,5 +1211,16 @@
    "bg": "grid3d",
    "trans": "wipe"
   }
+ },
+ {
+  "video": "auto-iyer-t20i-102-20261006",
+  "look": {
+   "palette": "gen-138",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "sharp",
+   "align": "c",
+   "bg": "dots",
+   "trans": "diamond"
+  }
  }
 ]
