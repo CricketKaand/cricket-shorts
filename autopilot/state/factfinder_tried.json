@@ -77,5 +77,9 @@
  "auto-surya-t20i-112-20230107": "ok",
  "auto-surya-t20i-111-20221120": "ok",
  "auto-iyer-t20i-102-20261006": "ok",
- "auto-kuldeep-t20i-5w17-20231214": "ok"
+ "auto-kuldeep-t20i-5w17-20231214": "ok",
+ "auto-samson-t20i-109-20241115": "nomatch",
+ "auto-bhuvneshwar-t20i-5w24-20180218": "ok",
+ "auto-kuldeep-t20i-5w24-20180703": "ok",
+ "auto-gaikwad-t20i-123-20231128": "ok"
 }

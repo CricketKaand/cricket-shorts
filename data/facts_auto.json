@@ -6766,8 +6766,304 @@
    ],
    "group": "2023-12-14-South Africa",
    "auto": true
+  },
+  {
+   "id": "auto-bhuvneshwar-t20i-5w24-20180218",
+   "topic": "Bhuvneshwar Kumar 5/24 vs South Africa 2018",
+   "date": "2018-02-18",
+   "format": "T20I",
+   "players": [
+    "Bhuvneshwar Kumar"
+   ],
+   "keywords": [
+    "South Africa",
+    "Bhuvneshwar"
+   ],
+   "title": "5 wicket, 24 run: Bhuvneshwar vs South Africa 2018",
+   "summary": "18 Feb 2018, The Wanderers Stadium. Bhuvneshwar Kumar ne South Africa ke khilaaf T20I mein 24 run dekar 5 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1122285.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_2017–18"
+   ],
+   "verify": {
+    "both": [
+     "5/24",
+     "Bhuvneshwar"
+    ]
+   },
+   "tags": [
+    "Bhuvneshwar Kumar",
+    "Bhuvneshwar Kumar 5/24",
+    "Bhuvneshwar Kumar five wickets",
+    "India vs South Africa 2018",
+    "T20I five wickets",
+    "भुवनेश्वर कुमार"
+   ],
+   "hashtags": [
+    "#BhuvneshwarKumar",
+    "#TeamIndia"
+   ],
+   "badge": "5 WICKET",
+   "thumb": {
+    "top": "BHUVNESHWAR",
+    "big": "5/24",
+    "bottom": "vs SA 2018"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SOUTH AFRICA KE KHILAAF",
+     "big": "5/24",
+     "sub": "BHUVNESHWAR KUMAR • 2018",
+     "say": "5 विकेट, सिर्फ़ 24 रन देकर. भुवनेश्वर कुमार.",
+     "cap": "*5* wicket",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "18 FEB 2018",
+     "body": [
+      "THE WANDERERS STADIUM",
+      "T20I: INDIA vs SOUTH AFRICA"
+     ],
+     "say": "18 फ़रवरी 2018. टी-ट्वेंटी मैच, सामने साउथ अफ़्रीका."
+    },
+    {
+     "type": "stat",
+     "kicker": "BHUVNESHWAR KUMAR",
+     "big": "5",
+     "unit": "WICKET",
+     "sub": "24 run",
+     "say": "भुवनेश्वर कुमार ने 24 रन देकर 5 विकेट लिए.",
+     "cap": "*5* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "BHUVNESHWAR",
+      "AUR KOI"
+     ],
+     "say": "भुवनेश्वर कुमार का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2018-02-18-South Africa",
+   "auto": true
+  },
+  {
+   "id": "auto-kuldeep-t20i-5w24-20180703",
+   "topic": "Kuldeep Yadav 5/24 vs England 2018",
+   "date": "2018-07-03",
+   "format": "T20I",
+   "players": [
+    "Kuldeep Yadav"
+   ],
+   "keywords": [
+    "England",
+    "Kuldeep"
+   ],
+   "title": "5 wicket, 24 run: Kuldeep vs England 2018",
+   "summary": "3 Jul 2018, Old Trafford. Kuldeep Yadav ne England ke khilaaf T20I mein 24 run dekar 5 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1119543.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_2018"
+   ],
+   "verify": {
+    "both": [
+     "5/24",
+     "Kuldeep"
+    ]
+   },
+   "tags": [
+    "Kuldeep Yadav",
+    "Kuldeep Yadav 5/24",
+    "Kuldeep Yadav five wickets",
+    "India vs England 2018",
+    "T20I five wickets",
+    "कुलदीप यादव"
+   ],
+   "hashtags": [
+    "#KuldeepYadav",
+    "#TeamIndia"
+   ],
+   "badge": "5 WICKET",
+   "thumb": {
+    "top": "KULDEEP",
+    "big": "5/24",
+    "bottom": "vs ENG 2018"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ENGLAND KE KHILAAF",
+     "big": "5/24",
+     "sub": "KULDEEP YADAV • 2018",
+     "say": "5 विकेट, सिर्फ़ 24 रन देकर. कुलदीप यादव.",
+     "cap": "*5* wicket",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "3 JUL 2018",
+     "body": [
+      "OLD TRAFFORD",
+      "T20I: INDIA vs ENGLAND"
+     ],
+     "say": "3 जुलाई 2018. टी-ट्वेंटी मैच, सामने इंग्लैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "KULDEEP YADAV",
+     "big": "5",
+     "unit": "WICKET",
+     "sub": "24 run",
+     "say": "कुलदीप यादव ने 24 रन देकर 5 विकेट लिए.",
+     "cap": "*5* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "KULDEEP",
+      "AUR KOI"
+     ],
+     "say": "कुलदीप यादव का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2018-07-03-England",
+   "auto": true
+  },
+  {
+   "id": "auto-gaikwad-t20i-123-20231128",
+   "topic": "Ruturaj Gaikwad 123* vs Australia 2023",
+   "date": "2023-11-28",
+   "format": "T20I",
+   "players": [
+    "Ruturaj Gaikwad"
+   ],
+   "keywords": [
+    "Australia",
+    "Gaikwad"
+   ],
+   "title": "57 gend, 123* run: Gaikwad vs Australia 2023",
+   "summary": "28 Nov 2023, Barsapara Cricket Stadium, Guwahati. Ruturaj Gaikwad ne Australia ke khilaaf T20I mein 57 gend par 123* banaye. Natija: India haara.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1389393.html",
+    "https://en.wikipedia.org/wiki/Australian_cricket_team_in_India_in_2023–24"
+   ],
+   "verify": {
+    "both": [
+     "123",
+     "Gaikwad"
+    ],
+    "tour": [
+     "57"
+    ]
+   },
+   "tags": [
+    "Ruturaj Gaikwad",
+    "Ruturaj Gaikwad 123",
+    "Ruturaj Gaikwad century",
+    "India vs Australia 2023",
+    "T20I century",
+    "ऋतुराज गायकवाड़"
+   ],
+   "hashtags": [
+    "#RuturajGaikwad",
+    "#TeamIndia"
+   ],
+   "badge": "123* RUN",
+   "thumb": {
+    "top": "GAIKWAD",
+    "big": "123*",
+    "bottom": "vs AUS 2023"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "AUSTRALIA KE KHILAAF",
+     "big": "123*",
+     "sub": "RUTURAJ GAIKWAD • 2023",
+     "say": "ऑस्ट्रेलिया के ख़िलाफ़ 57 गेंदों में 123 रन. ऋतुराज गायकवाड़.",
+     "cap": "*123** run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "28 NOV 2023",
+     "body": [
+      "BARSAPARA CRICKET STADIUM, GUWAHAT",
+      "T20I: INDIA vs AUSTRALIA"
+     ],
+     "say": "28 नवंबर 2023. टी-ट्वेंटी मैच, सामने ऑस्ट्रेलिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "RUTURAJ GAIKWAD",
+     "big": "123*",
+     "unit": "NOT OUT",
+     "sub": "57 gend",
+     "say": "ऋतुराज गायकवाड़ ने 57 गेंदों में नाबाद 123 रन बनाए.",
+     "cap": "*57* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "216",
+     "unit": "",
+     "sub": "57 gend, 123* run",
+     "say": "स्ट्राइक रेट 216. यानी हर सौ गेंद पर 216 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "PAR INDIA HAARA"
+     ],
+     "say": "पर ये मैच भारत हार गया."
+    },
+    {
+     "type": "cta",
+     "question": "GAIKWAD KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "ऋतुराज गायकवाड़ की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2023-11-28-Australia",
+   "auto": true
   }
  ],
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }

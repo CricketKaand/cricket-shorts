@@ -1,126 +1,126 @@
 {
- "updated": "2026-12-27T06:48+00:00",
- "videos": 116,
+ "updated": "2026-12-28T07:39+00:00",
+ "videos": 123,
  "shorts": {
-  "mean_log_views": 5.109,
-  "n": 72,
-  "median_views": 390,
+  "mean_log_views": 5.069,
+  "n": 78,
+  "median_views": 377,
   "players": {
    "Rishabh Pant": {
     "n": 1,
-    "lift": -0.63
+    "lift": -0.623
    },
    "Shubman Gill": {
     "n": 7,
-    "lift": 0.118
+    "lift": 0.125
    },
    "Virat Kohli": {
     "n": 13,
-    "lift": 0.447
+    "lift": 0.444
    },
    "Hardik Pandya": {
     "n": 1,
-    "lift": -0.201
+    "lift": -0.194
    },
    "Suryakumar Yadav": {
     "n": 2,
-    "lift": -0.49
+    "lift": -0.479
    },
    "Akash Deep": {
     "n": 1,
-    "lift": -0.109
+    "lift": -0.103
    },
    "Sanju Samson": {
     "n": 1,
-    "lift": -0.411
+    "lift": -0.404
    },
    "Rohit Sharma": {
-    "n": 8,
-    "lift": 0.047
+    "n": 9,
+    "lift": -0.323
    },
    "Shreyas Iyer": {
     "n": 1,
-    "lift": -0.448
+    "lift": -0.441
    },
    "Jasprit Bumrah": {
     "n": 2,
-    "lift": -0.364
+    "lift": -0.353
    },
    "Yashasvi Jaiswal": {
     "n": 1,
-    "lift": 0.196
+    "lift": 0.203
    },
    "Ravichandran Ashwin": {
-    "n": 7,
-    "lift": 0.232
+    "n": 9,
+    "lift": 0.211
    },
    "Cheteshwar Pujara": {
     "n": 1,
-    "lift": -0.125
+    "lift": -0.118
    },
    "VVS Laxman": {
     "n": 1,
-    "lift": -0.387
+    "lift": -0.381
    },
    "Rahul Dravid": {
     "n": 2,
-    "lift": -0.221
+    "lift": -0.211
    },
    "Kapil Dev": {
     "n": 1,
-    "lift": 0.085
+    "lift": 0.092
    },
    "Mohinder Amarnath": {
     "n": 1,
-    "lift": 0.085
+    "lift": 0.092
    },
    "Sourav Ganguly": {
     "n": 1,
-    "lift": 0.11
+    "lift": 0.117
    },
    "Mohammed Siraj": {
     "n": 1,
-    "lift": -0.755
+    "lift": -0.749
    },
    "Sachin Tendulkar": {
     "n": 3,
-    "lift": -0.084
+    "lift": -0.072
    },
    "Abhishek Sharma": {
     "n": 1,
-    "lift": -0.265
+    "lift": -0.259
    },
    "Yuvraj Singh": {
     "n": 1,
-    "lift": -0.412
+    "lift": -0.406
    },
    "Chetan Sharma": {
     "n": 1,
-    "lift": -0.317
+    "lift": -0.312
    },
    "Virender Sehwag": {
     "n": 2,
-    "lift": 0.019
+    "lift": 0.028
    },
    "MS Dhoni": {
     "n": 4,
-    "lift": 0.082
+    "lift": 0.077
    },
    "Gautam Gambhir": {
     "n": 2,
-    "lift": -0.164
+    "lift": -0.157
    },
    "Sunil Gavaskar": {
-    "n": 1,
-    "lift": -0.25
+    "n": 2,
+    "lift": 0.137
    },
    "Harbhajan Singh": {
-    "n": 1,
-    "lift": -0.255
+    "n": 3,
+    "lift": 0.193
    },
    "Anil Kumble": {
     "n": 1,
-    "lift": -0.129
+    "lift": -0.126
    },
    "Karun Nair": {
     "n": 1,
@@ -128,120 +128,125 @@
    },
    "Ravindra Jadeja": {
     "n": 1,
-    "lift": 0.318
+    "lift": 0.316
    }
   },
   "format": {
    "TEST": {
-    "n": 29,
-    "lift": 0.136
+    "n": 34,
+    "lift": 0.231
    },
    "T20": {
     "n": 6,
-    "lift": -0.928
+    "lift": -0.912
    },
    "ODI": {
-    "n": 24,
-    "lift": 0.142
+    "n": 25,
+    "lift": -0.016
    }
   },
   "title_style": {
    "number-first": {
-    "n": 41,
-    "lift": 0.175
+    "n": 46,
+    "lift": 0.125
    },
    "name-first": {
-    "n": 31,
-    "lift": -0.226
+    "n": 32,
+    "lift": -0.176
    }
   },
   "palette": {},
   "font": {},
   "top": [
    {
+    "vid": "_8NJDQQlk_w",
+    "views": 957,
+    "title": "425 gend, 236* run: Gavaskar vs West Indies 1983"
+   },
+   {
     "vid": "26yFivAEukU",
-    "views": 1020,
+    "views": 1049,
     "title": "Teen ICC trophy, ek captain: Dhoni ka record"
    },
    {
     "vid": "y3HCf7cT4sY",
-    "views": 1010,
+    "views": 1011,
     "title": "India ne SL ko 30 run se haraya! 2nd T20I"
    },
    {
     "vid": "Wf9O0W_axd4",
-    "views": 1044,
+    "views": 1048,
     "title": "134 gend, 154* run: Kohli vs New Zealand 2016"
    },
    {
     "vid": "pgrOxlifwWw",
     "views": 1222,
     "title": "133 gend, 223* run: Gill vs West Indies 2026"
-   },
-   {
-    "vid": "b7V-0cmsXXE",
-    "views": 989,
-    "title": "157 gend, 172* run: Gill vs Sri Lanka 2026"
    }
   ]
  },
  "long": {
-  "mean_log_views": 3.171,
-  "n": 44,
+  "mean_log_views": 3.182,
+  "n": 45,
   "median_views": 53,
   "players": {},
   "format": {},
   "title_style": {
    "name-first": {
-    "n": 44,
+    "n": 45,
     "lift": 0.0
    }
   },
   "palette": {
    "dusk": {
     "n": 8,
-    "lift": -0.252
+    "lift": -0.275
    },
    "copper": {
     "n": 11,
-    "lift": 0.434
+    "lift": 0.393
    },
    "saffron": {
     "n": 3,
-    "lift": -0.133
+    "lift": -0.148
    },
    "maroon": {
     "n": 8,
-    "lift": -0.262
+    "lift": -0.288
    },
    "rust": {
     "n": 7,
-    "lift": -0.499
+    "lift": -0.522
    },
    "ember": {
-    "n": 7,
-    "lift": 0.536
+    "n": 8,
+    "lift": 0.619
    }
   },
   "font": {
    "BebasNeue-Regular.ttf": {
     "n": 17,
-    "lift": 0.071
+    "lift": 0.033
    },
    "Staatliches-Regular.ttf": {
     "n": 12,
-    "lift": -0.02
+    "lift": -0.048
    },
    "Anton-Regular.ttf": {
-    "n": 15,
-    "lift": -0.062
+    "n": 16,
+    "lift": 0.003
    }
   },
   "top": [
    {
     "vid": "7R9dbsa_cMY",
-    "views": 297,
+    "views": 364,
     "title": "Videsh mein India ke 8 sabse yaadgaar kaand | Top 8"
+   },
+   {
+    "vid": "Viqm7msKq3M",
+    "views": 131,
+    "title": "Rohit aur Kohli ke 7 sabse bade record | Top 7"
    },
    {
     "vid": "6t2SE823DeQ",
@@ -257,11 +262,6 @@
     "vid": "44uAsLUSh9E",
     "views": 197,
     "title": "ODI ke 8 sabse bade Indian score | Top 8 Cricket Kaand"
-   },
-   {
-    "vid": "TsUbMdsxTFM",
-    "views": 199,
-    "title": "India ke 10 sabse bade cricket kaand | Top 10"
    }
   ]
  }
