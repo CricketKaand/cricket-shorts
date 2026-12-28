@@ -12,3 +12,6 @@
 
 ## 2026-12-27
 - 3 new scene transitions: diamond iris, whip (motion-blur pan), cube (pseudo-3D turn) -> autopilot/gfx.py TRANSITIONS/_transition (11 total).
+
+## 2026-12-28
+- 3 new scene transitions: barn doors, clock (radial) wipe, rgbzoom (zoom punch + RGB split) -> autopilot/gfx.py TRANSITIONS/_transition (14 total).

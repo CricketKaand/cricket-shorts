@@ -28,7 +28,7 @@ PALETTES = [   # dark warm backgrounds, accent, accent2
 HEAD_FONTS = ["Anton-Regular.ttf", "BebasNeue-Regular.ttf", "Staatliches-Regular.ttf", "Bungee-Regular.ttf",
               "Righteous-Regular.ttf", "LuckiestGuy-Regular.ttf"]
 BG_KINDS = ["stripes", "grid3d", "rays", "dots", "bokeh", "waves"]      # owner 26 Dec 2026: more visuals, 2D/3D
-TRANSITIONS = ["flash", "wipe", "slide", "zoom", "circle", "glitch", "push_up", "shutter", "diamond", "whip", "cube"]
+TRANSITIONS = ["flash", "wipe", "slide", "zoom", "circle", "glitch", "push_up", "shutter", "diamond", "whip", "cube", "barn", "clock", "rgbzoom"]
 
 
 def gen_palette(hue):
@@ -559,6 +559,24 @@ class GfxRenderer:
                 f = Image.fromarray(cur).resize((W - x, H), Image.BILINEAR)
                 out[:, x:] = np.asarray(f)
             return out
+        if kind == "barn":          # barn doors: new scene opens from the centre line
+            w = int(W * e / 2); out = prev.copy()
+            if w > 0:
+                out[:, W // 2 - w:W // 2 + w] = cur[:, W // 2 - w:W // 2 + w]
+            return out
+        if kind == "clock":         # radial clock wipe
+            yy, xx = np.mgrid[:H, :W]
+            ang = (np.arctan2(xx - W / 2, -(yy - H / 2)) % (2 * math.pi)) / (2 * math.pi)
+            return np.where((ang < e)[..., None], cur, prev)
+        if kind == "rgbzoom":       # zoom punch with RGB channel split at the cut
+            base = prev if p < 0.5 else cur
+            z = 1 + 0.18 * math.sin(math.pi * p)
+            im = Image.fromarray(base).resize((int(W * z), int(H * z)), Image.BILINEAR)
+            x0, y0 = (im.width - W) // 2, (im.height - H) // 2
+            o = np.asarray(im.crop((x0, y0, x0 + W, y0 + H))).copy()
+            sh = int(16 * math.sin(math.pi * p))
+            o[..., 0] = np.roll(o[..., 0], sh, axis=1); o[..., 2] = np.roll(o[..., 2], -sh, axis=1)
+            return o
         a = cur.astype(np.int16) + int(90 * (1 - p))          # flash
         return np.clip(a, 0, 255).astype(np.uint8)
 
