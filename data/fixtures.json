@@ -1,21 +1,7 @@
 {
- "updated": "2026-12-27T14:45+05:30",
+ "updated": "2026-12-28T15:40+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
-  {
-   "id": 161260,
-   "desc": "3rd ODI",
-   "format": "ODI",
-   "series": "India tour of New Zealand 2026",
-   "start": 1794276000000,
-   "end": 1794304800000,
-   "team1": "New Zealand",
-   "team2": "India",
-   "venue": "Seddon Park",
-   "city": "Hamilton",
-   "state": "Complete",
-   "status": "Match abandoned due to rain (With toss)"
-  },
   {
    "id": 161271,
    "desc": "4th ODI",
@@ -153,8 +139,8 @@
    "team2": "Sri Lanka",
    "venue": "Maharashtra Cricket Association Stadium",
    "city": "Pune",
-   "state": "Preview",
-   "status": "Match starts at Dec 27, 13:30 GMT"
+   "state": "Complete",
+   "status": "India won by 17 runs"
   },
   {
    "id": 151679,
