@@ -1944,5 +1944,19 @@
    "layout": "centered_big",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-28",
+  "video": "auto-gill-t20i-126-20230201",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "staatliches_pop",
+   "background": "radial_streaks",
+   "transition": "slide_wipe",
+   "caption": "pop_bounce",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

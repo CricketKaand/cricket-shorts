@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "natwest2002",
-   "style": "cut_center",
-   "scheme": 4,
-   "font": "LuckiestGuy-Regular.ttf"
-  },
-  {
    "key": "auto-ashwin-test-6w41-20170304",
    "style": "slab",
    "scheme": 1,
@@ -179,6 +173,12 @@
    "style": "cut_center",
    "scheme": 4,
    "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-gill-t20i-126-20230201",
+   "style": "side",
+   "scheme": 1,
+   "font": "BebasNeue-Regular.ttf"
   }
  ]
 }

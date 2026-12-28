@@ -1222,5 +1222,16 @@
    "bg": "waves",
    "trans": "cube"
   }
+ },
+ {
+  "video": "auto-gill-t20i-126-20230201",
+  "look": {
+   "palette": "gen-045",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "c",
+   "bg": "grid3d",
+   "trans": "rgbzoom"
+  }
  }
 ]
