@@ -1233,5 +1233,27 @@
    "bg": "grid3d",
    "trans": "rgbzoom"
   }
+ },
+ {
+  "video": "auto-kuldeep-t20i-5w17-20231214",
+  "look": {
+   "palette": "gen-229",
+   "font": "LuckiestGuy-Regular.ttf",
+   "bars": "segment",
+   "align": "l",
+   "bg": "rays",
+   "trans": "push_up"
+  }
+ },
+ {
+  "video": "auto-harbhajan-test-7w62-20051218",
+  "look": {
+   "palette": "gen-162",
+   "font": "Righteous-Regular.ttf",
+   "bars": "round",
+   "align": "c",
+   "bg": "stripes",
+   "trans": "clock"
+  }
  }
 ]

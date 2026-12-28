@@ -1958,5 +1958,33 @@
    "layout": "split_left",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "video": "auto-kuldeep-t20i-5w17-20231214",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bebas_poppins",
+   "background": "grid_scan",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
+  }
+ },
+ {
+  "date": "2026-12-29",
+  "video": "auto-harbhajan-test-7w62-20051218",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "luckiest_mont",
+   "background": "bokeh_drift",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

@@ -4290,5 +4290,33 @@
    "https://www.espncricinfo.com/matches/engine/match/1348651.html",
    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2022–23"
   ]
+ },
+ {
+  "video_id": "HWGYZtG0PuE",
+  "id": "auto-harbhajan-test-7w62-20051218",
+  "slot": "facts13",
+  "title": "Harbhajan ke 7/62: Sri Lanka ke khilaaf Test 2005",
+  "uploaded_at": "2026-12-29T03:16+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 23.0,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "luckiest_mont",
+   "background": "bokeh_drift",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:gen-162/Righteous-Regular.ttf/round/c/stripes/clock",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Harbhajan_Singh",
+   "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2005–06"
+  ]
  }
 ]
