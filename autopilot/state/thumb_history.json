@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-ashwin-test-6w55-20161209",
-   "style": "slab",
-   "scheme": 4,
-   "font": "Bungee-Regular.ttf"
-  },
-  {
    "key": "auto-tendulkar-test-248-20041210",
    "style": "cut_center",
    "scheme": 5,
@@ -179,6 +173,12 @@
    "style": "band",
    "scheme": 1,
    "font": "LuckiestGuy-Regular.ttf"
+  },
+  {
+   "key": "auto-kishan-t20i-103-20260131",
+   "style": "split",
+   "scheme": 0,
+   "font": "Staatliches-Regular.ttf"
   }
  ]
 }

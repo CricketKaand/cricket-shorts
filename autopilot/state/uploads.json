@@ -4447,5 +4447,33 @@
    "https://www.espncricinfo.com/matches/engine/match/1449303.html",
    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_2024–25"
   ]
+ },
+ {
+  "video_id": "4neuNPgbL08",
+  "id": "auto-kishan-t20i-103-20260131",
+  "slot": "facts13",
+  "title": "43 gend, 103 run: Kishan vs New Zealand 2026",
+  "uploaded_at": "2026-12-30T03:32+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 24.8,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "luckiest_mont",
+   "background": "bokeh_drift",
+   "transition": "whip_pan",
+   "caption": "underline_sweep",
+   "caption_pos": "top_band",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:gen-045/Bungee-Regular.ttf/round/l/stripes/rgbzoom",
+  "photos": [],
+  "sources": [
+   "https://www.espncricinfo.com/matches/engine/match/1490238.html",
+   "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2025–26"
+  ]
  }
 ]

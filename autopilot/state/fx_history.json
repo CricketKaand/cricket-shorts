@@ -483,5 +483,10 @@
   "date": "2026-12-29",
   "video": "auto-tilak-t20i-107-20241113",
   "photo_fx": "shape_mask"
+ },
+ {
+  "date": "2026-12-30",
+  "video": "auto-kishan-t20i-103-20260131",
+  "photo_fx": "cutout_parallax"
  }
 ]

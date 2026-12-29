@@ -1299,5 +1299,16 @@
    "bg": "dots",
    "trans": "clock"
   }
+ },
+ {
+  "video": "auto-kishan-t20i-103-20260131",
+  "look": {
+   "palette": "gen-045",
+   "font": "Bungee-Regular.ttf",
+   "bars": "round",
+   "align": "l",
+   "bg": "stripes",
+   "trans": "rgbzoom"
+  }
  }
 ]
