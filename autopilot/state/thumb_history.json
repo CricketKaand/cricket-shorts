@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-ashwin-test-6w41-20170304",
-   "style": "bold",
-   "scheme": 2,
-   "font": "Anton-Regular.ttf"
-  },
-  {
    "key": "long-rohit-kohli-2026-12-26",
    "style": "fullbleed",
    "scheme": 3,
@@ -179,6 +173,12 @@
    "style": "side",
    "scheme": 0,
    "font": "Staatliches-Regular.ttf"
+  },
+  {
+   "key": "auto-tilak-t20i-107-20241113",
+   "style": "fullbleed",
+   "scheme": 2,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }
