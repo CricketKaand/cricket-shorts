@@ -4419,5 +4419,33 @@
    "https://www.espncricinfo.com/matches/engine/match/1348642.html",
    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2022–23"
   ]
+ },
+ {
+  "video_id": "39nCwcSi1GU",
+  "id": "auto-tilak-t20i-107-20241113",
+  "slot": "facts13",
+  "title": "56 gend, 107* run: Tilak vs South Africa 2024",
+  "uploaded_at": "2026-12-30T00:37+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 25.5,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "anton_mont",
+   "background": "halftone_dots",
+   "transition": "rgb_glitch",
+   "caption": "pop_bounce",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:gen-100/Righteous-Regular.ttf/segment/c/dots/clock",
+  "photos": [],
+  "sources": [
+   "https://www.espncricinfo.com/matches/engine/match/1449303.html",
+   "https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_2024–25"
+  ]
  }
 ]
