@@ -15,3 +15,6 @@
 
 ## 2026-12-28
 - 3 new scene transitions: barn doors, clock (radial) wipe, rgbzoom (zoom punch + RGB split) -> autopilot/gfx.py TRANSITIONS/_transition (14 total).
+
+## 2026-12-29
+- 3 new scene transitions: venetian blinds, pixelate mosaic, spin (rotate+zoom swirl) -> autopilot/gfx.py TRANSITIONS/_transition (17 total).

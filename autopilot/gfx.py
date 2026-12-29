@@ -28,7 +28,7 @@ PALETTES = [   # dark warm backgrounds, accent, accent2
 HEAD_FONTS = ["Anton-Regular.ttf", "BebasNeue-Regular.ttf", "Staatliches-Regular.ttf", "Bungee-Regular.ttf",
               "Righteous-Regular.ttf", "LuckiestGuy-Regular.ttf"]
 BG_KINDS = ["stripes", "grid3d", "rays", "dots", "bokeh", "waves"]      # owner 26 Dec 2026: more visuals, 2D/3D
-TRANSITIONS = ["flash", "wipe", "slide", "zoom", "circle", "glitch", "push_up", "shutter", "diamond", "whip", "cube", "barn", "clock", "rgbzoom"]
+TRANSITIONS = ["flash", "wipe", "slide", "zoom", "circle", "glitch", "push_up", "shutter", "diamond", "whip", "cube", "barn", "clock", "rgbzoom", "blinds", "pixelate", "spin"]
 
 
 def gen_palette(hue):
@@ -577,6 +577,22 @@ class GfxRenderer:
             sh = int(16 * math.sin(math.pi * p))
             o[..., 0] = np.roll(o[..., 0], sh, axis=1); o[..., 2] = np.roll(o[..., 2], -sh, axis=1)
             return o
+        if kind == "blinds":        # venetian blinds: 8 horizontal slats open
+            n = 8; sh = H / n
+            m = ((np.arange(H)[:, None] % sh) / sh) < e
+            return np.where(np.broadcast_to(m, (H, W))[..., None], cur, prev)
+        if kind == "pixelate":      # mosaic: pixelate out of prev, resolve into cur
+            base = prev if p < 0.5 else cur
+            k = max(1, int(1 + 46 * math.sin(math.pi * p)))
+            im = Image.fromarray(base).resize((max(1, W // k), max(1, H // k)), Image.BILINEAR).resize((W, H), Image.NEAREST)
+            return np.asarray(im)
+        if kind == "spin":          # rotate + zoom swirl into the next scene
+            base = prev if p < 0.5 else cur
+            ang = 14 * math.sin(math.pi * p) * (1 if p < 0.5 else -1)
+            z = 1 + 0.3 * math.sin(math.pi * p)
+            im = Image.fromarray(base).rotate(ang, Image.BILINEAR, expand=False).resize((int(W * z), int(H * z)), Image.BILINEAR)
+            x0, y0 = (im.width - W) // 2, (im.height - H) // 2
+            return np.asarray(im.crop((x0, y0, x0 + W, y0 + H)))
         a = cur.astype(np.int16) + int(90 * (1 - p))          # flash
         return np.clip(a, 0, 255).astype(np.uint8)
 
