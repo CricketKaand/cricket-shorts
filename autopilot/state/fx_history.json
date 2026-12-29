@@ -488,5 +488,10 @@
   "date": "2026-12-30",
   "video": "auto-kishan-t20i-103-20260131",
   "photo_fx": "cutout_parallax"
+ },
+ {
+  "date": "2026-12-30",
+  "video": "auto-ganguly-test-239-20071208",
+  "photo_fx": "shape_mask"
  }
 ]

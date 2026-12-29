@@ -1,24 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-tendulkar-test-248-20041210",
-   "style": "cut_center",
-   "scheme": 5,
-   "font": "LuckiestGuy-Regular.ttf"
-  },
-  {
-   "key": "gavaskar774",
-   "style": "cut_right",
-   "scheme": 3,
-   "font": "Anton-Regular.ttf"
-  },
-  {
-   "key": "auto-harbhajan-test-7w87-20041128",
-   "style": "cut_center",
-   "scheme": 0,
-   "font": "Bungee-Regular.ttf"
-  },
-  {
    "key": "gavaskar774",
    "style": "cut_center",
    "scheme": 5,
@@ -179,6 +161,24 @@
    "style": "split",
    "scheme": 0,
    "font": "Staatliches-Regular.ttf"
+  },
+  {
+   "key": "auto-kuldeep-t20i-5w17-20231214",
+   "style": "slab",
+   "scheme": 4,
+   "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-kuldeep-t20i-5w24-20180703",
+   "style": "stat",
+   "scheme": 2,
+   "font": "BebasNeue-Regular.ttf"
+  },
+  {
+   "key": "auto-ganguly-test-239-20071208",
+   "style": "cut_right",
+   "scheme": 1,
+   "font": "LuckiestGuy-Regular.ttf"
   }
  ]
 }

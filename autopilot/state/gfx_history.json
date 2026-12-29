@@ -1310,5 +1310,16 @@
    "bg": "stripes",
    "trans": "rgbzoom"
   }
+ },
+ {
+  "video": "auto-ganguly-test-239-20071208",
+  "look": {
+   "palette": "gen-202",
+   "font": "LuckiestGuy-Regular.ttf",
+   "bars": "sharp",
+   "align": "c",
+   "bg": "bokeh",
+   "trans": "pixelate"
+  }
  }
 ]
