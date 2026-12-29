@@ -4391,5 +4391,33 @@
    "https://en.wikipedia.org/wiki/Shubman_Gill",
    "https://www.bbc.com/sport/cricket/articles/cew04pz7kdro"
   ]
+ },
+ {
+  "video_id": "NZmw03QpCro",
+  "id": "auto-surya-t20i-112-20230107",
+  "slot": "facts13",
+  "title": "51 gend, 112* run: Surya vs Sri Lanka 2023",
+  "uploaded_at": "2026-12-29T08:48+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 25.3,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "bungee_mont",
+   "background": "pitch_stripes",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  },
+  "photo_fx": "gfx:gen-313/Bungee-Regular.ttf/round/l/bokeh/barn",
+  "photos": [],
+  "sources": [
+   "https://www.espncricinfo.com/matches/engine/match/1348642.html",
+   "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2022–23"
+  ]
  }
 ]

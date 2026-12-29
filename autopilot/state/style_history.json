@@ -2014,5 +2014,19 @@
    "layout": "centered_big",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "video": "auto-surya-t20i-112-20230107",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "bungee_mont",
+   "background": "pitch_stripes",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

@@ -1277,5 +1277,16 @@
    "bg": "rays",
    "trans": "push_up"
   }
+ },
+ {
+  "video": "auto-surya-t20i-112-20230107",
+  "look": {
+   "palette": "gen-313",
+   "font": "Bungee-Regular.ttf",
+   "bars": "round",
+   "align": "l",
+   "bg": "bokeh",
+   "trans": "barn"
+  }
  }
 ]

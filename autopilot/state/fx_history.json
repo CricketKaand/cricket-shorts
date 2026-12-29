@@ -473,5 +473,10 @@
   "date": "2026-12-29",
   "video": "auto-kuldeep-t20i-5w24-20180703",
   "photo_fx": "shape_mask"
+ },
+ {
+  "date": "2026-12-29",
+  "video": "auto-surya-t20i-112-20230107",
+  "photo_fx": "split_screen"
  }
 ]
