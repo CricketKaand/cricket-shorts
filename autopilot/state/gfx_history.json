@@ -1312,14 +1312,14 @@
   }
  },
  {
-  "video": "auto-ganguly-test-239-20071208",
+  "video": "long-odi-big-scores-2026-12-30",
   "look": {
-   "palette": "gen-202",
-   "font": "LuckiestGuy-Regular.ttf",
-   "bars": "sharp",
-   "align": "c",
-   "bg": "bokeh",
-   "trans": "pixelate"
+   "palette": "gen-220",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "segment",
+   "align": "l",
+   "bg": "dots",
+   "trans": "glitch"
   }
  }
 ]

@@ -2059,16 +2059,16 @@
  },
  {
   "date": "2026-12-30",
-  "video": "auto-ganguly-test-239-20071208",
+  "video": "long-odi-big-scores-2026-12-30",
   "style": {
-   "theme": "crimson_night",
-   "fonts": "staatliches_pop",
-   "background": "diagonal_bands",
-   "transition": "rgb_glitch",
-   "caption": "neon_glow",
-   "caption_pos": "lower_third",
-   "layout": "card_stack",
-   "music": "cm_ab_eb_bb_86"
+   "theme": "charcoal_lime",
+   "fonts": "bungee_mont",
+   "background": "grid_scan",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "dm_bb_f_c_92"
   }
  }
 ]

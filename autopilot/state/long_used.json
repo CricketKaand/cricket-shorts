@@ -1,19 +1,19 @@
 {
  "odi-big-scores": {
-  "date": "2026-12-19",
-  "video_id": "6t2SE823DeQ",
+  "date": "2026-12-30",
+  "video_id": "mhfXzhlyGN4",
   "facts": [
    "rohit264",
    "sehwag219",
    "rohit208",
    "sachin200",
    "gill208",
-   "kapil175",
    "ganguly183",
-   "dhoni183"
+   "dhoni183",
+   "kapil175"
   ],
-  "top": "dhoni183",
-  "backfilled": true
+  "top": "kapil175",
+  "thumb_style": "cut_center"
  },
  "bowling-kaand": {
   "date": "2026-12-23",
