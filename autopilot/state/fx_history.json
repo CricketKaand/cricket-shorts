@@ -478,5 +478,10 @@
   "date": "2026-12-29",
   "video": "auto-surya-t20i-112-20230107",
   "photo_fx": "split_screen"
+ },
+ {
+  "date": "2026-12-29",
+  "video": "auto-tilak-t20i-107-20241113",
+  "photo_fx": "shape_mask"
  }
 ]

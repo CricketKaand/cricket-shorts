@@ -1288,5 +1288,16 @@
    "bg": "bokeh",
    "trans": "barn"
   }
+ },
+ {
+  "video": "auto-tilak-t20i-107-20241113",
+  "look": {
+   "palette": "gen-100",
+   "font": "Righteous-Regular.ttf",
+   "bars": "segment",
+   "align": "c",
+   "bg": "dots",
+   "trans": "clock"
+  }
  }
 ]

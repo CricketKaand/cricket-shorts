@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-rohit-odi-152-20181021",
-   "style": "band",
-   "scheme": 1,
-   "font": "Bungee-Regular.ttf"
-  },
-  {
    "key": "auto-ashwin-test-6w41-20170304",
    "style": "bold",
    "scheme": 2,
@@ -179,6 +173,12 @@
    "style": "slab",
    "scheme": 1,
    "font": "LuckiestGuy-Regular.ttf"
+  },
+  {
+   "key": "auto-tilak-t20i-107-20241113",
+   "style": "side",
+   "scheme": 0,
+   "font": "Staatliches-Regular.ttf"
   }
  ]
 }
