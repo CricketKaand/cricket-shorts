@@ -2003,16 +2003,16 @@
  },
  {
   "date": "2026-12-29",
-  "video": "long-auto-mix2-2026w53-2026-12-29",
+  "video": "auto-kuldeep-t20i-5w24-20180703",
   "style": {
-   "theme": "crimson_night",
+   "theme": "charcoal_lime",
    "fonts": "bebas_poppins",
    "background": "diagonal_bands",
-   "transition": "rgb_glitch",
+   "transition": "zoom_punch",
    "caption": "neon_glow",
-   "caption_pos": "lower_third",
-   "layout": "split_left",
-   "music": "am_f_c_g_100"
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "dm_bb_f_c_92"
   }
  }
 ]

@@ -1268,14 +1268,14 @@
   }
  },
  {
-  "video": "long-auto-mix2-2026w53-2026-12-29",
+  "video": "auto-kuldeep-t20i-5w24-20180703",
   "look": {
    "palette": "gen-270",
-   "font": "Bungee-Regular.ttf",
-   "bars": "round",
-   "align": "l",
-   "bg": "bokeh",
-   "trans": "rgbzoom"
+   "font": "Righteous-Regular.ttf",
+   "bars": "sharp",
+   "align": "c",
+   "bg": "rays",
+   "trans": "push_up"
   }
  }
 ]

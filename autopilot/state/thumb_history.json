@@ -1,18 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-ashwin-test-7w103-20130222",
-   "style": "bold",
-   "scheme": 2,
-   "font": "BebasNeue-Regular.ttf"
-  },
-  {
-   "key": "auto-ashwin-test-6w41-20170304",
-   "style": "slab",
-   "scheme": 1,
-   "font": "Bungee-Regular.ttf"
-  },
-  {
    "key": "auto-ashwin-test-6w41-20170304",
    "style": "stat",
    "scheme": 3,
@@ -175,9 +163,21 @@
    "font": "Staatliches-Regular.ttf"
   },
   {
-   "key": "long-auto-mix2-2026w53-2026-12-29",
-   "style": "split",
-   "scheme": 2,
+   "key": "auto-kuldeep-t20i-5w17-20231214",
+   "style": "slab",
+   "scheme": 3,
+   "font": "BebasNeue-Regular.ttf"
+  },
+  {
+   "key": "gavaskar774",
+   "style": "cut_center",
+   "scheme": 5,
+   "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-kuldeep-t20i-5w24-20180703",
+   "style": "bold",
+   "scheme": 1,
    "font": "Bungee-Regular.ttf"
   }
  ]
