@@ -1986,5 +1986,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2026-12-29",
+  "video": "auto-bhuvneshwar-t20i-5w24-20180218",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "bungee_mont",
+   "background": "halftone_dots",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

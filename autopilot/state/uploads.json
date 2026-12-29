@@ -4318,5 +4318,33 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Harbhajan_Singh",
    "https://en.wikipedia.org/wiki/Sri_Lankan_cricket_team_in_India_in_2005–06"
   ]
+ },
+ {
+  "video_id": "Fn7OS3Bwhbk",
+  "id": "auto-bhuvneshwar-t20i-5w24-20180218",
+  "slot": "facts13",
+  "title": "5 wicket, 24 run: Bhuvneshwar vs South Africa 2018",
+  "uploaded_at": "2026-12-29T05:55+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 19.5,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "bungee_mont",
+   "background": "halftone_dots",
+   "transition": "flash_cut",
+   "caption": "typewriter",
+   "caption_pos": "top_band",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:gen-002/Anton-Regular.ttf/segment/l/waves/flash",
+  "photos": [],
+  "sources": [
+   "https://www.espncricinfo.com/matches/engine/match/1122285.html",
+   "https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_2017–18"
+  ]
  }
 ]

@@ -1255,5 +1255,16 @@
    "bg": "stripes",
    "trans": "clock"
   }
+ },
+ {
+  "video": "auto-bhuvneshwar-t20i-5w24-20180218",
+  "look": {
+   "palette": "gen-002",
+   "font": "Anton-Regular.ttf",
+   "bars": "segment",
+   "align": "l",
+   "bg": "waves",
+   "trans": "flash"
+  }
  }
 ]
