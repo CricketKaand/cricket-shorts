@@ -7062,8 +7062,432 @@
    ],
    "group": "2023-11-28-Australia",
    "auto": true
+  },
+  {
+   "id": "auto-rohit-t20i-111-20181106",
+   "topic": "Rohit Sharma 111* vs West Indies 2018",
+   "date": "2018-11-06",
+   "format": "T20I",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "West Indies",
+    "Rohit"
+   ],
+   "title": "61 gend, 111* run: Rohit vs West Indies 2018",
+   "summary": "6 Nov 2018, Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium. Rohit Sharma ne West Indies ke khilaaf T20I mein 61 gend par 111* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1157760.html",
+    "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2018"
+   ],
+   "verify": {
+    "both": [
+     "111",
+     "Rohit"
+    ],
+    "tour": [
+     "61"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit Sharma 111",
+    "Rohit Sharma century",
+    "India vs West Indies 2018",
+    "T20I century",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#TeamIndia"
+   ],
+   "badge": "111* RUN",
+   "thumb": {
+    "top": "ROHIT",
+    "big": "111*",
+    "bottom": "vs WI 2018"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "WEST INDIES KE KHILAAF",
+     "big": "111*",
+     "sub": "ROHIT SHARMA • 2018",
+     "say": "वेस्ट इंडीज़ के ख़िलाफ़ 61 गेंदों में 111 रन. रोहित शर्मा.",
+     "cap": "*111** run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "6 NOV 2018",
+     "body": [
+      "BHARAT RATNA SHRI ATAL BIHARI VAJP",
+      "T20I: INDIA vs WEST INDIES"
+     ],
+     "say": "6 नवंबर 2018. टी-ट्वेंटी मैच, सामने वेस्ट इंडीज़."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "111*",
+     "unit": "NOT OUT",
+     "sub": "61 gend",
+     "say": "रोहित शर्मा ने 61 गेंदों में नाबाद 111 रन बनाए.",
+     "cap": "*61* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "182",
+     "unit": "",
+     "sub": "61 gend, 111* run",
+     "say": "स्ट्राइक रेट 182. यानी हर सौ गेंद पर 182 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "ROHIT KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "रोहित शर्मा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2018-11-06-West Indies",
+   "auto": true
+  },
+  {
+   "id": "auto-kishan-t20i-103-20260131",
+   "topic": "Ishan Kishan 103 vs New Zealand 2026",
+   "date": "2026-01-31",
+   "format": "T20I",
+   "players": [
+    "Ishan Kishan"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Kishan"
+   ],
+   "title": "43 gend, 103 run: Kishan vs New Zealand 2026",
+   "summary": "31 Jan 2026, Greenfield International Stadium, Thiruvananthapuram. Ishan Kishan ne New Zealand ke khilaaf T20I mein 43 gend par 103 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1490238.html",
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2025–26"
+   ],
+   "verify": {
+    "both": [
+     "103",
+     "Kishan"
+    ],
+    "tour": [
+     "43"
+    ]
+   },
+   "tags": [
+    "Ishan Kishan",
+    "Ishan Kishan 103",
+    "Ishan Kishan century",
+    "India vs New Zealand 2026",
+    "T20I century",
+    "ईशान किशन"
+   ],
+   "hashtags": [
+    "#IshanKishan",
+    "#TeamIndia"
+   ],
+   "badge": "103 RUN",
+   "thumb": {
+    "top": "KISHAN",
+    "big": "103",
+    "bottom": "vs NZ 2026"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "103",
+     "sub": "ISHAN KISHAN • 2026",
+     "say": "न्यूज़ीलैंड के ख़िलाफ़ 43 गेंदों में 103 रन. ईशान किशन.",
+     "cap": "*103* run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "31 JAN 2026",
+     "body": [
+      "GREENFIELD INTERNATIONAL STADIUM, ",
+      "T20I: INDIA vs NEW ZEALAND"
+     ],
+     "say": "31 जनवरी 2026. टी-ट्वेंटी मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "ISHAN KISHAN",
+     "big": "103",
+     "unit": "RUN",
+     "sub": "43 gend",
+     "say": "ईशान किशन ने 43 गेंदों में 103 रन बनाए.",
+     "cap": "*43* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "240",
+     "unit": "",
+     "sub": "43 gend, 103 run",
+     "say": "स्ट्राइक रेट 240. यानी हर सौ गेंद पर 240 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "KISHAN KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "ईशान किशन की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2026-01-31-New Zealand",
+   "auto": true
+  },
+  {
+   "id": "auto-tilak-t20i-107-20241113",
+   "topic": "Tilak Varma 107* vs South Africa 2024",
+   "date": "2024-11-13",
+   "format": "T20I",
+   "players": [
+    "Tilak Varma"
+   ],
+   "keywords": [
+    "South Africa",
+    "Tilak"
+   ],
+   "title": "56 gend, 107* run: Tilak vs South Africa 2024",
+   "summary": "13 Nov 2024, SuperSport Park, Centurion. Tilak Varma ne South Africa ke khilaaf T20I mein 56 gend par 107* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1449303.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_2024–25"
+   ],
+   "verify": {
+    "both": [
+     "107",
+     "Tilak"
+    ],
+    "tour": [
+     "56"
+    ]
+   },
+   "tags": [
+    "Tilak Varma",
+    "Tilak Varma 107",
+    "Tilak Varma century",
+    "India vs South Africa 2024",
+    "T20I century",
+    "तिलक वर्मा"
+   ],
+   "hashtags": [
+    "#TilakVarma",
+    "#TeamIndia"
+   ],
+   "badge": "107* RUN",
+   "thumb": {
+    "top": "TILAK",
+    "big": "107*",
+    "bottom": "vs SA 2024"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SOUTH AFRICA KE KHILAAF",
+     "big": "107*",
+     "sub": "TILAK VARMA • 2024",
+     "say": "साउथ अफ़्रीका के ख़िलाफ़ 56 गेंदों में 107 रन. तिलक वर्मा.",
+     "cap": "*107** run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "13 NOV 2024",
+     "body": [
+      "SUPERSPORT PARK, CENTURION",
+      "T20I: INDIA vs SOUTH AFRICA"
+     ],
+     "say": "13 नवंबर 2024. टी-ट्वेंटी मैच, सामने साउथ अफ़्रीका."
+    },
+    {
+     "type": "stat",
+     "kicker": "TILAK VARMA",
+     "big": "107*",
+     "unit": "NOT OUT",
+     "sub": "56 gend",
+     "say": "तिलक वर्मा ने 56 गेंदों में नाबाद 107 रन बनाए.",
+     "cap": "*56* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "191",
+     "unit": "",
+     "sub": "56 gend, 107* run",
+     "say": "स्ट्राइक रेट 191. यानी हर सौ गेंद पर 191 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "TILAK KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "तिलक वर्मा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2024-11-13-South Africa",
+   "auto": true
+  },
+  {
+   "id": "auto-samson-t20i-107-20241108",
+   "topic": "Sanju Samson 107 vs South Africa 2024",
+   "date": "2024-11-08",
+   "format": "T20I",
+   "players": [
+    "Sanju Samson"
+   ],
+   "keywords": [
+    "South Africa",
+    "Samson"
+   ],
+   "title": "50 gend, 107 run: Samson vs South Africa 2024",
+   "summary": "8 Nov 2024, Kingsmead, Durban. Sanju Samson ne South Africa ke khilaaf T20I mein 50 gend par 107 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1449301.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_2024–25"
+   ],
+   "verify": {
+    "both": [
+     "107",
+     "Samson"
+    ],
+    "tour": [
+     "50"
+    ]
+   },
+   "tags": [
+    "Sanju Samson",
+    "Sanju Samson 107",
+    "Sanju Samson century",
+    "India vs South Africa 2024",
+    "T20I century",
+    "संजू सैमसन"
+   ],
+   "hashtags": [
+    "#SanjuSamson",
+    "#TeamIndia"
+   ],
+   "badge": "107 RUN",
+   "thumb": {
+    "top": "SAMSON",
+    "big": "107",
+    "bottom": "vs SA 2024"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "SOUTH AFRICA KE KHILAAF",
+     "big": "107",
+     "sub": "SANJU SAMSON • 2024",
+     "say": "साउथ अफ़्रीका के ख़िलाफ़ 50 गेंदों में 107 रन. संजू सैमसन.",
+     "cap": "*107* run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "8 NOV 2024",
+     "body": [
+      "KINGSMEAD, DURBAN",
+      "T20I: INDIA vs SOUTH AFRICA"
+     ],
+     "say": "8 नवंबर 2024. टी-ट्वेंटी मैच, सामने साउथ अफ़्रीका."
+    },
+    {
+     "type": "stat",
+     "kicker": "SANJU SAMSON",
+     "big": "107",
+     "unit": "RUN",
+     "sub": "50 gend",
+     "say": "संजू सैमसन ने 50 गेंदों में 107 रन बनाए.",
+     "cap": "*50* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "214",
+     "unit": "",
+     "sub": "50 gend, 107 run",
+     "say": "स्ट्राइक रेट 214. यानी हर सौ गेंद पर 214 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "SAMSON KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "संजू सैमसन की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2024-11-08-South Africa",
+   "auto": true
   }
  ],
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }
