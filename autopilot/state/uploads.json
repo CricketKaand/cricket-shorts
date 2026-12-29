@@ -4346,5 +4346,50 @@
    "https://www.espncricinfo.com/matches/engine/match/1122285.html",
    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_2017–18"
   ]
+ },
+ {
+  "video_id": "jffzghdYHYs",
+  "id": "long-auto-mix2-2026w53-2026-12-29",
+  "slot": "long-am",
+  "title": "Team India ke 10 records jo aaj bhi zinda hain | Top 10",
+  "uploaded_at": "2026-12-29T06:29+05:30",
+  "publish_at": "2026-12-29T03:00:00Z",
+  "privacy": "private",
+  "thumb": "ok",
+  "duration": 251.2,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "music": "am_f_c_g_100",
+   "palette": "gen-270",
+   "font": "Bungee-Regular.ttf",
+   "bars": "round",
+   "align": "l",
+   "bg": "bokeh",
+   "trans": "rgbzoom"
+  },
+  "photo_fx": "gfx-long",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sachin_Tendulkar",
+   "https://www.indiatoday.in/sports/story/sachin-tendulkar-birthday-turns-46-1508795-2019-04-24",
+   "https://en.wikipedia.org/wiki/Harbhajan_Singh",
+   "http://news.bbc.co.uk/sport2/hi/in_depth/2001/india_v_australia/1214424.stm",
+   "https://en.wikipedia.org/wiki/Cheteshwar_Pujara",
+   "https://www.thehindu.com/sport/cricket/cheteshwar-pujara-announces-retirement-from-all-forms-of-cricket/article69970995.ece",
+   "https://en.wikipedia.org/wiki/2011_Cricket_World_Cup_final",
+   "https://www.hindustantimes.com/cricket/yuvraj-player-of-the-tournament-dhoni-man-of-the-match-of-wc-final/story-8ll0UfgXUaIUtVeIrJMOIM.html",
+   "https://en.wikipedia.org/wiki/2023_Asia_Cup_final",
+   "https://www.bbc.com/sport/cricket/66837123",
+   "https://en.wikipedia.org/wiki/Bangladeshi_cricket_team_in_India_in_2024",
+   "https://www.cricbuzz.com/cricket-news/131989/samsons-maiden-t20i-ton-powers-indias-series-sweeping-win",
+   "https://en.wikipedia.org/wiki/2024_ICC_Men%27s_T20_World_Cup_final",
+   "https://www.bbc.com/sport/cricket/articles/cye0g5l2d5xo",
+   "https://en.wikipedia.org/wiki/Sunil_Gavaskar",
+   "https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_1970%E2%80%9371",
+   "https://en.wikipedia.org/wiki/1983_Cricket_World_Cup_final",
+   "https://www.icc-cricket.com/news/1983-crickets-greatest-underdog-story-scripted-by-kapils-devils",
+   "https://en.wikipedia.org/wiki/Shubman_Gill",
+   "https://www.bbc.com/sport/cricket/articles/cew04pz7kdro"
+  ]
  }
 ]

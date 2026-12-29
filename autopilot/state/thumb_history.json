@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "dhoni3icc",
-   "style": "cut_right",
-   "scheme": 5,
-   "font": "Anton-Regular.ttf"
-  },
-  {
    "key": "auto-ashwin-test-7w103-20130222",
    "style": "bold",
    "scheme": 2,
@@ -179,6 +173,12 @@
    "style": "stat",
    "scheme": 1,
    "font": "Staatliches-Regular.ttf"
+  },
+  {
+   "key": "long-auto-mix2-2026w53-2026-12-29",
+   "style": "split",
+   "scheme": 2,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }
