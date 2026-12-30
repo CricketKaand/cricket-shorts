@@ -1343,5 +1343,16 @@
    "bg": "rays",
    "trans": "glitch"
   }
+ },
+ {
+  "video": "auto-rahul-t20i-101-20180703",
+  "look": {
+   "palette": "gen-356",
+   "font": "LuckiestGuy-Regular.ttf",
+   "bars": "segment",
+   "align": "c",
+   "bg": "dots",
+   "trans": "shutter"
+  }
  }
 ]

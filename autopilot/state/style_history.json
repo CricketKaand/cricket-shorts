@@ -2098,5 +2098,19 @@
    "layout": "card_stack",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "video": "auto-rahul-t20i-101-20180703",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "righteous_bebas",
+   "background": "radial_streaks",
+   "transition": "flash_cut",
+   "caption": "neon_glow",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]
