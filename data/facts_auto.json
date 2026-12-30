@@ -7486,8 +7486,326 @@
    ],
    "group": "2024-11-08-South Africa",
    "auto": true
+  },
+  {
+   "id": "auto-rahul-t20i-101-20180703",
+   "topic": "KL Rahul 101* vs England 2018",
+   "date": "2018-07-03",
+   "format": "T20I",
+   "players": [
+    "KL Rahul"
+   ],
+   "keywords": [
+    "England",
+    "Rahul"
+   ],
+   "title": "54 gend, 101* run: Rahul vs England 2018",
+   "summary": "3 Jul 2018, Old Trafford. KL Rahul ne England ke khilaaf T20I mein 54 gend par 101* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1119543.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_2018"
+   ],
+   "verify": {
+    "both": [
+     "101",
+     "Rahul"
+    ],
+    "tour": [
+     "54"
+    ]
+   },
+   "tags": [
+    "KL Rahul",
+    "KL Rahul 101",
+    "KL Rahul century",
+    "India vs England 2018",
+    "T20I century",
+    "के एल राहुल"
+   ],
+   "hashtags": [
+    "#KLRahul",
+    "#TeamIndia"
+   ],
+   "badge": "101* RUN",
+   "thumb": {
+    "top": "RAHUL",
+    "big": "101*",
+    "bottom": "vs ENG 2018"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ENGLAND KE KHILAAF",
+     "big": "101*",
+     "sub": "KL RAHUL • 2018",
+     "say": "इंग्लैंड के ख़िलाफ़ 54 गेंदों में 101 रन. के एल राहुल.",
+     "cap": "*101** run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "3 JUL 2018",
+     "body": [
+      "OLD TRAFFORD",
+      "T20I: INDIA vs ENGLAND"
+     ],
+     "say": "3 जुलाई 2018. टी-ट्वेंटी मैच, सामने इंग्लैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "KL RAHUL",
+     "big": "101*",
+     "unit": "NOT OUT",
+     "sub": "54 gend",
+     "say": "के एल राहुल ने 54 गेंदों में नाबाद 101 रन बनाए.",
+     "cap": "*54* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "187",
+     "unit": "",
+     "sub": "54 gend, 101* run",
+     "say": "स्ट्राइक रेट 187. यानी हर सौ गेंद पर 187 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "RAHUL KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "के एल राहुल की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2018-07-03-England",
+   "auto": true
+  },
+  {
+   "id": "auto-samson-t20i-97-20260301",
+   "topic": "Sanju Samson 97* vs West Indies 2026",
+   "date": "2026-03-01",
+   "format": "T20I",
+   "players": [
+    "Sanju Samson"
+   ],
+   "keywords": [
+    "West Indies",
+    "Samson"
+   ],
+   "title": "50 gend, 97* run: Samson vs West Indies 2026",
+   "summary": "1 Mar 2026, Eden Gardens, Kolkata. Sanju Samson ne West Indies ke khilaaf T20I mein 50 gend par 97* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1512770.html",
+    "https://en.wikipedia.org/wiki/2026_Men's_T20_World_Cup"
+   ],
+   "verify": {
+    "both": [
+     "97",
+     "Samson"
+    ],
+    "tour": [
+     "50"
+    ]
+   },
+   "tags": [
+    "Sanju Samson",
+    "Sanju Samson 97",
+    "Sanju Samson fifty",
+    "India vs West Indies 2026",
+    "T20I fifty",
+    "संजू सैमसन"
+   ],
+   "hashtags": [
+    "#SanjuSamson",
+    "#TeamIndia"
+   ],
+   "badge": "97* RUN",
+   "thumb": {
+    "top": "SAMSON",
+    "big": "97*",
+    "bottom": "vs WI 2026"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "WEST INDIES KE KHILAAF",
+     "big": "97*",
+     "sub": "SANJU SAMSON • 2026",
+     "say": "वेस्ट इंडीज़ के ख़िलाफ़ 50 गेंदों में 97 रन. संजू सैमसन.",
+     "cap": "*97** run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "1 MAR 2026",
+     "body": [
+      "EDEN GARDENS, KOLKATA",
+      "T20I: INDIA vs WEST INDIES"
+     ],
+     "say": "1 मार्च 2026. टी-ट्वेंटी मैच, सामने वेस्ट इंडीज़."
+    },
+    {
+     "type": "stat",
+     "kicker": "SANJU SAMSON",
+     "big": "97*",
+     "unit": "NOT OUT",
+     "sub": "50 gend",
+     "say": "संजू सैमसन ने 50 गेंदों में नाबाद 97 रन बनाए.",
+     "cap": "*50* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "194",
+     "unit": "",
+     "sub": "50 gend, 97* run",
+     "say": "स्ट्राइक रेट 194. यानी हर सौ गेंद पर 194 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "SAMSON KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "संजू सैमसन की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2026-03-01-West Indies",
+   "auto": true
+  },
+  {
+   "id": "auto-abhishek-t20i-100-20240707",
+   "topic": "Abhishek Sharma 100 vs Zimbabwe 2024",
+   "date": "2024-07-07",
+   "format": "T20I",
+   "players": [
+    "Abhishek Sharma"
+   ],
+   "keywords": [
+    "Zimbabwe",
+    "Abhishek"
+   ],
+   "title": "47 gend, 100 run: Abhishek vs Zimbabwe 2024",
+   "summary": "7 Jul 2024, Harare Sports Club. Abhishek Sharma ne Zimbabwe ke khilaaf T20I mein 47 gend par 100 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1420224.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Zimbabwe_in_2024"
+   ],
+   "verify": {
+    "both": [
+     "100",
+     "Abhishek"
+    ],
+    "tour": [
+     "47"
+    ]
+   },
+   "tags": [
+    "Abhishek Sharma",
+    "Abhishek Sharma 100",
+    "Abhishek Sharma century",
+    "India vs Zimbabwe 2024",
+    "T20I century",
+    "अभिषेक शर्मा"
+   ],
+   "hashtags": [
+    "#AbhishekSharma",
+    "#TeamIndia"
+   ],
+   "badge": "100 RUN",
+   "thumb": {
+    "top": "ABHISHEK",
+    "big": "100",
+    "bottom": "vs ZIM 2024"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ZIMBABWE KE KHILAAF",
+     "big": "100",
+     "sub": "ABHISHEK SHARMA • 2024",
+     "say": "ज़िम्बाब्वे के ख़िलाफ़ 47 गेंदों में 100 रन. अभिषेक शर्मा.",
+     "cap": "*100* run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "7 JUL 2024",
+     "body": [
+      "HARARE SPORTS CLUB",
+      "T20I: INDIA vs ZIMBABWE"
+     ],
+     "say": "7 जुलाई 2024. टी-ट्वेंटी मैच, सामने ज़िम्बाब्वे."
+    },
+    {
+     "type": "stat",
+     "kicker": "ABHISHEK SHARMA",
+     "big": "100",
+     "unit": "RUN",
+     "sub": "47 gend",
+     "say": "अभिषेक शर्मा ने 47 गेंदों में 100 रन बनाए.",
+     "cap": "*47* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "213",
+     "unit": "",
+     "sub": "47 gend, 100 run",
+     "say": "स्ट्राइक रेट 213. यानी हर सौ गेंद पर 213 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "ABHISHEK KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "अभिषेक शर्मा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2024-07-07-Zimbabwe",
+   "auto": true
   }
  ],
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }

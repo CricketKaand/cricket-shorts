@@ -1,170 +1,170 @@
 {
- "updated": "2026-12-29T07:51+00:00",
- "videos": 126,
+ "updated": "2026-12-30T07:33+00:00",
+ "videos": 129,
  "shorts": {
-  "mean_log_views": 5.104,
-  "n": 80,
-  "median_views": 390,
+  "mean_log_views": 5.103,
+  "n": 82,
+  "median_views": 394,
   "players": {
    "Rishabh Pant": {
     "n": 1,
-    "lift": -0.635
+    "lift": -0.637
    },
    "Shubman Gill": {
     "n": 7,
-    "lift": 0.083
+    "lift": 0.068
    },
    "Virat Kohli": {
     "n": 13,
-    "lift": 0.385
+    "lift": 0.36
    },
    "Hardik Pandya": {
     "n": 1,
-    "lift": -0.206
+    "lift": -0.208
    },
    "Suryakumar Yadav": {
     "n": 2,
-    "lift": -0.497
+    "lift": -0.502
    },
    "Akash Deep": {
     "n": 1,
-    "lift": -0.114
+    "lift": -0.117
    },
    "Sanju Samson": {
     "n": 1,
-    "lift": -0.416
+    "lift": -0.419
    },
    "Rohit Sharma": {
-    "n": 8,
-    "lift": 0.01
-   },
-   "Shreyas Iyer": {
-    "n": 1,
-    "lift": -0.453
-   },
-   "Jasprit Bumrah": {
-    "n": 2,
-    "lift": -0.372
-   },
-   "Yashasvi Jaiswal": {
-    "n": 1,
-    "lift": 0.191
-   },
-   "Ravichandran Ashwin": {
     "n": 9,
     "lift": 0.124
    },
+   "Shreyas Iyer": {
+    "n": 1,
+    "lift": -0.456
+   },
+   "Jasprit Bumrah": {
+    "n": 2,
+    "lift": -0.376
+   },
+   "Yashasvi Jaiswal": {
+    "n": 1,
+    "lift": 0.188
+   },
+   "Ravichandran Ashwin": {
+    "n": 9,
+    "lift": 0.078
+   },
    "Cheteshwar Pujara": {
     "n": 1,
-    "lift": -0.13
+    "lift": -0.133
    },
    "VVS Laxman": {
     "n": 1,
-    "lift": -0.393
+    "lift": -0.396
    },
    "Rahul Dravid": {
     "n": 2,
-    "lift": -0.23
+    "lift": -0.235
    },
    "Kapil Dev": {
     "n": 1,
-    "lift": 0.08
+    "lift": 0.077
    },
    "Mohinder Amarnath": {
     "n": 1,
-    "lift": 0.08
+    "lift": 0.077
    },
    "Sourav Ganguly": {
     "n": 2,
-    "lift": -0.15
+    "lift": -0.175
    },
    "Mohammed Siraj": {
     "n": 1,
-    "lift": -0.761
+    "lift": -0.765
    },
    "Sachin Tendulkar": {
     "n": 3,
-    "lift": -0.097
+    "lift": -0.105
    },
    "Abhishek Sharma": {
-    "n": 1,
-    "lift": -0.271
+    "n": 2,
+    "lift": 0.039
    },
    "Yuvraj Singh": {
     "n": 2,
-    "lift": -0.569
+    "lift": -0.595
    },
    "Chetan Sharma": {
     "n": 1,
-    "lift": -0.324
+    "lift": -0.325
    },
    "Virender Sehwag": {
     "n": 2,
-    "lift": 0.007
+    "lift": 0.001
    },
    "MS Dhoni": {
     "n": 4,
-    "lift": 0.036
+    "lift": 0.017
    },
    "Gautam Gambhir": {
     "n": 2,
-    "lift": -0.18
+    "lift": -0.187
    },
    "Sunil Gavaskar": {
     "n": 2,
-    "lift": 0.092
+    "lift": 0.069
    },
    "Harbhajan Singh": {
     "n": 3,
-    "lift": 0.127
+    "lift": 0.089
    },
    "Anil Kumble": {
     "n": 1,
-    "lift": -0.142
+    "lift": -0.147
    },
    "Karun Nair": {
     "n": 1,
-    "lift": -0.017
+    "lift": -0.025
    },
    "Ravindra Jadeja": {
     "n": 1,
-    "lift": 0.296
+    "lift": 0.287
    },
    "Mohammad Kaif": {
     "n": 1,
-    "lift": -0.292
+    "lift": -0.321
    },
    "Tilak Varma": {
     "n": 1,
-    "lift": 0.101
+    "lift": 0.066
    }
   },
   "format": {
    "TEST": {
     "n": 34,
-    "lift": 0.151
+    "lift": 0.112
    },
    "T20": {
     "n": 6,
-    "lift": -0.945
+    "lift": -0.954
    },
    "ODI": {
-    "n": 25,
-    "lift": 0.049
+    "n": 26,
+    "lift": 0.078
    },
    "T20I": {
-    "n": 1,
-    "lift": 0.101
+    "n": 2,
+    "lift": 0.311
    }
   },
   "title_style": {
    "number-first": {
-    "n": 47,
-    "lift": 0.126
+    "n": 49,
+    "lift": 0.14
    },
    "name-first": {
     "n": 33,
-    "lift": -0.175
+    "lift": -0.202
    }
   },
   "palette": {},
@@ -172,100 +172,108 @@
   "top": [
    {
     "vid": "-FNQhoDfHpc",
-    "views": 1157,
+    "views": 1159,
     "title": "India ne SL ko 17 run se haraya! 3rd T20I"
    },
    {
+    "vid": "phY_8W3Ol0U",
+    "views": 886,
+    "title": "137 gend, 162 run: Rohit vs West Indies 2018"
+   },
+   {
     "vid": "26yFivAEukU",
-    "views": 1069,
+    "views": 1070,
     "title": "Teen ICC trophy, ek captain: Dhoni ka record"
    },
    {
     "vid": "_8NJDQQlk_w",
-    "views": 961,
+    "views": 962,
     "title": "425 gend, 236* run: Gavaskar vs West Indies 1983"
    },
    {
     "vid": "y3HCf7cT4sY",
     "views": 1014,
     "title": "India ne SL ko 30 run se haraya! 2nd T20I"
-   },
-   {
-    "vid": "Wf9O0W_axd4",
-    "views": 1052,
-    "title": "134 gend, 154* run: Kohli vs New Zealand 2016"
    }
   ]
  },
  "long": {
-  "mean_log_views": 3.163,
-  "n": 46,
+  "mean_log_views": 3.171,
+  "n": 47,
   "median_views": 53,
   "players": {},
   "format": {},
   "title_style": {
    "name-first": {
-    "n": 46,
+    "n": 47,
     "lift": 0.0
    }
   },
   "palette": {
    "dusk": {
     "n": 8,
-    "lift": -0.276
+    "lift": -0.295
    },
    "copper": {
     "n": 11,
-    "lift": 0.381
+    "lift": 0.353
    },
    "saffron": {
     "n": 3,
-    "lift": -0.147
+    "lift": -0.16
    },
    "maroon": {
     "n": 8,
-    "lift": -0.291
+    "lift": -0.311
    },
    "rust": {
     "n": 7,
-    "lift": -0.523
+    "lift": -0.542
    },
    "ember": {
     "n": 8,
-    "lift": 0.611
+    "lift": 0.588
    },
    "gen-234": {
     "n": 1,
-    "lift": 0.071
+    "lift": 0.109
+   },
+   "gen-121": {
+    "n": 1,
+    "lift": 0.296
    }
   },
   "font": {
    "BebasNeue-Regular.ttf": {
     "n": 17,
-    "lift": 0.024
+    "lift": -0.004
    },
    "Staatliches-Regular.ttf": {
     "n": 12,
-    "lift": -0.049
+    "lift": -0.07
    },
    "Anton-Regular.ttf": {
     "n": 16,
-    "lift": -0.002
+    "lift": -0.026
    },
    "Righteous-Regular.ttf": {
     "n": 1,
-    "lift": 0.071
+    "lift": 0.109
+   },
+   "LuckiestGuy-Regular.ttf": {
+    "n": 1,
+    "lift": 0.296
    }
   },
   "top": [
    {
     "vid": "7R9dbsa_cMY",
-    "views": 385,
+    "views": 388,
     "title": "Videsh mein India ke 8 sabse yaadgaar kaand | Top 8"
    },
    {
     "vid": "Viqm7msKq3M",
-    "views": 151,
+    "views": 174,
     "title": "Rohit aur Kohli ke 7 sabse bade record | Top 7"
    },
    {
