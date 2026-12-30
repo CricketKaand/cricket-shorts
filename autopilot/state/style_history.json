@@ -2112,5 +2112,19 @@
    "layout": "split_left",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-31",
+  "video": "auto-samson-t20i-107-20241108",
+  "style": {
+   "theme": "charcoal_lime",
+   "fonts": "staatliches_pop",
+   "background": "bokeh_drift",
+   "transition": "slide_wipe",
+   "caption": "pop_bounce",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

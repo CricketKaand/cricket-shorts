@@ -1354,5 +1354,16 @@
    "bg": "dots",
    "trans": "shutter"
   }
+ },
+ {
+  "video": "auto-samson-t20i-107-20241108",
+  "look": {
+   "palette": "gen-283",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "sharp",
+   "align": "l",
+   "bg": "grid3d",
+   "trans": "wipe"
+  }
  }
 ]

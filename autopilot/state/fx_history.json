@@ -508,5 +508,10 @@
   "date": "2026-12-31",
   "video": "auto-rahul-t20i-101-20180703",
   "photo_fx": "split_screen"
+ },
+ {
+  "date": "2026-12-31",
+  "video": "auto-samson-t20i-107-20241108",
+  "photo_fx": "shape_mask"
  }
 ]
