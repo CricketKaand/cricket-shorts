@@ -4543,5 +4543,33 @@
    "https://www.espncricinfo.com/matches/engine/match/1420224.html",
    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Zimbabwe_in_2024"
   ]
+ },
+ {
+  "video_id": "wT_V6yegLis",
+  "id": "auto-rohit-t20i-111-20181106",
+  "slot": "facts21",
+  "title": "61 gend, 111* run: Rohit vs West Indies 2018",
+  "uploaded_at": "2026-12-30T22:47+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 25.9,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bungee_mont",
+   "background": "halftone_dots",
+   "transition": "whip_pan",
+   "caption": "typewriter",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:gen-242/Staatliches-Regular.ttf/round/l/rays/glitch",
+  "photos": [],
+  "sources": [
+   "https://www.espncricinfo.com/matches/engine/match/1157760.html",
+   "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2018"
+  ]
  }
 ]

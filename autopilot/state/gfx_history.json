@@ -1332,5 +1332,16 @@
    "bg": "bokeh",
    "trans": "zoom"
   }
+ },
+ {
+  "video": "auto-rohit-t20i-111-20181106",
+  "look": {
+   "palette": "gen-242",
+   "font": "Staatliches-Regular.ttf",
+   "bars": "round",
+   "align": "l",
+   "bg": "rays",
+   "trans": "glitch"
+  }
  }
 ]

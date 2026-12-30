@@ -2084,5 +2084,19 @@
    "layout": "centered_big",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "video": "auto-rohit-t20i-111-20181106",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "bungee_mont",
+   "background": "halftone_dots",
+   "transition": "whip_pan",
+   "caption": "typewriter",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "dm_bb_f_c_92"
+  }
  }
 ]

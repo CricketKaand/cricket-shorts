@@ -498,5 +498,10 @@
   "date": "2026-12-30",
   "video": "auto-abhishek-t20i-100-20240707",
   "photo_fx": "split_screen"
+ },
+ {
+  "date": "2026-12-30",
+  "video": "auto-rohit-t20i-111-20181106",
+  "photo_fx": "cutout_parallax"
  }
 ]
