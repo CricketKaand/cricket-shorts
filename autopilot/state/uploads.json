@@ -4627,5 +4627,33 @@
    "https://www.espncricinfo.com/matches/engine/match/1449301.html",
    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_South_Africa_in_2024–25"
   ]
+ },
+ {
+  "video_id": "fdC-mv-_n7A",
+  "id": "auto-samson-t20i-97-20260301",
+  "slot": "facts13",
+  "title": "50 gend, 97* run: Samson vs West Indies 2026",
+  "uploaded_at": "2026-12-31T03:58+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 24.8,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "righteous_bebas",
+   "background": "halftone_dots",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "top_band",
+   "layout": "split_left",
+   "music": "dm_bb_f_c_92"
+  },
+  "photo_fx": "gfx:gen-095/Righteous-Regular.ttf/round/c/dots/cube",
+  "photos": [],
+  "sources": [
+   "https://www.espncricinfo.com/matches/engine/match/1512770.html",
+   "https://en.wikipedia.org/wiki/2026_Men's_T20_World_Cup"
+  ]
  }
 ]

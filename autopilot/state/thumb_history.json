@@ -1,24 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-abhishek-t20i-113-20261027",
-   "style": "poster",
-   "scheme": 4,
-   "font": "Bungee-Regular.ttf"
-  },
-  {
-   "key": "recap-151668-result",
-   "style": "fullbleed",
-   "scheme": 1,
-   "font": "LuckiestGuy-Regular.ttf"
-  },
-  {
-   "key": "auto-abhishek-t20i-113-20261027",
-   "style": "split",
-   "scheme": 5,
-   "font": "Staatliches-Regular.ttf"
-  },
-  {
    "key": "long-auto-mix1-2026w53-2026-12-28",
    "style": "cut_center",
    "scheme": 4,
@@ -179,6 +161,24 @@
    "style": "cut_center",
    "scheme": 3,
    "font": "Staatliches-Regular.ttf"
+  },
+  {
+   "key": "auto-kuldeep-t20i-5w17-20231214",
+   "style": "slab",
+   "scheme": 2,
+   "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "gavaskar774",
+   "style": "cut_center",
+   "scheme": 5,
+   "font": "BebasNeue-Regular.ttf"
+  },
+  {
+   "key": "auto-samson-t20i-97-20260301",
+   "style": "cut_right",
+   "scheme": 3,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }

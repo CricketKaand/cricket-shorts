@@ -513,5 +513,10 @@
   "date": "2026-12-31",
   "video": "auto-samson-t20i-107-20241108",
   "photo_fx": "shape_mask"
+ },
+ {
+  "date": "2026-12-31",
+  "video": "auto-samson-t20i-97-20260301",
+  "photo_fx": "duotone_frame"
  }
 ]
