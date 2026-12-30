@@ -1367,14 +1367,14 @@
   }
  },
  {
-  "video": "auto-samson-t20i-97-20260301",
+  "video": "long-auto-test-2026-12-31",
   "look": {
-   "palette": "gen-095",
-   "font": "Righteous-Regular.ttf",
-   "bars": "round",
-   "align": "c",
-   "bg": "dots",
-   "trans": "cube"
+   "palette": "gen-098",
+   "font": "LuckiestGuy-Regular.ttf",
+   "bars": "segment",
+   "align": "l",
+   "bg": "waves",
+   "trans": "flip"
   }
  }
 ]

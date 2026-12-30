@@ -2129,16 +2129,16 @@
  },
  {
   "date": "2026-12-31",
-  "video": "auto-samson-t20i-97-20260301",
+  "video": "long-auto-test-2026-12-31",
   "style": {
-   "theme": "midnight_teal",
-   "fonts": "righteous_bebas",
-   "background": "halftone_dots",
-   "transition": "zoom_punch",
-   "caption": "typewriter",
-   "caption_pos": "top_band",
-   "layout": "split_left",
-   "music": "dm_bb_f_c_92"
+   "theme": "violet_saffron",
+   "fonts": "luckiest_mont",
+   "background": "diagonal_bands",
+   "transition": "whip_pan",
+   "caption": "underline_sweep",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "em_c_g_d_110"
   }
  }
 ]

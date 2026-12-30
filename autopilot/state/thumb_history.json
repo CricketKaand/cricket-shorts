@@ -1,6 +1,18 @@
 {
  "recent": [
   {
+   "key": "recap-151668-result",
+   "style": "fullbleed",
+   "scheme": 1,
+   "font": "LuckiestGuy-Regular.ttf"
+  },
+  {
+   "key": "auto-abhishek-t20i-113-20261027",
+   "style": "split",
+   "scheme": 5,
+   "font": "Staatliches-Regular.ttf"
+  },
+  {
    "key": "long-auto-mix1-2026w53-2026-12-28",
    "style": "cut_center",
    "scheme": 4,
@@ -163,21 +175,9 @@
    "font": "Staatliches-Regular.ttf"
   },
   {
-   "key": "auto-kuldeep-t20i-5w17-20231214",
-   "style": "slab",
-   "scheme": 2,
-   "font": "Anton-Regular.ttf"
-  },
-  {
-   "key": "gavaskar774",
+   "key": "long-auto-test-2026-12-31",
    "style": "cut_center",
-   "scheme": 5,
-   "font": "BebasNeue-Regular.ttf"
-  },
-  {
-   "key": "auto-samson-t20i-97-20260301",
-   "style": "cut_right",
-   "scheme": 3,
+   "scheme": 2,
    "font": "Bungee-Regular.ttf"
   }
  ]
