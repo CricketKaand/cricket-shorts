@@ -18,3 +18,6 @@
 
 ## 2026-12-29
 - 3 new scene transitions: venetian blinds, pixelate mosaic, spin (rotate+zoom swirl) -> autopilot/gfx.py TRANSITIONS/_transition (17 total).
+
+## 2026-12-30
+- 3 new scene transitions: warm light-leak sweep, impact camera shake, 3D card flip -> autopilot/gfx.py TRANSITIONS/_transition (20 total).

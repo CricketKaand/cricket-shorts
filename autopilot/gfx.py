@@ -28,7 +28,7 @@ PALETTES = [   # dark warm backgrounds, accent, accent2
 HEAD_FONTS = ["Anton-Regular.ttf", "BebasNeue-Regular.ttf", "Staatliches-Regular.ttf", "Bungee-Regular.ttf",
               "Righteous-Regular.ttf", "LuckiestGuy-Regular.ttf"]
 BG_KINDS = ["stripes", "grid3d", "rays", "dots", "bokeh", "waves"]      # owner 26 Dec 2026: more visuals, 2D/3D
-TRANSITIONS = ["flash", "wipe", "slide", "zoom", "circle", "glitch", "push_up", "shutter", "diamond", "whip", "cube", "barn", "clock", "rgbzoom", "blinds", "pixelate", "spin"]
+TRANSITIONS = ["flash", "wipe", "slide", "zoom", "circle", "glitch", "push_up", "shutter", "diamond", "whip", "cube", "barn", "clock", "rgbzoom", "blinds", "pixelate", "spin", "lightleak", "shake", "flip"]
 
 
 def gen_palette(hue):
@@ -593,6 +593,31 @@ class GfxRenderer:
             im = Image.fromarray(base).rotate(ang, Image.BILINEAR, expand=False).resize((int(W * z), int(H * z)), Image.BILINEAR)
             x0, y0 = (im.width - W) // 2, (im.height - H) // 2
             return np.asarray(im.crop((x0, y0, x0 + W, y0 + H)))
+        if kind == "lightleak":     # warm light-leak sweep melts one scene into the next
+            xs = np.linspace(0, 1, W)[None, :, None]
+            c = (xs - (-0.3 + 1.6 * e)) / 0.28
+            glow = np.exp(-c * c) * 255
+            base = (prev if p < 0.5 else cur).astype(np.float32)
+            tint = np.array([255, 150, 60], np.float32)[None, None, :] / 255.0
+            out = base + glow * tint * 0.9
+            return np.clip(out, 0, 255).astype(np.uint8)
+        if kind == "shake":         # impact: hard cut with a decaying camera shake
+            base = cur if p > 0.25 else prev
+            amp = int(36 * (1 - p) ** 2)
+            if amp < 1:
+                return cur
+            rs = np.random.RandomState(int(p * 1000))
+            dx, dy = rs.randint(-amp, amp + 1), rs.randint(-amp, amp + 1)
+            out = np.roll(np.roll(base, dx, axis=1), dy, axis=0)
+            return np.clip(out.astype(np.int16) + int(60 * (1 - p) ** 3), 0, 255).astype(np.uint8)
+        if kind == "flip":          # 3D card flip around the horizontal axis
+            base = prev if p < 0.5 else cur
+            sc = max(0.04, abs(math.cos(math.pi * p)))
+            hh = max(2, int(H * sc))
+            im = Image.fromarray(base).resize((W, hh), Image.BILINEAR)
+            out = np.zeros_like(base); y0 = (H - hh) // 2
+            out[y0:y0 + hh] = np.asarray(im)
+            return out
         a = cur.astype(np.int16) + int(90 * (1 - p))          # flash
         return np.clip(a, 0, 255).astype(np.uint8)
 
