@@ -1321,5 +1321,16 @@
    "bg": "dots",
    "trans": "glitch"
   }
+ },
+ {
+  "video": "auto-abhishek-t20i-100-20240707",
+  "look": {
+   "palette": "gen-151",
+   "font": "Bungee-Regular.ttf",
+   "bars": "sharp",
+   "align": "c",
+   "bg": "bokeh",
+   "trans": "zoom"
+  }
  }
 ]

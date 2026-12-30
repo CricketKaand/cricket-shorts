@@ -2070,5 +2070,19 @@
    "layout": "split_left",
    "music": "dm_bb_f_c_92"
   }
+ },
+ {
+  "date": "2026-12-30",
+  "video": "auto-abhishek-t20i-100-20240707",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "luckiest_mont",
+   "background": "diagonal_bands",
+   "transition": "slide_wipe",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]
