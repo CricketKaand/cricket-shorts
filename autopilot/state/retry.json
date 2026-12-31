@@ -1,3 +1,6 @@
 {
- "2026-12-31": {}
+ "2027-01-01": {
+  "autopilot-facts.yml": 1,
+  "autopilot-nomiss.yml": 1
+ }
 }
