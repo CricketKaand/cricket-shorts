@@ -1,24 +1,6 @@
 {
  "recent": [
   {
-   "key": "long-auto-mix1-2026w53-2026-12-28",
-   "style": "cut_center",
-   "scheme": 4,
-   "font": "Anton-Regular.ttf"
-  },
-  {
-   "key": "auto-gill-t20i-126-20230201",
-   "style": "side",
-   "scheme": 1,
-   "font": "BebasNeue-Regular.ttf"
-  },
-  {
-   "key": "auto-gill-t20i-126-20230201",
-   "style": "fullbleed",
-   "scheme": 2,
-   "font": "Bungee-Regular.ttf"
-  },
-  {
    "key": "auto-kuldeep-t20i-5w17-20231214",
    "style": "slab",
    "scheme": 4,
@@ -179,6 +161,24 @@
    "style": "fullbleed",
    "scheme": 5,
    "font": "Staatliches-Regular.ttf"
+  },
+  {
+   "key": "gavaskar774",
+   "style": "cut_right",
+   "scheme": 4,
+   "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-kuldeep-t20i-5w17-20231214",
+   "style": "slab",
+   "scheme": 2,
+   "font": "BebasNeue-Regular.ttf"
+  },
+  {
+   "key": "auto-chahal-t20i-6w25-20170201",
+   "style": "bold",
+   "scheme": 1,
+   "font": "LuckiestGuy-Regular.ttf"
   }
  ]
 }

@@ -2168,5 +2168,19 @@
    "layout": "split_left",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "video": "auto-chahal-t20i-6w25-20170201",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "righteous_bebas",
+   "background": "pitch_stripes",
+   "transition": "zoom_punch",
+   "caption": "slide_mask",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]

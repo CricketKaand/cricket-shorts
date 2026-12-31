@@ -1398,5 +1398,16 @@
    "bg": "grid3d",
    "trans": "clock"
   }
+ },
+ {
+  "video": "auto-chahal-t20i-6w25-20170201",
+  "look": {
+   "palette": "gen-150",
+   "font": "Anton-Regular.ttf",
+   "bars": "sharp",
+   "align": "c",
+   "bg": "bokeh",
+   "trans": "pixelate"
+  }
  }
 ]
