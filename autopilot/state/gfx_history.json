@@ -1376,5 +1376,16 @@
    "bg": "waves",
    "trans": "flip"
   }
+ },
+ {
+  "video": "auto-rohit-t20i-100-20180708",
+  "look": {
+   "palette": "gen-046",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "round",
+   "align": "c",
+   "bg": "dots",
+   "trans": "rgbzoom"
+  }
  }
 ]

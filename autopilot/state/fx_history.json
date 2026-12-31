@@ -518,5 +518,10 @@
   "date": "2026-12-31",
   "video": "auto-samson-t20i-97-20260301",
   "photo_fx": "duotone_frame"
+ },
+ {
+  "date": "2026-12-31",
+  "video": "auto-rohit-t20i-100-20180708",
+  "photo_fx": "cutout_parallax"
  }
 ]
