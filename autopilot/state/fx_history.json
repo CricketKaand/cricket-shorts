@@ -523,5 +523,10 @@
   "date": "2026-12-31",
   "video": "auto-rohit-t20i-100-20180708",
   "photo_fx": "cutout_parallax"
+ },
+ {
+  "date": "2026-12-31",
+  "video": "auto-rahul-t20i-110-20160827",
+  "photo_fx": "split_screen"
  }
 ]

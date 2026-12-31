@@ -1387,5 +1387,16 @@
    "bg": "dots",
    "trans": "rgbzoom"
   }
+ },
+ {
+  "video": "auto-rahul-t20i-110-20160827",
+  "look": {
+   "palette": "gen-198",
+   "font": "Bungee-Regular.ttf",
+   "bars": "segment",
+   "align": "l",
+   "bg": "grid3d",
+   "trans": "clock"
+  }
  }
 ]
