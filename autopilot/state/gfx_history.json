@@ -1409,5 +1409,16 @@
    "bg": "bokeh",
    "trans": "pixelate"
   }
+ },
+ {
+  "video": "auto-tendulkar-test-214-20101009",
+  "look": {
+   "palette": "gen-200",
+   "font": "LuckiestGuy-Regular.ttf",
+   "bars": "segment",
+   "align": "l",
+   "bg": "grid3d",
+   "trans": "flash"
+  }
  }
 ]
