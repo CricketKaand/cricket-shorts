@@ -7804,8 +7804,527 @@
    ],
    "group": "2024-07-07-Zimbabwe",
    "auto": true
+  },
+  {
+   "id": "auto-rohit-t20i-100-20180708",
+   "topic": "Rohit Sharma 100* vs England 2018",
+   "date": "2018-07-08",
+   "format": "T20I",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "England",
+    "Rohit"
+   ],
+   "title": "56 gend, 100* run: Rohit vs England 2018",
+   "summary": "8 Jul 2018, County Ground. Rohit Sharma ne England ke khilaaf T20I mein 56 gend par 100* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1119545.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_2018"
+   ],
+   "verify": {
+    "both": [
+     "100",
+     "Rohit"
+    ],
+    "tour": [
+     "56"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit Sharma 100",
+    "Rohit Sharma century",
+    "India vs England 2018",
+    "T20I century",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#TeamIndia"
+   ],
+   "badge": "100* RUN",
+   "thumb": {
+    "top": "ROHIT",
+    "big": "100*",
+    "bottom": "vs ENG 2018"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ENGLAND KE KHILAAF",
+     "big": "100*",
+     "sub": "ROHIT SHARMA • 2018",
+     "say": "इंग्लैंड के ख़िलाफ़ 56 गेंदों में 100 रन. रोहित शर्मा.",
+     "cap": "*100** run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "8 JUL 2018",
+     "body": [
+      "COUNTY GROUND",
+      "T20I: INDIA vs ENGLAND"
+     ],
+     "say": "8 जुलाई 2018. टी-ट्वेंटी मैच, सामने इंग्लैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "100*",
+     "unit": "NOT OUT",
+     "sub": "56 gend",
+     "say": "रोहित शर्मा ने 56 गेंदों में नाबाद 100 रन बनाए.",
+     "cap": "*56* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "179",
+     "unit": "",
+     "sub": "56 gend, 100* run",
+     "say": "स्ट्राइक रेट 179. यानी हर सौ गेंद पर 179 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "ROHIT KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "रोहित शर्मा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2018-07-08-England",
+   "auto": true
+  },
+  {
+   "id": "auto-arshdeep-t20i-5w51-20260131",
+   "topic": "Arshdeep Singh 5/51 vs New Zealand 2026",
+   "date": "2026-01-31",
+   "format": "T20I",
+   "players": [
+    "Arshdeep Singh"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Arshdeep"
+   ],
+   "title": "5 wicket, 51 run: Arshdeep vs New Zealand 2026",
+   "summary": "31 Jan 2026, Greenfield International Stadium, Thiruvananthapuram. Arshdeep Singh ne New Zealand ke khilaaf T20I mein 51 run dekar 5 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1490238.html",
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2025–26"
+   ],
+   "verify": {
+    "both": [
+     "5/51",
+     "Arshdeep"
+    ]
+   },
+   "tags": [
+    "Arshdeep Singh",
+    "Arshdeep Singh 5/51",
+    "Arshdeep Singh five wickets",
+    "India vs New Zealand 2026",
+    "T20I five wickets",
+    "अर्शदीप सिंह"
+   ],
+   "hashtags": [
+    "#ArshdeepSingh",
+    "#TeamIndia"
+   ],
+   "badge": "5 WICKET",
+   "thumb": {
+    "top": "ARSHDEEP",
+    "big": "5/51",
+    "bottom": "vs NZ 2026"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "5/51",
+     "sub": "ARSHDEEP SINGH • 2026",
+     "say": "5 विकेट, सिर्फ़ 51 रन देकर. अर्शदीप सिंह.",
+     "cap": "*5* wicket",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "31 JAN 2026",
+     "body": [
+      "GREENFIELD INTERNATIONAL STADIUM, ",
+      "T20I: INDIA vs NEW ZEALAND"
+     ],
+     "say": "31 जनवरी 2026. टी-ट्वेंटी मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "ARSHDEEP SINGH",
+     "big": "5",
+     "unit": "WICKET",
+     "sub": "51 run",
+     "say": "अर्शदीप सिंह ने 51 रन देकर 5 विकेट लिए.",
+     "cap": "*5* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "ARSHDEEP",
+      "AUR KOI"
+     ],
+     "say": "अर्शदीप सिंह का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2026-01-31-New Zealand",
+   "auto": true
+  },
+  {
+   "id": "auto-rahul-t20i-110-20160827",
+   "topic": "KL Rahul 110* vs West Indies 2016",
+   "date": "2016-08-27",
+   "format": "T20I",
+   "players": [
+    "KL Rahul"
+   ],
+   "keywords": [
+    "West Indies",
+    "Rahul"
+   ],
+   "title": "51 gend, 110* run: Rahul vs West Indies 2016",
+   "summary": "27 Aug 2016, Central Broward Regional Park Stadium Turf Ground. KL Rahul ne West Indies ke khilaaf T20I mein 51 gend par 110* banaye. Natija: India haara.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1041615.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_the_West_Indies_in_2016"
+   ],
+   "verify": {
+    "both": [
+     "110",
+     "Rahul"
+    ],
+    "tour": [
+     "51"
+    ]
+   },
+   "tags": [
+    "KL Rahul",
+    "KL Rahul 110",
+    "KL Rahul century",
+    "India vs West Indies 2016",
+    "T20I century",
+    "के एल राहुल"
+   ],
+   "hashtags": [
+    "#KLRahul",
+    "#TeamIndia"
+   ],
+   "badge": "110* RUN",
+   "thumb": {
+    "top": "RAHUL",
+    "big": "110*",
+    "bottom": "vs WI 2016"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "WEST INDIES KE KHILAAF",
+     "big": "110*",
+     "sub": "KL RAHUL • 2016",
+     "say": "वेस्ट इंडीज़ के ख़िलाफ़ 51 गेंदों में 110 रन. के एल राहुल.",
+     "cap": "*110** run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "27 AUG 2016",
+     "body": [
+      "CENTRAL BROWARD REGIONAL PARK STAD",
+      "T20I: INDIA vs WEST INDIES"
+     ],
+     "say": "27 अगस्त 2016. टी-ट्वेंटी मैच, सामने वेस्ट इंडीज़."
+    },
+    {
+     "type": "stat",
+     "kicker": "KL RAHUL",
+     "big": "110*",
+     "unit": "NOT OUT",
+     "sub": "51 gend",
+     "say": "के एल राहुल ने 51 गेंदों में नाबाद 110 रन बनाए.",
+     "cap": "*51* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "216",
+     "unit": "",
+     "sub": "51 gend, 110* run",
+     "say": "स्ट्राइक रेट 216. यानी हर सौ गेंद पर 216 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "PAR INDIA HAARA"
+     ],
+     "say": "पर ये मैच भारत हार गया."
+    },
+    {
+     "type": "cta",
+     "question": "RAHUL KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "के एल राहुल की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2016-08-27-West Indies",
+   "auto": true
+  },
+  {
+   "id": "auto-surya-t20i-117-20220710",
+   "topic": "Suryakumar Yadav 117 vs England 2022",
+   "date": "2022-07-10",
+   "format": "T20I",
+   "players": [
+    "Suryakumar Yadav"
+   ],
+   "keywords": [
+    "England",
+    "Surya"
+   ],
+   "title": "55 gend, 117 run: Surya vs England 2022",
+   "summary": "10 Jul 2022, Trent Bridge, Nottingham. Suryakumar Yadav ne England ke khilaaf T20I mein 55 gend par 117 banaye. Natija: India haara.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1276906.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_2022"
+   ],
+   "verify": {
+    "both": [
+     "117",
+     "Surya"
+    ],
+    "tour": [
+     "55"
+    ]
+   },
+   "tags": [
+    "Suryakumar Yadav",
+    "Suryakumar Yadav 117",
+    "Suryakumar Yadav century",
+    "India vs England 2022",
+    "T20I century",
+    "सूर्यकुमार यादव"
+   ],
+   "hashtags": [
+    "#SuryakumarYadav",
+    "#TeamIndia"
+   ],
+   "badge": "117 RUN",
+   "thumb": {
+    "top": "SURYA",
+    "big": "117",
+    "bottom": "vs ENG 2022"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ENGLAND KE KHILAAF",
+     "big": "117",
+     "sub": "SURYAKUMAR YADAV • 2022",
+     "say": "इंग्लैंड के ख़िलाफ़ 55 गेंदों में 117 रन. सूर्यकुमार यादव.",
+     "cap": "*117* run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "10 JUL 2022",
+     "body": [
+      "TRENT BRIDGE, NOTTINGHAM",
+      "T20I: INDIA vs ENGLAND"
+     ],
+     "say": "10 जुलाई 2022. टी-ट्वेंटी मैच, सामने इंग्लैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "SURYAKUMAR YADAV",
+     "big": "117",
+     "unit": "RUN",
+     "sub": "55 gend",
+     "say": "सूर्यकुमार यादव ने 55 गेंदों में 117 रन बनाए.",
+     "cap": "*55* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "213",
+     "unit": "",
+     "sub": "55 gend, 117 run",
+     "say": "स्ट्राइक रेट 213. यानी हर सौ गेंद पर 213 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "PAR INDIA HAARA"
+     ],
+     "say": "पर ये मैच भारत हार गया."
+    },
+    {
+     "type": "cta",
+     "question": "SURYA KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "सूर्यकुमार यादव की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2022-07-10-England",
+   "auto": true
+  },
+  {
+   "id": "auto-hooda-t20i-104-20220628",
+   "topic": "Deepak Hooda 104 vs Ireland 2022",
+   "date": "2022-06-28",
+   "format": "T20I",
+   "players": [
+    "Deepak Hooda"
+   ],
+   "keywords": [
+    "Ireland",
+    "Hooda"
+   ],
+   "title": "57 gend, 104 run: Hooda vs Ireland 2022",
+   "summary": "28 Jun 2022, The Village, Malahide, Dublin. Deepak Hooda ne Ireland ke khilaaf T20I mein 57 gend par 104 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1303308.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Ireland_in_2022"
+   ],
+   "verify": {
+    "both": [
+     "104",
+     "Hooda"
+    ],
+    "tour": [
+     "57"
+    ]
+   },
+   "tags": [
+    "Deepak Hooda",
+    "Deepak Hooda 104",
+    "Deepak Hooda century",
+    "India vs Ireland 2022",
+    "T20I century",
+    "दीपक हुड्डा"
+   ],
+   "hashtags": [
+    "#DeepakHooda",
+    "#TeamIndia"
+   ],
+   "badge": "104 RUN",
+   "thumb": {
+    "top": "HOODA",
+    "big": "104",
+    "bottom": "vs IRELAND 2022"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "IRELAND KE KHILAAF",
+     "big": "104",
+     "sub": "DEEPAK HOODA • 2022",
+     "say": "आयरलैंड के ख़िलाफ़ 57 गेंदों में 104 रन. दीपक हुड्डा.",
+     "cap": "*104* run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "28 JUN 2022",
+     "body": [
+      "THE VILLAGE, MALAHIDE, DUBLIN",
+      "T20I: INDIA vs IRELAND"
+     ],
+     "say": "28 जून 2022. टी-ट्वेंटी मैच, सामने आयरलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "DEEPAK HOODA",
+     "big": "104",
+     "unit": "RUN",
+     "sub": "57 gend",
+     "say": "दीपक हुड्डा ने 57 गेंदों में 104 रन बनाए.",
+     "cap": "*57* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "182",
+     "unit": "",
+     "sub": "57 gend, 104 run",
+     "say": "स्ट्राइक रेट 182. यानी हर सौ गेंद पर 182 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "HOODA KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "दीपक हुड्डा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2022-06-28-Ireland",
+   "auto": true
   }
  ],
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }
