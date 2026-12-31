@@ -2196,5 +2196,19 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "video": "long-bowling-kaand-2027-01-01",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bungee_mont",
+   "background": "pitch_stripes",
+   "transition": "flash_cut",
+   "caption": "underline_sweep",
+   "caption_pos": "center_low",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

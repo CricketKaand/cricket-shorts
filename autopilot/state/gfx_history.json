@@ -1420,5 +1420,16 @@
    "bg": "grid3d",
    "trans": "flash"
   }
+ },
+ {
+  "video": "long-bowling-kaand-2027-01-01",
+  "look": {
+   "palette": "gen-005",
+   "font": "Anton-Regular.ttf",
+   "bars": "round",
+   "align": "l",
+   "bg": "dots",
+   "trans": "push_up"
+  }
  }
 ]

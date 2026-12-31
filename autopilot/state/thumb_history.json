@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-kuldeep-t20i-5w17-20231214",
-   "style": "slab",
-   "scheme": 3,
-   "font": "BebasNeue-Regular.ttf"
-  },
-  {
    "key": "gavaskar774",
    "style": "cut_center",
    "scheme": 5,
@@ -179,6 +173,12 @@
    "style": "cut_center",
    "scheme": 2,
    "font": "Bungee-Regular.ttf"
+  },
+  {
+   "key": "long-bowling-kaand-2027-01-01",
+   "style": "cut_center",
+   "scheme": 1,
+   "font": "Staatliches-Regular.ttf"
   }
  ]
 }

@@ -16,8 +16,8 @@
   "thumb_style": "cut_center"
  },
  "bowling-kaand": {
-  "date": "2026-12-23",
-  "video_id": "KifPz4eACXA",
+  "date": "2027-01-01",
+  "video_id": "j1sjGFg36eM",
   "facts": [
    "kumble10",
    "shami757",
@@ -26,11 +26,11 @@
    "bumrahhat",
    "siraj621",
    "harbhajanhat",
-   "irfanhat",
-   "chetanhat"
+   "chetanhat",
+   "irfanhat"
   ],
-  "top": "chetanhat",
-  "backfilled": true
+  "top": "irfanhat",
+  "thumb_style": "cut_center"
  },
  "world-cup-kaand": {
   "date": "2026-12-24",
