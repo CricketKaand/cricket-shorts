@@ -2266,5 +2266,19 @@
    "layout": "card_stack",
    "music": "fm_db_ab_eb_120"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "video": "auto-harbhajan-test-6w62-20020228",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "righteous_bebas",
+   "background": "diagonal_bands",
+   "transition": "slide_wipe",
+   "caption": "pop_bounce",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  }
  }
 ]

@@ -1,18 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-tilak-t20i-107-20241113",
-   "style": "band",
-   "scheme": 1,
-   "font": "LuckiestGuy-Regular.ttf"
-  },
-  {
-   "key": "auto-kishan-t20i-103-20260131",
-   "style": "split",
-   "scheme": 0,
-   "font": "Staatliches-Regular.ttf"
-  },
-  {
    "key": "long-odi-big-scores-2026-12-30",
    "style": "cut_center",
    "scheme": 3,
@@ -179,6 +167,18 @@
    "style": "cut_right",
    "scheme": 2,
    "font": "Staatliches-Regular.ttf"
+  },
+  {
+   "key": "gavaskar774",
+   "style": "cut_center",
+   "scheme": 5,
+   "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-harbhajan-test-6w62-20020228",
+   "style": "cut_right",
+   "scheme": 4,
+   "font": "BebasNeue-Regular.ttf"
   }
  ]
 }

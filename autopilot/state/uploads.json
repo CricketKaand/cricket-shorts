@@ -4911,5 +4911,33 @@
    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Anil_Kumble",
    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_2003–04"
   ]
+ },
+ {
+  "video_id": "MILW0Qebr_Q",
+  "id": "auto-harbhajan-test-6w62-20020228",
+  "slot": "facts13",
+  "title": "6 wicket, 62 run: Harbhajan vs Zimbabwe 2002",
+  "uploaded_at": "2027-01-02T03:25+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 22.1,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "midnight_teal",
+   "fonts": "righteous_bebas",
+   "background": "diagonal_bands",
+   "transition": "slide_wipe",
+   "caption": "pop_bounce",
+   "caption_pos": "lower_third",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  },
+  "photo_fx": "gfx:gen-144/Righteous-Regular.ttf/sharp/c/waves/push_up",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Harbhajan_Singh",
+   "https://en.wikipedia.org/wiki/Zimbabwean_cricket_team_in_India_in_2001–02"
+  ]
  }
 ]

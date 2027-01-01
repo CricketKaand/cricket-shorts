@@ -1475,5 +1475,16 @@
    "bg": "grid3d",
    "trans": "glitch"
   }
+ },
+ {
+  "video": "auto-harbhajan-test-6w62-20020228",
+  "look": {
+   "palette": "gen-144",
+   "font": "Righteous-Regular.ttf",
+   "bars": "sharp",
+   "align": "c",
+   "bg": "waves",
+   "trans": "push_up"
+  }
  }
 ]
