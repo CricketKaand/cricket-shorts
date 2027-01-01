@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-surya-t20i-112-20230107",
-   "style": "slab",
-   "scheme": 1,
-   "font": "LuckiestGuy-Regular.ttf"
-  },
-  {
    "key": "auto-tilak-t20i-107-20241113",
    "style": "side",
    "scheme": 0,
@@ -179,6 +173,12 @@
    "style": "stat",
    "scheme": 0,
    "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-kohli-t20i-94-20191206",
+   "style": "poster",
+   "scheme": 3,
+   "font": "LuckiestGuy-Regular.ttf"
   }
  ]
 }

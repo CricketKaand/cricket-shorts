@@ -1442,5 +1442,16 @@
    "bg": "bokeh",
    "trans": "slide"
   }
+ },
+ {
+  "video": "auto-kohli-t20i-94-20191206",
+  "look": {
+   "palette": "gen-307",
+   "font": "LuckiestGuy-Regular.ttf",
+   "bars": "round",
+   "align": "l",
+   "bg": "grid3d",
+   "trans": "spin"
+  }
  }
 ]

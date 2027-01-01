@@ -4827,5 +4827,33 @@
    "https://www.espncricinfo.com/matches/engine/match/1322276.html",
    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2022–23"
   ]
+ },
+ {
+  "video_id": "dgYXFMjzEeE",
+  "id": "auto-kohli-t20i-94-20191206",
+  "slot": "facts21",
+  "title": "50 gend, 94* run: Kohli vs West Indies 2019",
+  "uploaded_at": "2027-01-01T21:35+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 24.7,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  },
+  "photo_fx": "gfx:gen-307/LuckiestGuy-Regular.ttf/round/l/grid3d/spin",
+  "photos": [],
+  "sources": [
+   "https://www.espncricinfo.com/matches/engine/match/1187018.html",
+   "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2019"
+  ]
  }
 ]

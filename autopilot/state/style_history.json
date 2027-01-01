@@ -2224,5 +2224,19 @@
    "layout": "card_stack",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "video": "auto-kohli-t20i-94-20191206",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "anton_mont",
+   "background": "bokeh_drift",
+   "transition": "flash_cut",
+   "caption": "underline_sweep",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "em_c_g_d_110"
+  }
  }
 ]
