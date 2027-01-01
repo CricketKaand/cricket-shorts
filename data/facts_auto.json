@@ -8323,8 +8323,429 @@
    ],
    "group": "2022-06-28-Ireland",
    "auto": true
+  },
+  {
+   "id": "auto-kohli-t20i-94-20191206",
+   "topic": "Virat Kohli 94* vs West Indies 2019",
+   "date": "2019-12-06",
+   "format": "T20I",
+   "players": [
+    "Virat Kohli"
+   ],
+   "keywords": [
+    "West Indies",
+    "Kohli"
+   ],
+   "title": "50 gend, 94* run: Kohli vs West Indies 2019",
+   "summary": "6 Dec 2019, Rajiv Gandhi International Stadium, Uppal. Virat Kohli ne West Indies ke khilaaf T20I mein 50 gend par 94* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1187018.html",
+    "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2019"
+   ],
+   "verify": {
+    "both": [
+     "94",
+     "Kohli"
+    ],
+    "tour": [
+     "50"
+    ]
+   },
+   "tags": [
+    "Virat Kohli",
+    "Virat Kohli 94",
+    "Virat Kohli fifty",
+    "India vs West Indies 2019",
+    "T20I fifty",
+    "विराट कोहली"
+   ],
+   "hashtags": [
+    "#ViratKohli",
+    "#TeamIndia"
+   ],
+   "badge": "94* RUN",
+   "thumb": {
+    "top": "KOHLI",
+    "big": "94*",
+    "bottom": "vs WI 2019"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "WEST INDIES KE KHILAAF",
+     "big": "94*",
+     "sub": "VIRAT KOHLI • 2019",
+     "say": "वेस्ट इंडीज़ के ख़िलाफ़ 50 गेंदों में 94 रन. विराट कोहली.",
+     "cap": "*94** run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "6 DEC 2019",
+     "body": [
+      "RAJIV GANDHI INTERNATIONAL STADIUM",
+      "T20I: INDIA vs WEST INDIES"
+     ],
+     "say": "6 दिसंबर 2019. टी-ट्वेंटी मैच, सामने वेस्ट इंडीज़."
+    },
+    {
+     "type": "stat",
+     "kicker": "VIRAT KOHLI",
+     "big": "94*",
+     "unit": "NOT OUT",
+     "sub": "50 gend",
+     "say": "विराट कोहली ने 50 गेंदों में नाबाद 94 रन बनाए.",
+     "cap": "*50* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "188",
+     "unit": "",
+     "sub": "50 gend, 94* run",
+     "say": "स्ट्राइक रेट 188. यानी हर सौ गेंद पर 188 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "KOHLI KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "विराट कोहली की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2019-12-06-West Indies",
+   "auto": true
+  },
+  {
+   "id": "auto-tendulkar-test-201-20001125",
+   "topic": "Sachin Tendulkar 201* vs Zimbabwe 2000",
+   "date": "2000-11-25",
+   "format": "TEST",
+   "players": [
+    "Sachin Tendulkar"
+   ],
+   "keywords": [
+    "Zimbabwe",
+    "Tendulkar"
+   ],
+   "title": "281 gend, 201* run: Tendulkar vs Zimbabwe 2000",
+   "summary": "25 Nov 2000, Vidarbha Cricket Association Ground, Nagpur. Sachin Tendulkar ne Zimbabwe ke khilaaf Test mein 281 gend par 201* banaye. Natija: match draw.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Sachin_Tendulkar",
+    "https://en.wikipedia.org/wiki/Zimbabwean_cricket_team_in_India_in_2000–01"
+   ],
+   "verify": {
+    "both": [
+     "201",
+     "Tendulkar"
+    ],
+    "tour": [
+     "281"
+    ]
+   },
+   "tags": [
+    "Sachin Tendulkar",
+    "Sachin Tendulkar 201",
+    "Sachin Tendulkar century",
+    "India vs Zimbabwe 2000",
+    "Test century",
+    "सचिन तेंदुलकर"
+   ],
+   "hashtags": [
+    "#SachinTendulkar",
+    "#TeamIndia"
+   ],
+   "badge": "201* RUN",
+   "thumb": {
+    "top": "TENDULKAR",
+    "big": "201*",
+    "bottom": "vs ZIM 2000"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ZIMBABWE KE KHILAAF",
+     "big": "201*",
+     "sub": "SACHIN TENDULKAR • 2000",
+     "say": "ज़िम्बाब्वे के ख़िलाफ़ 281 गेंदों में 201 रन. सचिन तेंदुलकर.",
+     "cap": "*201** run",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "25 NOV 2000",
+     "body": [
+      "VIDARBHA CRICKET ASSOCIATION GROUN",
+      "TEST: INDIA vs ZIMBABWE"
+     ],
+     "say": "25 नवंबर 2000. टेस्ट मैच, सामने ज़िम्बाब्वे."
+    },
+    {
+     "type": "stat",
+     "kicker": "SACHIN TENDULKAR",
+     "big": "201*",
+     "unit": "NOT OUT",
+     "sub": "281 gend",
+     "say": "सचिन तेंदुलकर ने 281 गेंदों में नाबाद 201 रन बनाए.",
+     "cap": "*281* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST CENTURY",
+     "big": "#24",
+     "unit": "",
+     "sub": "Tendulkar ka career",
+     "say": "टेस्ट करियर में ये उनका शतक नंबर 24 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "MATCH DRAW"
+     ],
+     "say": "मैच ड्रॉ रहा."
+    },
+    {
+     "type": "cta",
+     "question": "TENDULKAR KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "सचिन तेंदुलकर की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2000-11-25-Zimbabwe",
+   "auto": true
+  },
+  {
+   "id": "auto-rohit-t20i-92-20240624",
+   "topic": "Rohit Sharma 92 vs Australia 2024",
+   "date": "2024-06-24",
+   "format": "T20I",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "Australia",
+    "Rohit"
+   ],
+   "title": "41 gend, 92 run: Rohit vs Australia 2024",
+   "summary": "24 Jun 2024, Daren Sammy National Cricket Stadium, Gros Islet, St Lucia. Rohit Sharma ne Australia ke khilaaf T20I mein 41 gend par 92 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1415751.html",
+    "https://en.wikipedia.org/wiki/2024_Men's_T20_World_Cup"
+   ],
+   "verify": {
+    "both": [
+     "92",
+     "Rohit"
+    ],
+    "tour": [
+     "41"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit Sharma 92",
+    "Rohit Sharma fifty",
+    "India vs Australia 2024",
+    "T20I fifty",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#TeamIndia"
+   ],
+   "badge": "92 RUN",
+   "thumb": {
+    "top": "ROHIT",
+    "big": "92",
+    "bottom": "vs AUS 2024"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "AUSTRALIA KE KHILAAF",
+     "big": "92",
+     "sub": "ROHIT SHARMA • 2024",
+     "say": "ऑस्ट्रेलिया के ख़िलाफ़ 41 गेंदों में 92 रन. रोहित शर्मा.",
+     "cap": "*92* run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "24 JUN 2024",
+     "body": [
+      "DAREN SAMMY NATIONAL CRICKET STADI",
+      "T20I: INDIA vs AUSTRALIA"
+     ],
+     "say": "24 जून 2024. टी-ट्वेंटी मैच, सामने ऑस्ट्रेलिया."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "92",
+     "unit": "RUN",
+     "sub": "41 gend",
+     "say": "रोहित शर्मा ने 41 गेंदों में 92 रन बनाए.",
+     "cap": "*41* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "224",
+     "unit": "",
+     "sub": "41 gend, 92 run",
+     "say": "स्ट्राइक रेट 224. यानी हर सौ गेंद पर 224 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "ROHIT KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "रोहित शर्मा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2024-06-24-Australia",
+   "auto": true
+  },
+  {
+   "id": "auto-harbhajan-test-6w62-20020228",
+   "topic": "Harbhajan Singh 6/62 vs Zimbabwe 2002",
+   "date": "2002-02-28",
+   "format": "TEST",
+   "players": [
+    "Harbhajan Singh"
+   ],
+   "keywords": [
+    "Zimbabwe",
+    "Harbhajan"
+   ],
+   "title": "6 wicket, 62 run: Harbhajan vs Zimbabwe 2002",
+   "summary": "28 Feb 2002, Feroz Shah Kotla, Delhi. Harbhajan Singh ne Zimbabwe ke khilaaf Test mein 62 run dekar 6 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Harbhajan_Singh",
+    "https://en.wikipedia.org/wiki/Zimbabwean_cricket_team_in_India_in_2001–02"
+   ],
+   "verify": {
+    "both": [
+     "6/62",
+     "Harbhajan"
+    ]
+   },
+   "tags": [
+    "Harbhajan Singh",
+    "Harbhajan Singh 6/62",
+    "Harbhajan Singh five wickets",
+    "India vs Zimbabwe 2002",
+    "Test five wickets",
+    "हरभजन सिंह"
+   ],
+   "hashtags": [
+    "#HarbhajanSingh",
+    "#TeamIndia"
+   ],
+   "badge": "6 WICKET",
+   "thumb": {
+    "top": "HARBHAJAN",
+    "big": "6/62",
+    "bottom": "vs ZIM 2002"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ZIMBABWE KE KHILAAF",
+     "big": "6/62",
+     "sub": "HARBHAJAN SINGH • 2002",
+     "say": "6 विकेट, सिर्फ़ 62 रन देकर. हरभजन सिंह.",
+     "cap": "*6* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "28 FEB 2002",
+     "body": [
+      "FEROZ SHAH KOTLA, DELHI",
+      "TEST: INDIA vs ZIMBABWE"
+     ],
+     "say": "28 फ़रवरी 2002. टेस्ट मैच, सामने ज़िम्बाब्वे."
+    },
+    {
+     "type": "stat",
+     "kicker": "HARBHAJAN SINGH",
+     "big": "6",
+     "unit": "WICKET",
+     "sub": "31 over, 62 run",
+     "say": "हरभजन सिंह ने 31 ओवर में 62 रन देकर 6 विकेट लिए.",
+     "cap": "*6* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#7",
+     "unit": "",
+     "sub": "Harbhajan ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 7 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "HARBHAJAN",
+      "AUR KOI"
+     ],
+     "say": "हरभजन सिंह का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2002-02-28-Zimbabwe",
+   "auto": true
   }
  ],
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }

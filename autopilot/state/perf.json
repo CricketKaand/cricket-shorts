@@ -1,291 +1,303 @@
 {
- "updated": "2026-12-31T07:38+00:00",
- "videos": 136,
+ "updated": "2027-01-01T07:50+00:00",
+ "videos": 141,
  "shorts": {
-  "mean_log_views": 5.139,
-  "n": 88,
-  "median_views": 406,
+  "mean_log_views": 5.138,
+  "n": 92,
+  "median_views": 397,
   "players": {
    "Rishabh Pant": {
     "n": 1,
-    "lift": -0.649
+    "lift": -0.651
    },
    "Shubman Gill": {
     "n": 8,
-    "lift": 0.166
+    "lift": 0.144
    },
    "Virat Kohli": {
     "n": 13,
-    "lift": 0.307
+    "lift": 0.287
    },
    "Hardik Pandya": {
     "n": 1,
-    "lift": -0.22
+    "lift": -0.222
    },
    "Suryakumar Yadav": {
     "n": 3,
-    "lift": -0.309
+    "lift": -0.332
    },
    "Akash Deep": {
     "n": 1,
-    "lift": -0.129
+    "lift": -0.131
    },
    "Sanju Samson": {
     "n": 1,
-    "lift": -0.428
+    "lift": -0.43
    },
    "Rohit Sharma": {
-    "n": 10,
-    "lift": 0.189
+    "n": 11,
+    "lift": 0.203
    },
    "Shreyas Iyer": {
     "n": 1,
-    "lift": -0.468
+    "lift": -0.47
    },
    "Jasprit Bumrah": {
     "n": 2,
-    "lift": -0.395
+    "lift": -0.4
    },
    "Yashasvi Jaiswal": {
     "n": 1,
-    "lift": 0.176
+    "lift": 0.173
    },
    "Ravichandran Ashwin": {
     "n": 9,
-    "lift": 0.012
+    "lift": -0.02
    },
    "Cheteshwar Pujara": {
     "n": 1,
-    "lift": -0.145
+    "lift": -0.148
    },
    "VVS Laxman": {
     "n": 1,
-    "lift": -0.408
+    "lift": -0.411
    },
    "Rahul Dravid": {
     "n": 2,
-    "lift": -0.255
+    "lift": -0.259
    },
    "Kapil Dev": {
     "n": 1,
-    "lift": 0.065
+    "lift": 0.062
    },
    "Mohinder Amarnath": {
     "n": 1,
-    "lift": 0.065
+    "lift": 0.062
    },
    "Sourav Ganguly": {
     "n": 2,
-    "lift": -0.211
+    "lift": -0.225
    },
    "Mohammed Siraj": {
     "n": 1,
-    "lift": -0.777
+    "lift": -0.78
    },
    "Sachin Tendulkar": {
     "n": 3,
-    "lift": -0.13
+    "lift": -0.137
    },
    "Abhishek Sharma": {
-    "n": 2,
-    "lift": -0.002
+    "n": 3,
+    "lift": 0.008
    },
    "Yuvraj Singh": {
     "n": 2,
-    "lift": -0.631
+    "lift": -0.646
    },
    "Chetan Sharma": {
     "n": 1,
-    "lift": -0.338
+    "lift": -0.341
    },
    "Virender Sehwag": {
     "n": 2,
-    "lift": -0.02
+    "lift": -0.025
    },
    "MS Dhoni": {
     "n": 4,
-    "lift": -0.021
+    "lift": -0.036
    },
    "Gautam Gambhir": {
     "n": 2,
-    "lift": -0.209
+    "lift": -0.216
    },
    "Sunil Gavaskar": {
     "n": 2,
-    "lift": 0.035
+    "lift": 0.019
    },
    "Harbhajan Singh": {
     "n": 4,
-    "lift": 0.148
+    "lift": 0.11
    },
    "Anil Kumble": {
     "n": 1,
-    "lift": -0.162
+    "lift": -0.168
    },
    "Karun Nair": {
     "n": 1,
-    "lift": -0.042
+    "lift": -0.048
    },
    "Ravindra Jadeja": {
     "n": 1,
-    "lift": 0.269
+    "lift": 0.262
    },
    "Mohammad Kaif": {
     "n": 1,
-    "lift": -0.354
+    "lift": -0.369
    },
    "Tilak Varma": {
     "n": 2,
-    "lift": 0.19
+    "lift": 0.141
    },
    "Bhuvneshwar Kumar": {
     "n": 1,
-    "lift": 0.053
+    "lift": 0.023
+   },
+   "Ishan Kishan": {
+    "n": 1,
+    "lift": 0.136
+   },
+   "KL Rahul": {
+    "n": 1,
+    "lift": 0.4
    }
   },
   "format": {
    "TEST": {
     "n": 35,
-    "lift": 0.065
+    "lift": 0.035
    },
    "T20": {
     "n": 6,
-    "lift": -0.986
+    "lift": -0.994
    },
    "ODI": {
     "n": 27,
-    "lift": 0.071
+    "lift": 0.047
    },
    "T20I": {
-    "n": 6,
-    "lift": 0.51
+    "n": 10,
+    "lift": 0.535
    }
   },
   "title_style": {
    "number-first": {
-    "n": 54,
-    "lift": 0.15
+    "n": 58,
+    "lift": 0.154
    },
    "name-first": {
     "n": 34,
-    "lift": -0.231
+    "lift": -0.254
    }
   },
   "palette": {},
   "font": {},
   "top": [
    {
+    "vid": "jEa64jKX0DU",
+    "views": 850,
+    "title": "54 gend, 101* run: Rahul vs England 2018"
+   },
+   {
     "vid": "-FNQhoDfHpc",
-    "views": 1164,
+    "views": 1165,
     "title": "India ne SL ko 17 run se haraya! 3rd T20I"
    },
    {
     "vid": "n6iwbWBMPCs",
-    "views": 950,
+    "views": 962,
     "title": "117 gend, 152* run: Rohit vs West Indies 2018"
    },
    {
     "vid": "Hn4LsjKyFTE",
-    "views": 958,
+    "views": 959,
     "title": "63 gend, 126* run: Gill vs New Zealand 2023"
    },
    {
     "vid": "phY_8W3Ol0U",
-    "views": 893,
+    "views": 899,
     "title": "137 gend, 162 run: Rohit vs West Indies 2018"
-   },
-   {
-    "vid": "26yFivAEukU",
-    "views": 1070,
-    "title": "Teen ICC trophy, ek captain: Dhoni ka record"
    }
   ]
  },
  "long": {
-  "mean_log_views": 3.186,
-  "n": 48,
-  "median_views": 64,
+  "mean_log_views": 3.172,
+  "n": 49,
+  "median_views": 53,
   "players": {},
   "format": {},
   "title_style": {
    "name-first": {
-    "n": 48,
+    "n": 49,
     "lift": 0.0
    }
   },
   "palette": {
    "dusk": {
     "n": 8,
-    "lift": -0.318
+    "lift": -0.32
    },
    "copper": {
     "n": 11,
-    "lift": 0.322
+    "lift": 0.313
    },
    "saffron": {
     "n": 3,
-    "lift": -0.175
+    "lift": -0.176
    },
    "maroon": {
     "n": 8,
-    "lift": -0.335
+    "lift": -0.339
    },
    "rust": {
     "n": 7,
-    "lift": -0.564
+    "lift": -0.567
    },
    "ember": {
     "n": 8,
-    "lift": 0.552
+    "lift": 0.538
    },
    "gen-234": {
     "n": 1,
-    "lift": 0.081
+    "lift": 0.066
    },
    "gen-121": {
     "n": 1,
-    "lift": 0.284
+    "lift": 0.28
    },
    "gen-270": {
     "n": 1,
-    "lift": 0.462
+    "lift": 0.511
+   },
+   "gen-220": {
+    "n": 1,
+    "lift": 0.062
    }
   },
   "font": {
    "BebasNeue-Regular.ttf": {
-    "n": 17,
-    "lift": -0.036
+    "n": 18,
+    "lift": -0.029
    },
    "Staatliches-Regular.ttf": {
     "n": 12,
-    "lift": -0.096
+    "lift": -0.099
    },
    "Anton-Regular.ttf": {
     "n": 16,
-    "lift": -0.061
+    "lift": -0.07
    },
    "Righteous-Regular.ttf": {
     "n": 1,
-    "lift": 0.081
+    "lift": 0.066
    },
    "LuckiestGuy-Regular.ttf": {
     "n": 1,
-    "lift": 0.284
+    "lift": 0.28
    },
    "Bungee-Regular.ttf": {
     "n": 1,
-    "lift": 0.462
+    "lift": 0.511
    }
   },
   "top": [
    {
     "vid": "7R9dbsa_cMY",
-    "views": 389,
+    "views": 390,
     "title": "Videsh mein India ke 8 sabse yaadgaar kaand | Top 8"
    },
    {
     "vid": "jffzghdYHYs",
-    "views": 174,
+    "views": 239,
     "title": "Team India ke 10 records jo aaj bhi zinda hain | Top 10"
    },
    {
