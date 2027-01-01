@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "gavaskar774",
-   "style": "cut_center",
-   "scheme": 5,
-   "font": "Anton-Regular.ttf"
-  },
-  {
    "key": "auto-kuldeep-t20i-5w24-20180703",
    "style": "bold",
    "scheme": 1,
@@ -179,6 +173,12 @@
    "style": "cut_center",
    "scheme": 4,
    "font": "BebasNeue-Regular.ttf"
+  },
+  {
+   "key": "gavaskar774",
+   "style": "cut_center",
+   "scheme": 5,
+   "font": "Anton-Regular.ttf"
   }
  ]
 }
