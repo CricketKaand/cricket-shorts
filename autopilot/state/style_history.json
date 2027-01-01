@@ -2238,5 +2238,19 @@
    "layout": "split_left",
    "music": "em_c_g_d_110"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "video": "auto-rohit-t20i-92-20240624",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bungee_mont",
+   "background": "radial_streaks",
+   "transition": "rgb_glitch",
+   "caption": "neon_glow",
+   "caption_pos": "top_band",
+   "layout": "centered_big",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]

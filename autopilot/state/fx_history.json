@@ -548,5 +548,10 @@
   "date": "2027-01-01",
   "video": "auto-kohli-t20i-94-20191206",
   "photo_fx": "split_screen"
+ },
+ {
+  "date": "2027-01-01",
+  "video": "auto-rohit-t20i-92-20240624",
+  "photo_fx": "cutout_parallax"
  }
 ]

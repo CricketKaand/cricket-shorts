@@ -1453,5 +1453,16 @@
    "bg": "grid3d",
    "trans": "spin"
   }
+ },
+ {
+  "video": "auto-rohit-t20i-92-20240624",
+  "look": {
+   "palette": "gen-072",
+   "font": "Bungee-Regular.ttf",
+   "bars": "segment",
+   "align": "c",
+   "bg": "bokeh",
+   "trans": "lightleak"
+  }
  }
 ]

@@ -2,12 +2,6 @@
  "recent": [
   {
    "key": "auto-tilak-t20i-107-20241113",
-   "style": "side",
-   "scheme": 0,
-   "font": "Staatliches-Regular.ttf"
-  },
-  {
-   "key": "auto-tilak-t20i-107-20241113",
    "style": "fullbleed",
    "scheme": 2,
    "font": "Bungee-Regular.ttf"
@@ -179,6 +173,12 @@
    "style": "poster",
    "scheme": 3,
    "font": "LuckiestGuy-Regular.ttf"
+  },
+  {
+   "key": "auto-rohit-t20i-92-20240624",
+   "style": "fullbleed",
+   "scheme": 4,
+   "font": "Bungee-Regular.ttf"
   }
  ]
 }
