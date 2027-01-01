@@ -538,5 +538,10 @@
   "date": "2027-01-01",
   "video": "auto-tendulkar-test-214-20101009",
   "photo_fx": "split_screen"
+ },
+ {
+  "date": "2027-01-01",
+  "video": "auto-surya-t20i-111-20221120",
+  "photo_fx": "shape_mask"
  }
 ]

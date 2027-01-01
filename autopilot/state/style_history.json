@@ -2210,5 +2210,19 @@
    "layout": "centered_big",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2027-01-01",
+  "video": "auto-surya-t20i-111-20221120",
+  "style": {
+   "theme": "royal_blue",
+   "fonts": "bebas_poppins",
+   "background": "grid_scan",
+   "transition": "rgb_glitch",
+   "caption": "typewriter",
+   "caption_pos": "lower_third",
+   "layout": "card_stack",
+   "music": "am_f_c_g_100"
+  }
  }
 ]
