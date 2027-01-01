@@ -553,5 +553,10 @@
   "date": "2027-01-01",
   "video": "auto-rohit-t20i-92-20240624",
   "photo_fx": "cutout_parallax"
+ },
+ {
+  "date": "2027-01-02",
+  "video": "auto-kumble-test-8w141-20040102",
+  "photo_fx": "shape_mask"
  }
 ]

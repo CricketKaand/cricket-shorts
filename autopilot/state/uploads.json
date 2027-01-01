@@ -4883,5 +4883,33 @@
    "https://www.espncricinfo.com/matches/engine/match/1415751.html",
    "https://en.wikipedia.org/wiki/2024_Men's_T20_World_Cup"
   ]
+ },
+ {
+  "video_id": "ch_r7JB41gY",
+  "id": "auto-kumble-test-8w141-20040102",
+  "slot": "facts13",
+  "title": "Aaj ke din: 8 wicket, 141 run: Kumble vs Australia 2004",
+  "uploaded_at": "2027-01-02T00:35+05:30",
+  "publish_at": null,
+  "privacy": "public",
+  "thumb": "ok",
+  "duration": 23.3,
+  "voice": "omnivoice:narrator",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "staatliches_pop",
+   "background": "bokeh_drift",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  },
+  "photo_fx": "gfx:gen-060/BebasNeue-Regular.ttf/round/l/grid3d/glitch",
+  "photos": [],
+  "sources": [
+   "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Anil_Kumble",
+   "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Australia_in_2003–04"
+  ]
  }
 ]

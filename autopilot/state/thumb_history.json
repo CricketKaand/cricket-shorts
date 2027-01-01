@@ -2,12 +2,6 @@
  "recent": [
   {
    "key": "auto-tilak-t20i-107-20241113",
-   "style": "fullbleed",
-   "scheme": 2,
-   "font": "Bungee-Regular.ttf"
-  },
-  {
-   "key": "auto-tilak-t20i-107-20241113",
    "style": "band",
    "scheme": 1,
    "font": "LuckiestGuy-Regular.ttf"
@@ -179,6 +173,12 @@
    "style": "fullbleed",
    "scheme": 4,
    "font": "Bungee-Regular.ttf"
+  },
+  {
+   "key": "auto-kumble-test-8w141-20040102",
+   "style": "cut_right",
+   "scheme": 2,
+   "font": "Staatliches-Regular.ttf"
   }
  ]
 }

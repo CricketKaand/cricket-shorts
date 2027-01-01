@@ -1464,5 +1464,16 @@
    "bg": "bokeh",
    "trans": "lightleak"
   }
+ },
+ {
+  "video": "auto-kumble-test-8w141-20040102",
+  "look": {
+   "palette": "gen-060",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "round",
+   "align": "l",
+   "bg": "grid3d",
+   "trans": "glitch"
+  }
  }
 ]

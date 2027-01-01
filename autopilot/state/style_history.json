@@ -2252,5 +2252,19 @@
    "layout": "centered_big",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "video": "auto-kumble-test-8w141-20040102",
+  "style": {
+   "theme": "violet_saffron",
+   "fonts": "staatliches_pop",
+   "background": "bokeh_drift",
+   "transition": "zoom_punch",
+   "caption": "typewriter",
+   "caption_pos": "upper_third",
+   "layout": "card_stack",
+   "music": "fm_db_ab_eb_120"
+  }
  }
 ]
