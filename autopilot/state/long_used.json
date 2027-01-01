@@ -33,22 +33,22 @@
   "thumb_style": "cut_center"
  },
  "world-cup-kaand": {
-  "date": "2026-12-24",
-  "video_id": "GOjWtpDkdp0",
+  "date": "2027-01-02",
+  "video_id": "Nq-9SXeDPj0",
   "facts": [
-   "chetanhat",
-   "rohit5wc",
-   "t20wc2007",
-   "kapil175",
-   "shami757",
-   "ct2025",
-   "kohli50",
+   "wc1983",
    "wc2011",
-   "t20wc2024",
-   "wc1983"
+   "shami757",
+   "t20wc2007",
+   "ct2025",
+   "chetanhat",
+   "kohli50",
+   "rohit5wc",
+   "kapil175",
+   "t20wc2024"
   ],
-  "top": "wc1983",
-  "backfilled": true
+  "top": "t20wc2024",
+  "thumb_style": "fullbleed"
  },
  "away-kaand": {
   "date": "2026-12-25",

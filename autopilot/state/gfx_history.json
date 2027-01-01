@@ -1486,5 +1486,16 @@
    "bg": "waves",
    "trans": "push_up"
   }
+ },
+ {
+  "video": "long-world-cup-kaand-2027-01-02",
+  "look": {
+   "palette": "gen-195",
+   "font": "LuckiestGuy-Regular.ttf",
+   "bars": "round",
+   "align": "l",
+   "bg": "stripes",
+   "trans": "circle"
+  }
  }
 ]

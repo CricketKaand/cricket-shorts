@@ -2280,5 +2280,19 @@
    "layout": "split_left",
    "music": "am_f_c_g_100"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "video": "long-world-cup-kaand-2027-01-02",
+  "style": {
+   "theme": "crimson_night",
+   "fonts": "bebas_poppins",
+   "background": "bokeh_drift",
+   "transition": "zoom_punch",
+   "caption": "underline_sweep",
+   "caption_pos": "center_low",
+   "layout": "card_stack",
+   "music": "cm_ab_eb_bb_86"
+  }
  }
 ]
