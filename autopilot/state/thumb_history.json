@@ -1,24 +1,6 @@
 {
  "recent": [
   {
-   "key": "auto-abhishek-t20i-100-20240707",
-   "style": "side",
-   "scheme": 2,
-   "font": "BebasNeue-Regular.ttf"
-  },
-  {
-   "key": "auto-rohit-t20i-111-20181106",
-   "style": "poster",
-   "scheme": 0,
-   "font": "Bungee-Regular.ttf"
-  },
-  {
-   "key": "auto-kuldeep-t20i-5w17-20231214",
-   "style": "slab",
-   "scheme": 4,
-   "font": "Anton-Regular.ttf"
-  },
-  {
    "key": "gavaskar774",
    "style": "cut_center",
    "scheme": 5,
@@ -178,6 +160,24 @@
    "key": "long-world-cup-kaand-2027-01-02",
    "style": "fullbleed",
    "scheme": 2,
+   "font": "LuckiestGuy-Regular.ttf"
+  },
+  {
+   "key": "gavaskar774",
+   "style": "cut_center",
+   "scheme": 5,
+   "font": "Anton-Regular.ttf"
+  },
+  {
+   "key": "auto-kuldeep-t20i-5w17-20231214",
+   "style": "slab",
+   "scheme": 3,
+   "font": "BebasNeue-Regular.ttf"
+  },
+  {
+   "key": "auto-chahal-t20i-6w25-20170201",
+   "style": "bold",
+   "scheme": 1,
    "font": "LuckiestGuy-Regular.ttf"
   }
  ]
