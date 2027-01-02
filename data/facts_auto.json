@@ -8744,8 +8744,532 @@
    ],
    "group": "2002-02-28-Zimbabwe",
    "auto": true
+  },
+  {
+   "id": "auto-harbhajan-test-6w63-20090318",
+   "topic": "Harbhajan Singh 6/63 vs New Zealand 2009",
+   "date": "2009-03-18",
+   "format": "TEST",
+   "players": [
+    "Harbhajan Singh"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Harbhajan"
+   ],
+   "title": "6 wicket, 63 run: Harbhajan vs New Zealand 2009",
+   "summary": "18 Mar 2009, Seddon Park, Hamilton. Harbhajan Singh ne New Zealand ke khilaaf Test mein 63 run dekar 6 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Harbhajan_Singh",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_New_Zealand_in_2008–09"
+   ],
+   "verify": {
+    "both": [
+     "6/63",
+     "Harbhajan"
+    ]
+   },
+   "tags": [
+    "Harbhajan Singh",
+    "Harbhajan Singh 6/63",
+    "Harbhajan Singh five wickets",
+    "India vs New Zealand 2009",
+    "Test five wickets",
+    "हरभजन सिंह"
+   ],
+   "hashtags": [
+    "#HarbhajanSingh",
+    "#TeamIndia"
+   ],
+   "badge": "6 WICKET",
+   "thumb": {
+    "top": "HARBHAJAN",
+    "big": "6/63",
+    "bottom": "vs NZ 2009"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "6/63",
+     "sub": "HARBHAJAN SINGH • 2009",
+     "say": "6 विकेट, सिर्फ़ 63 रन देकर. हरभजन सिंह.",
+     "cap": "*6* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "18 MAR 2009",
+     "body": [
+      "SEDDON PARK, HAMILTON",
+      "TEST: INDIA vs NEW ZEALAND"
+     ],
+     "say": "18 मार्च 2009. टेस्ट मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "HARBHAJAN SINGH",
+     "big": "6",
+     "unit": "WICKET",
+     "sub": "28 over, 63 run",
+     "say": "हरभजन सिंह ने 28 ओवर में 63 रन देकर 6 विकेट लिए.",
+     "cap": "*6* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#23",
+     "unit": "",
+     "sub": "Harbhajan ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 23 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "HARBHAJAN",
+      "AUR KOI"
+     ],
+     "say": "हरभजन सिंह का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2009-03-18-New Zealand",
+   "auto": true
+  },
+  {
+   "id": "auto-rohit-odi-159-20191218",
+   "topic": "Rohit Sharma 159 vs West Indies 2019",
+   "date": "2019-12-18",
+   "format": "ODI",
+   "players": [
+    "Rohit Sharma"
+   ],
+   "keywords": [
+    "West Indies",
+    "Rohit"
+   ],
+   "title": "138 gend, 159 run: Rohit vs West Indies 2019",
+   "summary": "18 Dec 2019, ACA-VDCA Stadium, Visakhapatnam. Rohit Sharma ne West Indies ke khilaaf ODI mein 138 gend par 159 banaye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_centuries_by_Rohit_Sharma",
+    "https://en.wikipedia.org/wiki/West_Indian_cricket_team_in_India_in_2019"
+   ],
+   "verify": {
+    "both": [
+     "159",
+     "Rohit"
+    ],
+    "tour": [
+     "138"
+    ]
+   },
+   "tags": [
+    "Rohit Sharma",
+    "Rohit Sharma 159",
+    "Rohit Sharma century",
+    "India vs West Indies 2019",
+    "ODI century",
+    "रोहित शर्मा"
+   ],
+   "hashtags": [
+    "#RohitSharma",
+    "#TeamIndia"
+   ],
+   "badge": "159 RUN",
+   "thumb": {
+    "top": "ROHIT",
+    "big": "159",
+    "bottom": "vs WI 2019"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "WEST INDIES KE KHILAAF",
+     "big": "159",
+     "sub": "ROHIT SHARMA • 2019",
+     "say": "वेस्ट इंडीज़ के ख़िलाफ़ 138 गेंदों में 159 रन. रोहित शर्मा.",
+     "cap": "*159* run",
+     "caption": "hook",
+     "stamp": "ODI"
+    },
+    {
+     "type": "text",
+     "head": "18 DEC 2019",
+     "body": [
+      "ACA-VDCA STADIUM, VISAKHAPATNAM",
+      "ODI: INDIA vs WEST INDIES"
+     ],
+     "say": "18 दिसंबर 2019. वनडे मैच, सामने वेस्ट इंडीज़."
+    },
+    {
+     "type": "stat",
+     "kicker": "ROHIT SHARMA",
+     "big": "159",
+     "unit": "RUN",
+     "sub": "138 gend",
+     "say": "रोहित शर्मा ने 138 गेंदों में 159 रन बनाए.",
+     "cap": "*138* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "ODI CENTURY",
+     "big": "#28",
+     "unit": "",
+     "sub": "Rohit ka career",
+     "say": "वनडे करियर में ये उनका शतक नंबर 28 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "ROHIT KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "रोहित शर्मा की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2019-12-18-West Indies",
+   "auto": true
+  },
+  {
+   "id": "auto-kumble-test-6w64-19930211",
+   "topic": "Anil Kumble 6/64 vs England 1993",
+   "date": "1993-02-11",
+   "format": "TEST",
+   "players": [
+    "Anil Kumble"
+   ],
+   "keywords": [
+    "England",
+    "Kumble"
+   ],
+   "title": "6 wicket, 64 run: Kumble vs England 1993",
+   "summary": "11 Feb 1993, M. A. Chidambaram Stadium, Madras. Anil Kumble ne England ke khilaaf Test mein 64 run dekar 6 wicket liye. Natija: India jeeta.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_international_cricket_five-wicket_hauls_by_Anil_Kumble",
+    "https://en.wikipedia.org/wiki/English_cricket_team_in_India_in_1992–93"
+   ],
+   "verify": {
+    "both": [
+     "6/64",
+     "Kumble"
+    ]
+   },
+   "tags": [
+    "Anil Kumble",
+    "Anil Kumble 6/64",
+    "Anil Kumble five wickets",
+    "India vs England 1993",
+    "Test five wickets",
+    "अनिल कुंबले"
+   ],
+   "hashtags": [
+    "#AnilKumble",
+    "#TeamIndia"
+   ],
+   "badge": "6 WICKET",
+   "thumb": {
+    "top": "KUMBLE",
+    "big": "6/64",
+    "bottom": "vs ENG 1993"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ENGLAND KE KHILAAF",
+     "big": "6/64",
+     "sub": "ANIL KUMBLE • 1993",
+     "say": "6 विकेट, सिर्फ़ 64 रन देकर. अनिल कुंबले.",
+     "cap": "*6* wicket",
+     "caption": "hook",
+     "stamp": "TEST"
+    },
+    {
+     "type": "text",
+     "head": "11 FEB 1993",
+     "body": [
+      "M. A. CHIDAMBARAM STADIUM, MADRAS",
+      "TEST: INDIA vs ENGLAND"
+     ],
+     "say": "11 फ़रवरी 1993. टेस्ट मैच, सामने इंग्लैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "ANIL KUMBLE",
+     "big": "6",
+     "unit": "WICKET",
+     "sub": "21 over, 64 run",
+     "say": "अनिल कुंबले ने 21 ओवर में 64 रन देकर 6 विकेट लिए.",
+     "cap": "*6* wicket",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "TEST 5-FOR",
+     "big": "#2",
+     "unit": "",
+     "sub": "Kumble ka career",
+     "say": "टेस्ट में ये उनका पांच विकेट हॉल नंबर 2 था."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "BEST SPELL?",
+     "options": [
+      "KUMBLE",
+      "AUR KOI"
+     ],
+     "say": "अनिल कुंबले का सबसे बेस्ट स्पेल कौन सा? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "1993-02-11-England",
+   "auto": true
+  },
+  {
+   "id": "auto-surya-t20i-82-20260123",
+   "topic": "Suryakumar Yadav 82* vs New Zealand 2026",
+   "date": "2026-01-23",
+   "format": "T20I",
+   "players": [
+    "Suryakumar Yadav"
+   ],
+   "keywords": [
+    "New Zealand",
+    "Surya"
+   ],
+   "title": "37 gend, 82* run: Surya vs New Zealand 2026",
+   "summary": "23 Jan 2026, Shaheed Veer Narayan Singh International Stadium, Raipur. Suryakumar Yadav ne New Zealand ke khilaaf T20I mein 37 gend par 82* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1490235.html",
+    "https://en.wikipedia.org/wiki/New_Zealand_cricket_team_in_India_in_2025–26"
+   ],
+   "verify": {
+    "both": [
+     "82",
+     "Surya"
+    ],
+    "tour": [
+     "37"
+    ]
+   },
+   "tags": [
+    "Suryakumar Yadav",
+    "Suryakumar Yadav 82",
+    "Suryakumar Yadav fifty",
+    "India vs New Zealand 2026",
+    "T20I fifty",
+    "सूर्यकुमार यादव"
+   ],
+   "hashtags": [
+    "#SuryakumarYadav",
+    "#TeamIndia"
+   ],
+   "badge": "82* RUN",
+   "thumb": {
+    "top": "SURYA",
+    "big": "82*",
+    "bottom": "vs NZ 2026"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "NEW ZEALAND KE KHILAAF",
+     "big": "82*",
+     "sub": "SURYAKUMAR YADAV • 2026",
+     "say": "न्यूज़ीलैंड के ख़िलाफ़ 37 गेंदों में 82 रन. सूर्यकुमार यादव.",
+     "cap": "*82** run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "23 JAN 2026",
+     "body": [
+      "SHAHEED VEER NARAYAN SINGH INTERNA",
+      "T20I: INDIA vs NEW ZEALAND"
+     ],
+     "say": "23 जनवरी 2026. टी-ट्वेंटी मैच, सामने न्यूज़ीलैंड."
+    },
+    {
+     "type": "stat",
+     "kicker": "SURYAKUMAR YADAV",
+     "big": "82*",
+     "unit": "NOT OUT",
+     "sub": "37 gend",
+     "say": "सूर्यकुमार यादव ने 37 गेंदों में नाबाद 82 रन बनाए.",
+     "cap": "*37* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "222",
+     "unit": "",
+     "sub": "37 gend, 82* run",
+     "say": "स्ट्राइक रेट 222. यानी हर सौ गेंद पर 222 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "SURYA KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "सूर्यकुमार यादव की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2026-01-23-New Zealand",
+   "auto": true
+  },
+  {
+   "id": "auto-jaiswal-t20i-93-20240713",
+   "topic": "Yashasvi Jaiswal 93* vs Zimbabwe 2024",
+   "date": "2024-07-13",
+   "format": "T20I",
+   "players": [
+    "Yashasvi Jaiswal"
+   ],
+   "keywords": [
+    "Zimbabwe",
+    "Jaiswal"
+   ],
+   "title": "53 gend, 93* run: Jaiswal vs Zimbabwe 2024",
+   "summary": "13 Jul 2024, Harare Sports Club. Yashasvi Jaiswal ne Zimbabwe ke khilaaf T20I mein 53 gend par 93* banaye. Natija: India jeeta.",
+   "sources": [
+    "https://www.espncricinfo.com/matches/engine/match/1420226.html",
+    "https://en.wikipedia.org/wiki/Indian_cricket_team_in_Zimbabwe_in_2024"
+   ],
+   "verify": {
+    "both": [
+     "93",
+     "Jaiswal"
+    ],
+    "tour": [
+     "53"
+    ]
+   },
+   "tags": [
+    "Yashasvi Jaiswal",
+    "Yashasvi Jaiswal 93",
+    "Yashasvi Jaiswal fifty",
+    "India vs Zimbabwe 2024",
+    "T20I fifty",
+    "यशस्वी जायसवाल"
+   ],
+   "hashtags": [
+    "#YashasviJaiswal",
+    "#TeamIndia"
+   ],
+   "badge": "93* RUN",
+   "thumb": {
+    "top": "JAISWAL",
+    "big": "93*",
+    "bottom": "vs ZIM 2024"
+   },
+   "scenes": [
+    {
+     "type": "hook",
+     "kicker": "ZIMBABWE KE KHILAAF",
+     "big": "93*",
+     "sub": "YASHASVI JAISWAL • 2024",
+     "say": "ज़िम्बाब्वे के ख़िलाफ़ 53 गेंदों में 93 रन. यशस्वी जायसवाल.",
+     "cap": "*93** run",
+     "caption": "hook",
+     "stamp": "T20I"
+    },
+    {
+     "type": "text",
+     "head": "13 JUL 2024",
+     "body": [
+      "HARARE SPORTS CLUB",
+      "T20I: INDIA vs ZIMBABWE"
+     ],
+     "say": "13 जुलाई 2024. टी-ट्वेंटी मैच, सामने ज़िम्बाब्वे."
+    },
+    {
+     "type": "stat",
+     "kicker": "YASHASVI JAISWAL",
+     "big": "93*",
+     "unit": "NOT OUT",
+     "sub": "53 gend",
+     "say": "यशस्वी जायसवाल ने 53 गेंदों में नाबाद 93 रन बनाए.",
+     "cap": "*53* gend",
+     "caption": "stat"
+    },
+    {
+     "type": "stat",
+     "kicker": "STRIKE RATE",
+     "big": "176",
+     "unit": "",
+     "sub": "53 gend, 93* run",
+     "say": "स्ट्राइक रेट 176. यानी हर सौ गेंद पर 176 रन की रफ़्तार."
+    },
+    {
+     "type": "text",
+     "head": "NATIJA",
+     "body": [
+      "INDIA JEETA"
+     ],
+     "say": "और भारत ने मैच जीत लिया."
+    },
+    {
+     "type": "cta",
+     "question": "JAISWAL KI BEST PARI?",
+     "options": [
+      "YE WALI",
+      "AUR KOI"
+     ],
+     "say": "यशस्वी जायसवाल की सबसे बेस्ट पारी कौन सी? कमेंट करो.",
+     "cap": "*Comment* karo",
+     "caption": "punchline"
+    }
+   ],
+   "group": "2024-07-13-Zimbabwe",
+   "auto": true
   }
  ],
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "Auto fact-finder: every number matched on the list page AND the match/tour page (sources)."
 }

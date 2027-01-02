@@ -98,5 +98,11 @@
  "auto-kohli-t20i-94-20191206": "ok",
  "auto-tendulkar-test-201-20001125": "ok",
  "auto-rohit-t20i-92-20240624": "ok",
- "auto-harbhajan-test-6w62-20020228": "ok"
+ "auto-harbhajan-test-6w62-20020228": "ok",
+ "auto-harbhajan-test-6w63-20090318": "ok",
+ "auto-rohit-odi-159-20191218": "ok",
+ "auto-kumble-test-6w64-19930211": "ok",
+ "auto-kumble-test-6w67-19991022": "nomatch",
+ "auto-surya-t20i-82-20260123": "ok",
+ "auto-jaiswal-t20i-93-20240713": "ok"
 }
