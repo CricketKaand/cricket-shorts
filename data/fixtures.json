@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:54+05:30",
+ "updated": "2027-01-02T15:03+05:30",
  "source": "https://www.cricbuzz.com/cricket-team/india/2/schedule",
  "matches": [
   {
@@ -146,14 +146,14 @@
    "id": 151679,
    "desc": "1st ODI",
    "format": "ODI",
-   "series": "Zimbabwe tour of India, 2027",
+   "series": "India v Zimbabwe",
    "start": 1798965000000,
    "end": 1798993800000,
    "team1": "India",
    "team2": "Zimbabwe",
    "venue": "Eden Gardens",
    "city": "Kolkata",
-   "state": "Upcoming",
+   "state": "Preview",
    "status": "Match starts at Jan 03, 08:30 GMT"
   },
   {
