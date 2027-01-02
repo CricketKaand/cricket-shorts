@@ -1497,5 +1497,16 @@
    "bg": "stripes",
    "trans": "circle"
   }
+ },
+ {
+  "video": "auto-tendulkar-test-201-20001125",
+  "look": {
+   "palette": "gen-015",
+   "font": "BebasNeue-Regular.ttf",
+   "bars": "segment",
+   "align": "c",
+   "bg": "dots",
+   "trans": "barn"
+  }
  }
 ]

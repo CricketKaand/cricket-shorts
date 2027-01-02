@@ -1,12 +1,6 @@
 {
  "recent": [
   {
-   "key": "gavaskar774",
-   "style": "cut_center",
-   "scheme": 5,
-   "font": "BebasNeue-Regular.ttf"
-  },
-  {
    "key": "auto-rahul-t20i-101-20180703",
    "style": "band",
    "scheme": 3,
@@ -179,6 +173,12 @@
    "style": "bold",
    "scheme": 1,
    "font": "LuckiestGuy-Regular.ttf"
+  },
+  {
+   "key": "auto-tendulkar-test-201-20001125",
+   "style": "cut_right",
+   "scheme": 5,
+   "font": "Anton-Regular.ttf"
   }
  ]
 }

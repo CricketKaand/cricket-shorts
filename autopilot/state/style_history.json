@@ -2294,5 +2294,19 @@
    "layout": "card_stack",
    "music": "cm_ab_eb_bb_86"
   }
+ },
+ {
+  "date": "2027-01-02",
+  "video": "auto-tendulkar-test-201-20001125",
+  "style": {
+   "theme": "pitch_green",
+   "fonts": "righteous_bebas",
+   "background": "radial_streaks",
+   "transition": "slide_wipe",
+   "caption": "slide_mask",
+   "caption_pos": "upper_third",
+   "layout": "split_left",
+   "music": "am_f_c_g_100"
+  }
  }
 ]
