@@ -568,5 +568,10 @@
   "date": "2027-01-02",
   "video": "auto-tendulkar-test-201-20001125",
   "photo_fx": "split_screen"
+ },
+ {
+  "date": "2027-01-02",
+  "video": "preview-151679",
+  "photo_fx": "cutout_parallax"
  }
 ]
